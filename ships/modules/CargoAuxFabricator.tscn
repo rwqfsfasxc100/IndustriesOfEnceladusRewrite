@@ -12,8 +12,13 @@ powerDrawPrint = 70000.0
 enabled = true
 modify_kgps_add = 0
 modify_kgps_percent_multi = 100
+tuneable_speed_min = 0.75
+tuneable_speed_max = 2.5
+material_low = 0.5
+material_high = 3.0
+max_efficiency_reduction = 100.0
 
-[node name="PrintAudio" type="AudioStreamPlayer" parent="." index="1"]
+[node name="PrintAudio" type="AudioStreamPlayer" parent="." index="0"]
 stream = ExtResource( 2 )
 volume_db = -5.0
 pitch_scale = 1.2

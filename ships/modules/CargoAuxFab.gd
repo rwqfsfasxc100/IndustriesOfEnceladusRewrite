@@ -31,11 +31,11 @@
 
 extends "res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxBase.gd"
 
-export  var dronePrintTime = 0.0
-export  var bulletPrintTime = 0.0
-export  var powerDrawPrint = 70000.0
+export (float) var dronePrintTime = 0.0
+export (float) var bulletPrintTime = 0.0
+export (float) var powerDrawPrint = 70000.0
 export (bool) var enabled = true
-export  var modify_kgps_add = 0
+export (int) var modify_kgps_add = 0
 export  (int, 10, 1000, 1) var modify_kgps_percent_multi = 100
 
 const droneUnit = 0.1
