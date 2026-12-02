@@ -59,45 +59,39 @@ const MODIFY_INTERNALS = [
 		"system":"SYSTEM_CARGO_MOD_2K",
 		"storage_flat":2000,
 		"mass":1600,
-		"display_system":{
-			"name":"SYSTEM_CARGO_MOD_2K"
-		},
+		"display_system":{"name":"SYSTEM_CARGO_MOD_2K"},
 	},
 	{
 		"system":"SYSTEM_CARGO_MOD_4K",
 		"storage_flat":4000,
-		"mass":3300,
-		"display_system":{
-			"name":"SYSTEM_CARGO_MOD_4K"
-		},
+		"mass":4300,
+		"display_system":{"name":"SYSTEM_CARGO_MOD_4K"},
 	},
 	{
 		"system":"SYSTEM_CARGO_MOD_6K",
 		"storage_flat":6000,
-		"mass":5500,
-		"display_system":{
-			"name":"SYSTEM_CARGO_MOD_6K"
-		},
+		"mass":8500,
+		"display_system":{"name":"SYSTEM_CARGO_MOD_6K"},
 	},
 	{
 		"system":"SYSTEM_CARGO_MOD_BOLTS",
 		"crew_morale":0.15,
 		"force_type":"divided",
 		"mass":-2650,
-		"display_system":{
-			"name":"SYSTEM_CARGO_MOD_BOLTS"
-		},
+		"display_system":{"name":"SYSTEM_CARGO_MOD_BOLTS"},
 	},
 	{
 		"system":"SYSTEM_CARGO_MOD_AMORPH4",
 		"storage_multi_upper":1,
 		"storage_multi_lower":2,
 		"force_type":"amorphic",
-		"mass_per_tonne_storage_added":-20,
+		"mass_per_tonne_storage_added":-10,
+		"ammo_multi_upper":6,
+		"ammo_multi_lower":5,
+		"nano_multi_upper":6,
+		"nano_multi_lower":5,
 		"mass":1500,
-		"display_system":{
-			"name":"SYSTEM_CARGO_MOD_AMORPH4"
-		},
+		"display_system":{"name":"SYSTEM_CARGO_MOD_AMORPH4"},
 	},
 	{
 		"system":"SYSTEM_CARGO_MOD_AMORPH5",
@@ -105,21 +99,22 @@ const MODIFY_INTERNALS = [
 		"storage_multi_lower":3,
 		"force_type":"amorphic",
 		"mass_per_tonne_storage_added":-75,
-		"mass":2500,
-		"display_system":{
-			"name":"SYSTEM_CARGO_MOD_AMORPH5"
-		},
+		"mass":4500,
+		"display_system":{"name":"SYSTEM_CARGO_MOD_AMORPH5"},
 	},
 	{
 		"system":"SYSTEM_CARGO_MOD_AMORPH6",
 		"storage_multi_upper":5,
 		"storage_multi_lower":6,
 		"force_type":"amorphic",
-		"mass_per_tonne_storage_added":-165,
-		"mass":3750,
-		"display_system":{
-			"name":"SYSTEM_CARGO_MOD_AMORPH6"
-		},
+		"mass_per_tonne_storage_added":-300,
+		"crew_morale":-0.2,
+		"ammo_multi_upper":17,
+		"ammo_multi_lower":20,
+		"nano_multi_upper":17,
+		"nano_multi_lower":20,
+		"mass":7750,
+		"display_system":{"name":"SYSTEM_CARGO_MOD_AMORPH6"},
 	},
 	{
 		"system":"SYSTEM_CREW_ADD_BUNK",
@@ -127,9 +122,7 @@ const MODIFY_INTERNALS = [
 		"crew_morale":-0.3,
 		"mass":250,
 		"mass_per_crew_member":15,
-		"display_system":{
-			"name":"SYSTEM_CREW_ADD_BUNK"
-		},
+		"display_system":{"name":"SYSTEM_CREW_ADD_BUNK"},
 	},
 	{
 		"system":"SYSTEM_CREW_ADD_BUNK2",
@@ -137,9 +130,7 @@ const MODIFY_INTERNALS = [
 		"crew_morale":-0.4,
 		"mass":500,
 		"mass_per_crew_member":35,
-		"display_system":{
-			"name":"SYSTEM_CREW_ADD_BUNK2"
-		},
+		"display_system":{"name":"SYSTEM_CREW_ADD_BUNK2"},
 	},
 	{
 		"system":"SYSTEM_CREW_ADD_CAPSULE",
@@ -147,9 +138,7 @@ const MODIFY_INTERNALS = [
 		"crew_morale":-0.25,
 		"mass":1000,
 		"mass_per_crew_member":60,
-		"display_system":{
-			"name":"SYSTEM_CREW_ADD_CAPSULE"
-		},
+		"display_system":{"name":"SYSTEM_CREW_ADD_CAPSULE"},
 	},
 	{
 		"system":"SYSTEM_CREW_MOD_HOME",
@@ -157,9 +146,7 @@ const MODIFY_INTERNALS = [
 		"crew_morale":0.1,
 		"mass":200,
 		"mass_per_crew_member":75,
-		"display_system":{
-			"name":"SYSTEM_CREW_MOD_HOME"
-		},
+		"display_system":{"name":"SYSTEM_CREW_MOD_HOME"},
 	},
 	{
 		"system":"SYSTEM_CREW_MOD_KMX",
@@ -167,9 +154,7 @@ const MODIFY_INTERNALS = [
 		"crew_morale":0.2,
 		"mass":500,
 		"mass_per_crew_member":150,
-		"display_system":{
-			"name":"SYSTEM_CREW_MOD_KMX"
-		},
+		"display_system":{"name":"SYSTEM_CREW_MOD_KMX"},
 	},
 	{
 		"system":"SYSTEM_CREW_MOD_OCM",
@@ -177,9 +162,7 @@ const MODIFY_INTERNALS = [
 		"crew_morale":0.5,
 		"mass":700,
 		"mass_per_crew_member":200,
-		"display_system":{
-			"name":"SYSTEM_CREW_MOD_OCM"
-		},
+		"display_system":{"name":"SYSTEM_CREW_MOD_OCM"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_AMMO_1",
@@ -189,9 +172,7 @@ const MODIFY_INTERNALS = [
 		"nano_multi_lower":4,
 		"minimum_nano_utilization_for_reduction":0.33,
 		"mass":3000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_AMMO_1"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_AMMO_1"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_AMMO_2",
@@ -201,9 +182,7 @@ const MODIFY_INTERNALS = [
 		"nano_multi_lower":2,
 		"minimum_nano_utilization_for_reduction":0.33,
 		"mass":10000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_AMMO_2"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_AMMO_2"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_AMMO_EXTEND_1",
@@ -213,9 +192,7 @@ const MODIFY_INTERNALS = [
 		"storage_multi_upper":9,
 		"storage_multi_lower":10,
 		"mass":9000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_AMMO_EXTEND_1"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_AMMO_EXTEND_1"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_AMMO_EXTEND_2",
@@ -225,9 +202,7 @@ const MODIFY_INTERNALS = [
 		"storage_multi_upper":4,
 		"storage_multi_lower":5,
 		"mass":20000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_AMMO_EXTEND_2"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_AMMO_EXTEND_2"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_AMMO_EXTEND_3",
@@ -238,9 +213,7 @@ const MODIFY_INTERNALS = [
 		"propellant_multi_lower":3,
 		"minimum_propellant_utilization_for_reduction":0.33,
 		"mass":35000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_AMMO_EXTEND_3"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_AMMO_EXTEND_3"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_NANO_1",
@@ -250,9 +223,7 @@ const MODIFY_INTERNALS = [
 		"ammo_multi_lower":4,
 		"minimum_ammo_utilization_for_reduction":0.33,
 		"mass":4500,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_NANO_1"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_NANO_1"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_NANO_2",
@@ -262,9 +233,7 @@ const MODIFY_INTERNALS = [
 		"ammo_multi_lower":2,
 		"minimum_ammo_utilization_for_reduction":0.33,
 		"mass":12000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_NANO_2"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_NANO_2"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_NANO_EXTEND_1",
@@ -274,9 +243,7 @@ const MODIFY_INTERNALS = [
 		"storage_multi_upper":9,
 		"storage_multi_lower":10,
 		"mass":10500,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_NANO_EXTEND_1"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_NANO_EXTEND_1"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_NANO_EXTEND_2",
@@ -286,9 +253,7 @@ const MODIFY_INTERNALS = [
 		"storage_multi_upper":4,
 		"storage_multi_lower":5,
 		"mass":25000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_NANO_EXTEND_2"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_NANO_EXTEND_2"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_NANO_EXTEND_3",
@@ -299,9 +264,7 @@ const MODIFY_INTERNALS = [
 		"propellant_multi_lower":3,
 		"minimum_propellant_utilization_for_reduction":0.33,
 		"mass":40000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_NANO_EXTEND_3"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_NANO_EXTEND_3"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_PROP_1",
@@ -309,9 +272,7 @@ const MODIFY_INTERNALS = [
 		"storage_multi_upper":9,
 		"storage_multi_lower":10,
 		"mass":1500,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_PROP_1"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_PROP_1"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_PROP_2",
@@ -319,9 +280,7 @@ const MODIFY_INTERNALS = [
 		"storage_multi_upper":31,
 		"storage_multi_lower":40,
 		"mass":7000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_PROP_2"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_PROP_2"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_PROP_EXTEND_1",
@@ -334,9 +293,7 @@ const MODIFY_INTERNALS = [
 		"minimum_ammo_utilization_for_reduction":0.33,
 		"minimum_nano_utilization_for_reduction":0.33,
 		"mass":3000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_PROP_EXTEND_1"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_PROP_EXTEND_1"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_PROP_EXTEND_2",
@@ -349,9 +306,7 @@ const MODIFY_INTERNALS = [
 		"minimum_ammo_utilization_for_reduction":0.33,
 		"minimum_nano_utilization_for_reduction":0.33,
 		"mass":8000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_PROP_EXTEND_2"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_PROP_EXTEND_2"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_PROP_EXTEND_3",
@@ -364,9 +319,7 @@ const MODIFY_INTERNALS = [
 		"minimum_ammo_utilization_for_reduction":0.33,
 		"minimum_nano_utilization_for_reduction":0.33,
 		"mass":15000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_PROP_EXTEND_3"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_PROP_EXTEND_3"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_CONSUMABLESPEED_1",
@@ -375,9 +328,7 @@ const MODIFY_INTERNALS = [
 		"nano_speed_multi_upper":7,
 		"nano_speed_multi_lower":4,
 		"mass":3800,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_CONSUMABLESPEED_1"
-		},
+		"display_system":{"name":"SYSTEM_HULLVAT_CONSUMABLESPEED_1"},
 	},
 	{
 		"system":"SYSTEM_HULLVAT_CONSUMABLESPEED_2",
@@ -385,10 +336,8 @@ const MODIFY_INTERNALS = [
 		"ammo_speed_multi_lower":2,
 		"nano_speed_multi_upper":5,
 		"nano_speed_multi_lower":2,
-		"crew_morale":-0.1,
-		"mass":9000,
-		"display_system":{
-			"name":"SYSTEM_HULLVAT_CONSUMABLESPEED_2"
-		},
+		"crew_morale":-0.2,
+		"mass":12000,
+		"display_system":{"name":"SYSTEM_HULLVAT_CONSUMABLESPEED_2"},
 	},
 ]

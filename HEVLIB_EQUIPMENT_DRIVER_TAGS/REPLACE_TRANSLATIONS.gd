@@ -466,8 +466,8 @@ const TRANSLATIONS = {
 			"version_hash": 576496090
 		},
 		"SYSTEM_CARGO_MOD_2K_SPECS": {
-			"string": "Cargo capacity: 2,000 kg / mineral (12,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 1,620 kg\nManufacturer: Sin Space Engineering",
-			"version_hash": 3992873750
+			"string": "Cargo capacity: 2,000 kg / mineral (12,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 1,600 kg\nManufacturer: Sin Space Engineering",
+			"version_hash": 3347972372
 		},
 		"SYSTEM_CARGO_MOD_4K": {
 			"string": "E-Prime Hold Rejoin",
@@ -478,8 +478,8 @@ const TRANSLATIONS = {
 			"version_hash": 323616069
 		},
 		"SYSTEM_CARGO_MOD_4K_SPECS": {
-			"string": "Cargo capacity: 4,000 kg / mineral (24,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 3,340 kg\nManufacturer: Enceladus Corporation",
-			"version_hash": 3179442623
+			"string": "Cargo capacity: 4,000 kg / mineral (24,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 4,300 kg\nManufacturer: Enceladus Corporation",
+			"version_hash": 1978285852
 		},
 		"SYSTEM_CARGO_MOD_6K": {
 			"string": "Conlido freightReady Hoppers",
@@ -490,8 +490,8 @@ const TRANSLATIONS = {
 			"version_hash": 4226783348
 		},
 		"SYSTEM_CARGO_MOD_6K_SPECS": {
-			"string": "Cargo capacity: 6,000 kg / mineral (36,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 5,560 kg\nManufacturer: Conlido RVM",
-			"version_hash": 1729976643
+			"string": "Cargo capacity: 6,000 kg / mineral (36,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 8,500 kg\nManufacturer: Conlido RVM",
+			"version_hash": 1125205792
 		},
 		"SYSTEM_CARGO_MOD_BOTH_MANUAL": {
 			"string": "Requires an MPU to properly utilise.\nPassively increases onboard processed cargo volume.",
@@ -518,12 +518,12 @@ const TRANSLATIONS = {
 			"version_hash": 3774452211
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_DESC": {
-			"string": "While the Cothon-217's experimental storage geometry was met with limited success, Conlido RVM was still keen on the concept. Agreements were made between ship manufacturers for trials and, false starts and missed deadlines not withstanding, the aMorphIV Hold Conversion Kit eventually entered the market.\n\nIts modular parts can be retrofitted to all ship systems currently available on the market, and employs the same fundamental principles as its vessel of origin.",
-			"version_hash": 579976662
+			"string": "While the Cothon-217's experimental storage geometry was met with limited success, Conlido RVM was still keen on the concept. Agreements were made between ship manufacturers for trials and, false starts and missed deadlines not withstanding, the aMorphIV Hold Conversion Kit eventually entered the market.\n\nIts modular parts can be retrofitted to all ship systems currently available on the market, and employs the same fundamental principles as its vessel of origin. The sheer amount of space used to fit a relatively ineffient mechanism has also provided the ability to fit additional drone components and ammunition around it's relatively hollow body.",
+			"version_hash": 3758504931
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_SPECS": {
-			"string": "Conversion mode: Divided to Dynamic \nConversion ratio: 2:1 (50% reduction) \nMass: 1,500 kg \nMechanism mass: 20 kg per tonne of processed space lost\nManufacturer: Conlido RVM",
-			"version_hash": 157192314
+			"string": "Conversion mode: Divided to Dynamic \nConversion ratio: 2:1 (50% reduction) \nMass: 1,500 kg \nMechanism mass: 10 kg per tonne of processed space lost\nAmmunition capacity addition: 20%\nDrone part capacity addition: 20% \nManufacturer: Conlido RVM",
+			"version_hash": 1957913619
 		},
 		"SYSTEM_CARGO_MOD_AMORPH5": {
 			"string": "THI MD-5",
@@ -534,20 +534,20 @@ const TRANSLATIONS = {
 			"version_hash": 113879615
 		},
 		"SYSTEM_CARGO_MOD_AMORPH5_SPECS": {
-			"string": "Conversion mode: Divided to Dynamic \nConversion ratio: 3:2 (33% reduction) \nMass: 2,500 kg\nMechanism mass: 75 kg per tonne of processed space lost \nManufacturer: Titan Heavy Industries",
-			"version_hash": 3672340114
+			"string": "Conversion mode: Divided to Dynamic \nConversion ratio: 3:2 (33% reduction) \nMass: 4,500 kg\nMechanism mass: 75 kg per tonne of processed space lost \nManufacturer: Titan Heavy Industries",
+			"version_hash": 2820366292
 		},
 		"SYSTEM_CARGO_MOD_AMORPH6": {
 			"string": "NDSBH",
 			"version_hash": 229190420
 		},
 		"SYSTEM_CARGO_MOD_AMORPH6_DESC": {
-			"string": "Nakamura Dynamics' Soft Body Hold is the ultimate dynamic conversion kit for divided holds, removing the default partitions and replacing them with a simple, yet effective rolling baffle system that's custom-commissioned according to a ship's specifications. Compressed air is used to create a frictionless cushion as the baffles move, and a control computer manages and predicts future geometry changes through a direct link to the cargo bay's processing unit and microseismic imaging system.",
-			"version_hash": 867446996
+			"string": "Nakamura Dynamics' Soft Body Hold is the ultimate dynamic conversion kit for divided holds, removing the default partitions and replacing them with a simple, yet effective rolling baffle system that's custom-commissioned according to a ship's specifications. Compressed air is used to create a frictionless cushion as the baffles move, and a control computer manages and predicts future geometry changes through a direct link to the cargo bay's processing unit and microseismic imaging system.\n\nThe size of this mechanism has the unfortunate side effect of requiring additional space from the ammunition and drone part containers, however is unobtrusive enough to only impair larger storage canisters.",
+			"version_hash": 2997698357
 		},
 		"SYSTEM_CARGO_MOD_AMORPH6_SPECS": {
-			"string": "Conversion mode: Divided to Dynamic \nConversion ratio: 6:5 (17% reduction) \nMass: 3,750 kg\nMechanism mass: 165 kg per tonne of processed space lost \nManufacturer: Nakamura Dynamics",
-			"version_hash": 2625558195
+			"string": "Conversion mode: Divided to Dynamic\nConversion ratio: 6:5 (17% reduction)\nMass: 7,750 kg\nMechanism mass: 300 kg per tonne of processed space lost\nAmmunition capacity reduction: 15%\nDrone part capacity reduction: 15%\nManufacturer: Nakamura Dynamics",
+			"version_hash": 3607801810
 		},
 		"SYSTEM_CARGO_MOD_AMORPH_MANUAL": {
 			"string": "Requires an MPU to properly utilise. \nConverts the mineral hold storage volume to Dynamic. \nIncreases or decreases total hold storage volume according to the conversion ratio. Percentage indicated in specification.\nDoes not require power or reactor heat.",
@@ -822,8 +822,8 @@ const TRANSLATIONS = {
 			"version_hash": 1824627807
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_2_SPECS": {
-			"string": "Consumable storage delivery speed: +150% \nDry mass: 9,000 kg\nManufacturer: Tetsuo Engineering",
-			"version_hash": 3987213318
+			"string": "Consumable storage delivery speed: +150% \nDry mass: 12,000 kg\nManufacturer: Tetsuo Engineering",
+			"version_hash": 2472109104
 		},
 		"SHIP_YME": {
 			"string": "Y-ME Fission Retrofit",
