@@ -1,3 +1,14 @@
+[2.11.0]
+
+1=* Rebalanced several of the ship internal modifier systems:
+1.1=* HULL VATS: All vats that reduce a storage by a percentage now only start reducing capacity when at or above 50% utilization, compared to the previous mark at 33% utilization.
+1.2=* MINERAL EXPANSION MODULES: Increased the mass of the E-Prime Hold Rejoin and Conlido freightReady Hoppers
+1.3=* AMORPHIC -> DIVIDED CONVERSION KITS: Given a slight morale boost
+1.4=* DIVIDED -> AMORPHIC CONVERSION KITS: Any units not using the Bender ratio will now get an increase or decrease to ammunition & drone capacities depending on whichever side of the ratio it sits.
+2=* KX37-RAM now uses the appropriate bender ratio for it's processed storage hold, decreasing it to 28,000 from 37,500
+3=* Organized ship sprites into a subdirectory
+4=* Optimized bay accessory processing
+
 [2.10.14]
 
 1=* Fixed issue where preprocessor and fabricator type bay accessories would throw errors in the log if the framerate was higher than the physics framerate.
