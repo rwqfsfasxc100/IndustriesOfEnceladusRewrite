@@ -31,13 +31,13 @@
 
 extends Node
 
-export  var type = "cargo.aux"
+export (String) var type = "cargo.aux"
 
-export var default = "SYSTEM_NONE"
+export (String) var default = "SYSTEM_NONE"
 
-var mounted:String = ""
+var mounted : String = ""
 
-var ship
+var ship : RigidBody2D
 
 func _ready():
 	ship = get_parent()

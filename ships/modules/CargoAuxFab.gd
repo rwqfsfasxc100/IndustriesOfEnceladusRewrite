@@ -50,72 +50,54 @@ const massDriverCostPerKg = {
 	"V":0.1
 }
 
-var massDriverCostCache = {}
-var droneCostCache = {}
+var massDriverCostCache : Dictionary = Dictionary()
+var droneCostCache : Dictionary = Dictionary()
 
-onready var printA = $PrintAudio
+onready var printA : AudioStreamPlayer = $PrintAudio
 
-onready var dronePrintCtr = dronePrintTime
-onready var bulletPrintCtr = bulletPrintTime
+onready var dronePrintCtr : float = dronePrintTime
+onready var bulletPrintCtr : float = bulletPrintTime
 
-var power = 0
+var power : float = 0
 
 func getStatus():
 	return 100
 func getPower():
 	return clamp(power, 0, 1)
 
-func tryToDraw(cost:Dictionary, unit:float)->bool:
-	var have = true
-	for m in cost:
-		var how = cost[m] * unit
+func tryToDraw(cost : Dictionary, unit : float) -> bool:
+	var ck : Array = cost.keys()
+	for m in ck:
+		var how : float = cost[m] * unit
 		if ship.getProcessedCargo(m) < how:
-			have = false
-	if not have:
-		return false
+			return false
 		
-	for m in cost:
-		var how = cost[m] * unit
-		ship.removeProcessedCargo(m, how)
+	for m in ck:
+		ship.removeProcessedCargo(m, cost[m] * unit)
 	return true
 
-var made_adjustment = false
+var fabricationRate : float = 100.0
+export (float) var tuneable_speed_min = 0.75
+export (float) var tuneable_speed_max = 2.5
 
-var has_modified = false
-
-var baseMineralEfficiency = 0
-var basekgps = 0
-var basePowerDrawPerKg = 0
-
-var fabricationRate = 100.0
-export var tuneable_speed_min = 0.75
-export var tuneable_speed_max = 2.5
-
-export var material_low = 0.5
-export var material_high = 3.0
-export var max_efficiency_reduction = 100
+export (float) var material_low = 0.5
+export (float) var material_high = 3.0
+export (float) var max_efficiency_reduction = 100.0
 
 func get_fabrication_rate() -> float:
 	return ship.getTunedValue(slotName, "IOE_TUNE_FAB_SPEED", fabricationRate)
 
-func powerFromRatio(x: float) -> float:
+func powerFromRatio(x : float) -> float:
 	return (( 1.0 / ( x * ( 3.0 - x )) - 1 ) * 1.8 + 2 )
 
 func get_power():
-	var dynamicKgps = get_fabrication_rate()
-	var ratio = dynamicKgps / fabricationRate
-	var powerDrawKw = powerDrawPrint * ratio
-	return powerDrawKw
+	return powerDrawPrint * (get_fabrication_rate() / fabricationRate)
 
-func material_efficiency():
-	var dynamicKgps = get_fabrication_rate()
-	var ratio = dynamicKgps / fabricationRate
-	var lv = range_lerp(ratio,material_low,material_high,0,1)
-	return lv * max_efficiency_reduction
+func material_efficiency() -> float:
+	return range_lerp(get_fabrication_rate() / fabricationRate,material_low,material_high,0,1) * max_efficiency_reduction
 
 func getTuneables():
-	var out = {}
-	out.merge({"IOE_TUNE_FAB_SPEED": {
+	return {"IOE_TUNE_FAB_SPEED": {
 		"type": "float", 
 		"min": ceil(fabricationRate * tuneable_speed_min), 
 		"max": ceil(fabricationRate * tuneable_speed_max), 
@@ -124,27 +106,21 @@ func getTuneables():
 		"current": get_fabrication_rate(), 
 		"unit": "%", 
 		"testProtocol": "cargo"
-	}})
-	return out
+	}}
 
 func getParameters():
-	var out = {}
-	var powerDrawKw = get_power()
-	var powerDrawHuman = ["%s" % [CurrentGame.formatThousands(powerDrawKw / 1000)], "MW"] if powerDrawKw > 1000 else ["%s" % [CurrentGame.formatThousands(powerDrawKw)], "kW"]
-	var speedRatio = float(fabricationRate / get_fabrication_rate())
-	var bpt = (bulletPrintTime*speedRatio)
-	var dpt = (dronePrintTime*speedRatio)
-	var ammoSpeed = (1/bpt) * massDriverUnit
-	var droneSpeed = (1/dpt) * droneUnit
-	out.merge({"IOE_TUNE_PARAMETER_PRINT_AMMO_SPEED":["%.1f" % ammoSpeed, "kg/s"]})
-	out.merge({"IOE_TUNE_PARAMETER_PRINT_DND_SPEED":["%.1f" % droneSpeed, "kg/s"]})
-	out.merge({"IOE_TUNE_PARAMETER_PRINT_POWER_DRAW": powerDrawHuman})
-	out.merge({"IOE_TUNE_PARAMETER_PRINT_MATERIAL_EFFICIENCY":["%.1f" % material_efficiency(), "%"]})
-	return out 
+	var powerDrawKw : float = get_power()
+	var speedRatio : float = float(fabricationRate / get_fabrication_rate())
+	return {
+		"IOE_TUNE_PARAMETER_PRINT_AMMO_SPEED" : ["%.1f" % ((1 / (bulletPrintTime * speedRatio)) * massDriverUnit), "kg/s"],
+		"IOE_TUNE_PARAMETER_PRINT_DND_SPEED" : ["%.1f" % ((1 / (dronePrintTime * speedRatio)) * droneUnit), "kg/s"],
+		"IOE_TUNE_PARAMETER_PRINT_POWER_DRAW" : ["%s" % [CurrentGame.formatThousands(powerDrawKw / 1000)], "MW"] if powerDrawKw > 1000 else ["%s" % [CurrentGame.formatThousands(powerDrawKw)], "kW"],
+		"IOE_TUNE_PARAMETER_PRINT_MATERIAL_EFFICIENCY" : ["%.1f" % material_efficiency(), "%"]
+	}
 
 
 func calculate_costs():
-	var modify = (float(material_efficiency()) / 100)
+	var modify : float = material_efficiency() / 100.0
 	for m in droneCostPerKg:
 		droneCostCache[m] = float(droneCostPerKg[m]) * (1 + modify)
 	for m in massDriverCostPerKg:
@@ -165,30 +141,23 @@ func _ready():
 	if not removing:
 		if not is_ready_to_build:
 			yield(self,"do_build_system")
-		var processor
-		var current_mpu:String = ship.getConfig("cargo.equipment","")
+		var current_mpu : String = ship.getConfig("cargo.equipment","")
 		calculate_costs()
 		for node in ship.get_children():
 			if "systemName" in node and node.systemName == current_mpu and "mineralEfficiency" in node and "kgps" in node and "powerDrawPerKg" in node:
-				processor = node
-		if processor:
-			baseMineralEfficiency = processor.mineralEfficiency
-			basekgps = processor.kgps
-			basePowerDrawPerKg = processor.powerDrawPerKg
-			modifyProcessor(processor,basekgps,basePowerDrawPerKg)
-	
+				modifyProcessor(node,node.kgps,node.powerDrawPerKg)
+				break
 
-func _physics_process(delta):
-	
+func _physics_process(delta : float):
 	if enabled:
 		if Tool.claim(ship):
-			var pwr = get_power()
-			var speedRatio = float(fabricationRate / get_fabrication_rate())
-			var newBulletPrintTime = (bulletPrintTime*speedRatio)
-			var newDronePrintTime = (dronePrintTime*speedRatio)
+			var pwr : float = get_power()
+			var speedRatio : float = float(fabricationRate / get_fabrication_rate())
+			var newBulletPrintTime : float = (bulletPrintTime * speedRatio)
+			var newDronePrintTime : float = (dronePrintTime * speedRatio)
 			
-			var scaledBulletUnit = massDriverUnit
-			var scaledDroneUnit = droneUnit
+			var scaledBulletUnit : float = massDriverUnit
+			var scaledDroneUnit : float = droneUnit
 			
 			if newBulletPrintTime < delta:
 				scaledBulletUnit *= (delta/newBulletPrintTime)
@@ -198,13 +167,13 @@ func _physics_process(delta):
 			
 			if ship.droneParts + scaledDroneUnit <= ship.dronePartsMax and pwr > 0:
 				if dronePrintCtr < newDronePrintTime:
-					var p = pwr * delta
+					var p : float = pwr * delta
 					if ship.drawEnergy(p) >= p * 0.9:
 						dronePrintCtr += delta
 						
 			if ship.massDriverAmmo + scaledBulletUnit <= ship.massDriverAmmoMax and pwr > 0:
 				if bulletPrintCtr < newBulletPrintTime:
-					var p = pwr * delta
+					var p : float = pwr * delta
 					if ship.drawEnergy(p) >= p * 0.9:
 						bulletPrintCtr += delta
 					
@@ -227,17 +196,8 @@ func _physics_process(delta):
 			Tool.release(ship)
 
 
-func modifyProcessor(processor,nodeKGPS,nodePower):
-	
-	var clp = clamp(modify_kgps_percent_multi,10,1000)
-	var cc = clp/100.0
-	var pl = nodeKGPS * cc
-	var om = pl + modify_kgps_add
-	var newKGPS = int(pl)
-	
-	var powerFactor = float((float(newKGPS)/float(nodeKGPS)))
-	var newPower = int(nodePower * powerFactor)
-	
+func modifyProcessor(processor : Node2D,nodeKGPS : int,nodePower : float):
+	var newKGPS : int = nodeKGPS * int((clamp(modify_kgps_percent_multi, 10, 1000) / 100.0))
 	if newKGPS != 100.0 or modify_kgps_add != 0.0:
-		processor.set("powerDrawPerKg",newPower)
+		processor.set("powerDrawPerKg",int(nodePower * (newKGPS / float(nodeKGPS))))
 		processor.set("kgps",newKGPS)

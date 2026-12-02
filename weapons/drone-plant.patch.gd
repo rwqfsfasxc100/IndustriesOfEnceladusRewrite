@@ -33,15 +33,15 @@ extends "res://weapons/drone-plant.gd"
 
 func getTuneables():
 	if droneFunction == "repair":
-		return {}
+		return Dictionary()
 	
-	var opts = {
+	var opts : Dictionary = {
 		"TUNE_RANGE_MIN":{
 			"type":"float", 
 			"min":0, 
-			"max":maxDroneDistance / 10,
+			"max": maxDroneDistance / 10,
 			"step":10, 
-			"default":minDroneDistance / 10, 
+			"default": minDroneDistance / 10, 
 			"current":getRangeMin(), 
 			"unit":"m", 
 			"testProtocol":"drone"
@@ -49,9 +49,9 @@ func getTuneables():
 		"TUNE_RANGE_MAX":{
 			"type":"float", 
 			"min":0, 
-			"max":maxDroneDistance / 10,
+			"max": maxDroneDistance / 10,
 			"step":10, 
-			"default":maxDroneDistance / 10,
+			"default": maxDroneDistance / 10,
 			"current":getRangeMax(), 
 			"unit":"m", 
 			"testProtocol":"drone"
@@ -59,20 +59,20 @@ func getTuneables():
 	}
 	match droneFunction:
 		"haul":
-			opts.TUNE_RANGE_KEEP_AWAY = {
+			opts["TUNE_RANGE_KEEP_AWAY"] = {
 				"type":"float", 
 				"min":0, 
-				"max":maxDroneDistance / 20, 
+				"max": maxDroneDistance / 20, 
 				"step":10, 
 				"default": 50, 
 				"current": getMinProximity(), 
 				"unit":"m", 
 				"testProtocol":"drone"
 			}
-			opts.TUNE_SLOW_ZONE = {
+			opts["TUNE_SLOW_ZONE"] = {
 				"type":"float", 
 				"min":0, 
-				"max":maxDroneDistance / 10, 
+				"max": maxDroneDistance / 10, 
 				"step":10, 
 				"default": 100, 
 				"current": getProximity(), 

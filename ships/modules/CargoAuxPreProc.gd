@@ -31,21 +31,21 @@
 
 extends "res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxBase.gd"
 
-export  var ventTime = 0.5
-export  var massDamageScale = 20.0
+export (float) var ventTime = 0.5
+export (float) var massDamageScale = 20.0
 export (float, 0, 1000, 0.5) var self_kgps = 100.0
-export  var powerDrawPerKg = 100
+export (int) var powerDrawPerKg = 100
 export (int, 50, 150) var modify_mineralEfficiency = 100
 export (float, 0, 1, 0.05) var self_remassEfficiency = 0.5
 export (int) var modify_kgps_add = 0
-export  (int, 10, 1000, 1) var modify_kgps_percent_multi = 100
+export (int, 10, 1000, 1) var modify_kgps_percent_multi = 100
 
 export (float) var tuneable_speed_min = 0.5
 export (float) var tuneable_speed_max = 1.5
 
 export (float,0.1,1.0,0.05) var minimum_filler_content = 0.30
 
-export (int,-50,50,1) var tunable_mpu_min = -15
+export (int, -50, 50,1) var tunable_mpu_min = -15
 export (int,-50,50,1) var tunable_mpu_max = 15
 
 export (int, 5, 75, 1) var max_ores_processing = 10
@@ -53,70 +53,54 @@ export (float, 0,20,0.05) var ore_swapover_time = 5.0
 export (float) var ore_swapover_fade_time = 0.33
 export (float) var swapover_color_fade_scale = 3.0
 
-export  var enabled = true
+export (bool) var enabled = true
 
 
-var power = 0.0
+var power : float = 0.0
 
 func getStatus():
 	return 100
+
 func getPower():
 	if bayCount:
-		var pv = clamp(power / min(bayCount,max_ores_processing), 0, 1)
-		var sv = swapover_fade * swapover_color_fade_scale
-		return clamp(pv - (sv * pv),0,1)
+		var pv : float = clamp(power / min(bayCount,max_ores_processing), 0, 1)
+		return clamp(pv - (swapover_fade * swapover_color_fade_scale * pv), 0, 1)
 	return 0.0
 
 func get_minimum_filler_content():
-	var base = minimum_filler_content
-	var dynamicKgps = get_preprocessor_kgps()
-	var ratio = dynamicKgps / self_kgps
-	base = pow(base,2.0 - ratio)
-	var b2 = base / 1.5
-	return clamp(b2,0.05,1.0)
-
-
+	return clamp(pow(minimum_filler_content, 2.0 - (get_preprocessor_kgps() / minimum_filler_content)) / 1.5, 0.05, 1.0)
 
 func get_preprocessor_kgps() -> float:
 	return ship.getTunedValue(slotName, "IOE_TUNE_PREPROC_RECLAIM", self_kgps)
 
 func get_preprocessor_efficiency() -> float:
-	var tuned = ship.getTunedValue(slotName, "IOE_TUNE_PREPROC_RECLAIM", self_kgps)
-	var val = pow(self_remassEfficiency,tuned / self_kgps)
-	return val
+	return pow(self_remassEfficiency,ship.getTunedValue(slotName, "IOE_TUNE_PREPROC_RECLAIM", self_kgps) / self_kgps)
 
-func powerFromRatio(x: float) -> float:
+func powerFromRatio(x : float) -> float:
 	return ((1.0 / (x * (2.0 - x)) - 1) * 1.8 + 1)
 
 func get_power():
-	var dynamicKgps = get_preprocessor_kgps()
-	var ratio = dynamicKgps / self_kgps
-	var pv = powerFromRatio(ratio) * dynamicKgps
-	var powerDrawKw = (powerDrawPerKg * pv)/self_kgps
-	return powerDrawKw
+	var dynamicKgps : float = get_preprocessor_kgps()
+	return (powerDrawPerKg * powerFromRatio(dynamicKgps / self_kgps) * dynamicKgps) / self_kgps
 
 func getParameters():
 	if self_kgps == 0 or powerDrawPerKg == 0:
-		return {}
+		return Dictionary()
 	
-	var out = {}
+	var out : Dictionary = Dictionary()
 	if self_remassEfficiency > 0.0 or self_kgps > 0.0:
-		var powerDrawKw = get_power()
-		var powerDrawHuman = ["%s" % [CurrentGame.formatThousands(powerDrawKw / 1000)], "MW"] if powerDrawKw > 1000 else ["%s" % [CurrentGame.formatThousands(powerDrawKw)], "kW"]
-		out.merge({"IOE_TUNE_PARAMETER_PREPROC_MELT_REMASS_EFFICIENCY": ["%.1f" % [(get_preprocessor_efficiency() * 100.0)], "%"]})
-		out.merge({"IOE_TUNE_PARAMETER_PREPROC_MELT_POWER_DRAW": powerDrawHuman})
+		var powerDrawKw : float = get_power()
+		out["IOE_TUNE_PARAMETER_PREPROC_MELT_REMASS_EFFICIENCY"] = ["%.1f" % [(get_preprocessor_efficiency() * 100.0)], "%"]
+		out["IOE_TUNE_PARAMETER_PREPROC_MELT_POWER_DRAW"] = ["%s" % [CurrentGame.formatThousands(powerDrawKw / 1000)], "MW"] if powerDrawKw > 1000.0 else ["%s" % [CurrentGame.formatThousands(powerDrawKw)], "kW"]
 		if minimum_filler_content < 1.0:
-			
-			out.merge({"IOE_TUNE_PARAMETER_PREPROC_CHUNK_WATER_MASS_CEILING": ["%.1f" % (get_minimum_filler_content() * 100), "%"]})
-		
+			out["IOE_TUNE_PARAMETER_PREPROC_CHUNK_WATER_MASS_CEILING"] = ["%.1f" % (get_minimum_filler_content() * 100), "%"]
 	return out
 
 func getTuneables():
 	if self_kgps <= 0.0 or powerDrawPerKg <= 0.0:
-		return {}
-	var out = {}
+		return Dictionary()
 	if self_remassEfficiency > 0.0:
-		out.merge({"IOE_TUNE_PREPROC_RECLAIM": {
+		return {"IOE_TUNE_PREPROC_RECLAIM": {
 			"type": "float", 
 			"min": ceil(float(self_kgps) * tuneable_speed_min), 
 			"max": ceil(float(self_kgps) * tuneable_speed_max), 
@@ -125,73 +109,59 @@ func getTuneables():
 			"current": get_preprocessor_kgps(), 
 			"unit": "kg/s", 
 			"testProtocol": "cargo"
-		}})
-	return out
-
-var processor = null
+		}}
+	return Dictionary()
 
 func _ready():
 	if not removing:
 		if not is_ready_to_build:
 			yield(self,"do_build_system")
-		var shipSystems:Dictionary = ship.getSystems()
-		var current_mpu:String = ship.getConfig("cargo.equipment","")
+		var shipSystems : Dictionary = ship.getSystems()
+		var current_mpu : String = ship.getConfig("cargo.equipment","")
 		for sys in shipSystems.keys():
-			var node:Dictionary = shipSystems[sys]
+			var node : Dictionary = shipSystems[sys]
 			if node.name == current_mpu:
-				processor = node.ref
-		if processor:
-			baseMineralEfficiency = processor.mineralEfficiency
-			basekgps = processor.kgps
-			basePowerDrawPerKg = processor.powerDrawPerKg
-			modifyProcessor()
+				modifyProcessor(node.ref)
+				break
 
-onready var ventRemass = $VentRemass
-onready var ventMineral = $VentMineral
-onready var processingA = $Processing
-onready var proStart = $ProStart
-onready var proStop = $ProStop
-onready var swap = $Swap
+onready var ventRemass : Particles2D = $VentRemass
+onready var ventMineral : Particles2D = $VentMineral
+onready var processingA : AudioStreamPlayer = $Processing
+onready var proStart : AudioStreamPlayer = $ProStart
+onready var proStop : AudioStreamPlayer = $ProStop
+onready var swap : AudioStreamPlayer = $Swap
 
-var ventingMineral = 0.0
-
-var baseMineralEfficiency = 0
-var basekgps = 0
-var basePowerDrawPerKg = 0
-
+var ventingMineral : float = 0.0
 var swapover_fade = 0.0
 var swapover_direction = false
 var swapover_time = 0.0
 
-var conserved_isproc = false
+var conserved_isproc : bool = false
 
-func _physics_process(delta):
+func _physics_process(delta : float):
 	ventingMineral = max(0, ventingMineral - delta)
 
-	var venting = false
-	var isproc = false
+	var venting : bool = false
+	var isproc : bool = false
 	
 	if enabled:
 		if (self_remassEfficiency > 0.0 or self_kgps > 0.0):
-			var current_kgps = get_preprocessor_kgps()
-			var current_powerdraw = get_power()
-			var current_remassefficiency = get_preprocessor_efficiency()
-			var forProcessing = get_processable_object(delta)
-			var minFillContent = get_minimum_filler_content()
+			var current_kgps : float = get_preprocessor_kgps()
+			var current_powerdraw : float = get_power()
+			var current_remassefficiency : float = get_preprocessor_efficiency()
+			var forProcessing : Array = get_processable_object(delta)
+			var minFillContent : float = get_minimum_filler_content()
 			if not swapover_time > 0.0:
-				var pvCache = 0.0
+				var pvCache : float = 0.0
 				for p in forProcessing:
 					if Tool.claim(p):
 						if "fillerContent" in p:
 							if p.fillerContent > minFillContent:
-								var fillerMass = p.fillerContent * p.mass
-								var mineralMass = p.mineralContent * p.mass
-								var procDelta = min(fillerMass, delta * current_kgps / 1000)
-								var requiredPower = procDelta * current_powerdraw * 100
-								var gotPower = ship.drawEnergy(requiredPower)
-								if gotPower / requiredPower > 0.9:
-									var nm = max(mineralMass, p.mass - procDelta)
-									
+								var mineralMass : float = p.mineralContent * p.mass
+								var procDelta : float = min(p.fillerContent * p.mass, delta * current_kgps / 1000)
+								var requiredPower : float = procDelta * current_powerdraw * 100
+								if ship.drawEnergy(requiredPower) / requiredPower > 0.9:
+									var nm : float = max(mineralMass, p.mass - procDelta)
 									if nm > 0:
 										p.mass = nm
 										p.mineralContent = mineralMass / nm
@@ -199,11 +169,10 @@ func _physics_process(delta):
 									p.fillerContent = 1 - p.mineralContent
 									if p.fillerContent <= minFillContent:
 										ventingMineral = ventTime
-									var newMass = max(mineralMass, p.mass - procDelta)
-									var massChange = p.mass - newMass
-									var shipRemass = ship.reactiveMass
-									var procRemass = massChange * 1000 * current_remassefficiency
-									var newRemass = clamp(shipRemass + procRemass, 0, ship.reactiveMassMax)
+									var massChange : float = p.mass - max(mineralMass, p.mass - procDelta)
+									var shipRemass : float = ship.reactiveMass
+									var procRemass : float = massChange * 1000 * current_remassefficiency
+									var newRemass : float = clamp(shipRemass + procRemass, 0, ship.reactiveMassMax)
 									ship.reactiveMass = newRemass
 									isproc = true
 									pvCache += 1.0
@@ -211,15 +180,14 @@ func _physics_process(delta):
 									ship.cargoMass = max(ship.cargoMass - massChange * 1000, 0)
 						else :
 							if p.has_method("getScan") and p.getScan() == "H2O" and p.has_method("applyEnergyDamage"):
-								var mad = max(1, p.mass / massDamageScale)
-								var proc = min(p.mass, delta * current_kgps / 1000) * mad
-								var requiredPower = proc * current_powerdraw * 1000 * delta * 60
-								var gotPower = ship.drawEnergy(requiredPower)
-								var prm = ship.reactiveMass
+								var proc : float = min(p.mass, delta * current_kgps / 1000) * max(1, p.mass / massDamageScale)
+								var requiredPower : float = proc * current_powerdraw * 1000 * delta * 60
+								var gotPower : float = ship.drawEnergy(requiredPower)
 								if gotPower / requiredPower > 0.9:
+									var prm : float = ship.reactiveMass
 									p.applyEnergyDamage(gotPower, p.global_position, delta)
-									var st = current_remassefficiency * proc * 1000
-									var nrm = clamp(prm + st, 0, ship.reactiveMassMax)
+									var st : float = current_remassefficiency * proc * 1000
+									var nrm : float = clamp(prm + st, 0, ship.reactiveMassMax)
 									ship.reactiveMass = nrm
 									isproc = true
 									pvCache += 1.0
@@ -253,13 +221,14 @@ func _physics_process(delta):
 				proStop.play()
 
 
-func modifyProcessor():
-	var newMinEff:float = clamp(baseMineralEfficiency * (modify_mineralEfficiency/100.0), 0.05, 0.995) if baseMineralEfficiency > 0.0 else 0.0
-	var cc:float = clamp(modify_kgps_percent_multi,10,1000)/100.0
-	var newKGPS:int = int(round(max((basekgps * cc) + modify_kgps_add,5)))
+func modifyProcessor(processor : Node2D):
+	var baseMineralEfficiency : float = processor.mineralEfficiency
+	var newMinEff : float = clamp(baseMineralEfficiency * (modify_mineralEfficiency/100.0), 0.05, 0.995) if baseMineralEfficiency > 0.0 else 0.0
+	var cc : float = clamp(modify_kgps_percent_multi,10,1000)/100.0
+	var newKGPS : int = int(round(max((processor.kgps * cc) + modify_kgps_add,5)))
 	
-	var rt:float = (baseMineralEfficiency/newMinEff) if newMinEff > 0.0 else 1.0
-	var newPower:float = pow(basePowerDrawPerKg / 10.0,2.0 - rt) * 10.0 * cc
+	var rt : float = (baseMineralEfficiency/newMinEff) if newMinEff > 0.0 else 1.0
+	var newPower : float = pow(processor.powerDrawPerKg / 10.0,2.0 - rt) * 10.0 * cc
 	
 	if modify_mineralEfficiency != 100:
 		processor.setEfficiency(newMinEff)
@@ -268,15 +237,15 @@ func modifyProcessor():
 	if rt != 1:
 		processor.setPower(newPower)
 
-var counter:float = 0.0
-var bayCount:int = 0
-var current_indexes:Array = []
-func get_processable_object(delta):
-	var cargo:Array = ship.cargo
-	var s:int = cargo.size()
+var counter : float = 0.0
+var bayCount : int = 0
+var current_indexes : Array = Array()
+func get_processable_object(delta : float):
+	var cargo : Array = ship.cargo
+	var s : int = cargo.size()
 	if s:
 		if s > max_ores_processing:
-			var lucky:Array = []
+			var lucky : Array = Array()
 			if s == bayCount:
 				counter += delta
 				if counter > (ore_swapover_time + ore_swapover_fade_time):
@@ -308,7 +277,7 @@ func get_processable_object(delta):
 			current_indexes = cargo
 			return cargo
 	bayCount = 0
-	return []
+	return Array()
 	
 	
 

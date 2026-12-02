@@ -40,23 +40,23 @@ func _ready():
 	call_deferred("_synchronize_styles")
 
 func _synchronize_styles() -> void:
-	var parent := get_parent()
+	var parent : Node = get_parent()
 	if not parent:
 		return
 
-	var siblings := parent.get_children()
-	var my_index := get_index()
+	var siblings : Array = parent.get_children()
+	var my_index : int = get_index()
 	
-	var sibling_label: Label = null
-	var sibling_unit: Label = null
+	var sibling_label : Label = null
+	var sibling_unit : Label = null
 
 	if my_index > 0:
-		var prev_node = siblings[my_index - 1]
+		var prev_node : Node = siblings[my_index - 1]
 		if prev_node is Label:
 			sibling_label = prev_node
 
 	if my_index < siblings.size() - 1:
-		var next_node = siblings[my_index + 1]
+		var next_node : Node = siblings[my_index + 1]
 		if next_node is Label:
 			sibling_unit = next_node
 
@@ -64,7 +64,7 @@ func _synchronize_styles() -> void:
 	var found_warn_color = null
 	var found_err_color = null
 	var found_label_color: Color
-	var has_label_color := false
+	var has_label_color : bool = false
 
 	for child in siblings:
 		if child == self or child == sibling_label or child == sibling_unit:

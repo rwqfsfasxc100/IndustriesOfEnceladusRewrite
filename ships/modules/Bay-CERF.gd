@@ -31,13 +31,13 @@
 
 extends Node2D
 
-export var command = "x"
-export var openTime = 1.0
+export (String) var command = "x"
+export (float) var openTime = 1.0
 
-var open = 0.0
-var target = 0.0
-var base_rotation = PI
-var ship
+var open : float = 0.0
+var target : float = 0.0
+var base_rotation : float = PI
+var ship : RigidBody2D
 
 func _ready():
 	ship = get_parent()
@@ -46,13 +46,13 @@ func _ready():
 func fire(p):
 	target = p
 
-var last = 0
+var last : float = 0
 func avFeedback():
 	last = open
 
-func _physics_process(delta):
+func _physics_process(delta : float):
 	
-	var d = delta / openTime
+	var d : float = delta / openTime
 	if open < target:
 		open += d
 	if open > target:

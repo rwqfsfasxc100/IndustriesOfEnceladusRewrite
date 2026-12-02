@@ -9,8 +9,6 @@ repairReplacementPrice = 3850000
 repairFixPrice = 50000
 mass = 10500
 systemName = "SYSTEM_CARGO_AUX_BIGFAB"
-ammoStorage = 5000.0
-droneStorage = 5000.0
 dronePrintTime = 0.005
 bulletPrintTime = 1.8
 powerDrawPrint = 210000.0
@@ -18,7 +16,4 @@ tuneable_speed_min = 0.75
 tuneable_speed_max = 2.5
 material_low = 0.5
 material_high = 3.0
-max_efficiency_reduction = 95
-
-[node name="Mirror" parent="." index="0"]
-visible = false
+max_efficiency_reduction = 100.0

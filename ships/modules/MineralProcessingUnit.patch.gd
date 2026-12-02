@@ -1,8 +1,8 @@
 extends "res://ships/modules/MineralProcessingUnit.gd"
 
-var bkgps = 0.0
-var bmineralefficiency = 0.0
-var bpower = 0.0
+var bkgps : float = 0.0
+var bmineralefficiency : float = 0.0
+var bpower : float = 0.0
 
 func _enter_tree():
 	bkgps = float(kgps)
@@ -18,22 +18,17 @@ func setEfficiency(m):
 func setPower(p):
 	powerDrawPerKg = p
 
-func getKgps(default = true) -> float:
-	var modify = 1.0
-	var base = ship.getTunedValue(slotName, "TUNE_MPU_SPEED", bkgps)
-	if default:
-		modify = kgps/bkgps
-	var speed = base * modify
-	return speed
+func getKgps(default : bool = true) -> float:
+	return ship.getTunedValue(slotName, "TUNE_MPU_SPEED", bkgps) * (kgps / bkgps if default else 1.0)
 
 func getTuneables():
 	return {
 		"TUNE_MPU_SPEED": {
 			"type": "float", 
-			"min": float(bkgps) * 0.5, 
-			"max": float(bkgps) * 1.5, 
-			"step": ceil(float(bkgps) / 100), 
-			"default": bkgps, 
+			"min": bkgps * 0.5, 
+			"max": bkgps * 1.5, 
+			"step": ceil(bkgps / 100.0), 
+			"default": int(bkgps), 
 			"current": getKgps(false), 
 			"unit": "kg/s", 
 			"testProtocol": "cargo"

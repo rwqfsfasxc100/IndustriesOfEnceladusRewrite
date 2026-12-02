@@ -45,5 +45,4 @@ func sensorGet(sensor):
 			return getProcessedCargoMass() / sensorGet("hold")
 		"crew.quality":
 			return crewMoraleBonus + 1
-		_:
-			return .sensorGet(sensor)
+	return .sensorGet(sensor)

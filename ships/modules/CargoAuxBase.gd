@@ -48,23 +48,22 @@ export (bool) var mirrorVertical = false
 export (Vector2) var mirrorCentreOffset = Vector2(0,0)
 var set_rot = 0.0
 
-var pointers
+onready var pointers : HevLibPointers = ModLoader._savedObjects[0]
 
-var ship
-
-var removing:bool = false
+var ship : RigidBody2D
 
 signal do_build_system
 
-var is_ready_to_build:bool = true
+var is_ready_to_build : bool = true
+
+var removing : bool = false
 
 func _ready():
-	pointers = ModLoader._savedObjects[0]
 	ship = getShip()
-	self.name = systemName
+	name = systemName
 	ship.registerCapability(slot, systemName)
-	var removing:bool = ship.getConfig(slot,"") != systemName
-	if removing:
+	if ship.getConfig(slot,"") != systemName:
+		removing = true
 		Tool.remove(self)
 	else:
 		visible = true
@@ -79,52 +78,36 @@ func _ready():
 func make_mirror():
 	if ship.getConfig(slot,"") == systemName and mirrorCollider:
 		if set_rot != 0.0:
-			self.rotation = -deg2rad(set_rot)
-			var current_pos = self.position
-			var new_position = pointers.Math.__rotate_point(current_pos,set_rot)
-			self.position = new_position
+			rotation = -deg2rad(set_rot)
+			position = pointers.Math.__rotate_point(position, set_rot)
 		
-		var colliderName = systemName + "_COLLIDER_MIRROR"
-		var node = ship.get_node_or_null(colliderName)
-		var selfScale = self.scale
-		if node:
-			node.set_polygon(make_poly())
-			node.set_position(modify_position())
-			node.rotation = deg2rad(set_rot)
-			node.scale = selfScale
-		else:
-			var copy = CollisionPolygon2D.new()
-			copy.name = colliderName
-			copy.visible = true
-			copy.z_index = self.z_index
-			copy.set_polygon(make_poly())
-			copy.set_build_mode(self.build_mode)
-			copy.set_disabled(false)
-			copy.set_one_way_collision(self.one_way_collision)
-			copy.set_one_way_collision_margin(self.one_way_collision_margin)
-			copy.scale = selfScale
-			copy.set_position(modify_position())
-			copy.rotation = deg2rad(set_rot)
-			copy.set_script(null)
-			ship.call_deferred("add_child",copy)
-			$Mirror.visible = false
-			$Mirror.disabled = true
+		var copy : CollisionPolygon2D = CollisionPolygon2D.new()
+		copy.name = systemName + "_COLLIDER_MIRROR"
+		copy.visible = true
+		copy.z_index = self.z_index
+		copy.set_polygon(make_poly())
+		copy.set_build_mode(self.build_mode)
+		copy.set_disabled(false)
+		copy.set_one_way_collision(self.one_way_collision)
+		copy.set_one_way_collision_margin(self.one_way_collision_margin)
+		copy.scale = scale
+		copy.set_position(modify_position())
+		copy.rotation = deg2rad(set_rot)
+		copy.set_script(null)
+		ship.call_deferred("add_child",copy)
 
 func modify_position() -> Vector2:
-	var selfPos = self.get_position()
-	var rv = (1.0/2)*float(set_rot)
-	var modifyP = pointers.Math.__rotate_point(selfPos,rv)
+	var modifyP : Vector2 = pointers.Math.__rotate_point(position,float(set_rot) * 0.5)
 	if mirrorVertical:
 		modifyP[1] = -modifyP[1]
 	else:
 		modifyP[0] = -modifyP[0]
-	var newpos = modifyP + mirrorCentreOffset
-	return newpos
+	return modifyP + mirrorCentreOffset
 
 func make_poly() -> PoolVector2Array:
-	var poly = self.polygon
+	var poly : PoolVector2Array = polygon
 	for i in poly.size():
-		var vec:Vector2 = poly[i]
+		var vec : Vector2 = poly[i]
 		if mirrorVertical:
 			poly[i] = Vector2(vec.x,-vec.y)
 		else:
@@ -132,7 +115,7 @@ func make_poly() -> PoolVector2Array:
 	return poly
 
 func getShip():
-	var c = self
+	var c : Node = self
 	while not c.has_method("getConfig") and c != null:
 		c = c.get_parent()
 	return c

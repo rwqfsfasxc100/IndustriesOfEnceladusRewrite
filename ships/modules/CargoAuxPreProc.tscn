@@ -137,7 +137,3 @@ volume_db = 2.5
 pitch_scale = 0.2
 bus = "SFX"
 script = ExtResource( 7 )
-
-[node name="Mirror" parent="." index="6"]
-visible = false
-disabled = true
