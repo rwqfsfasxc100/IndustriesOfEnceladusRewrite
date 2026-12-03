@@ -1,3 +1,7 @@
+[2.11.2]
+
+1=* Updated the ATE-CLAW's hull shader path.
+
 [2.11.1]
 
 1=* Increased the minimum operating temperature of the Tsukuyomi-class Frigate, which should make it able to produce slightly more power when above 3000 Kelvin
