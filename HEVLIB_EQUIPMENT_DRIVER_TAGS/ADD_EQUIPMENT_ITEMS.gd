@@ -35,8 +35,9 @@ const _000 = {
 	"manual":"SYSTEM_SALVAGE_ARM_MANUAL",
 	"test_protocol":"arm",
 	"warn_if_electric_below":100,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"EQUIPMENT_MANIPULATOR_LIGHT",
+	"slot_type":"HARDPOINT",
+	"alignment":"ALIGNMENT_CENTER",
 }
 
 const _001 = {
@@ -65,13 +66,13 @@ const _002 = {
 
 const _003 = {
 	"system":"SYSTEM_SALVAGE_ARM_HEAVY",
-	"manual":"SYSTEM_SALVAGE_ARM_MANUAL",
 	"price":125000,
+	"manual":"SYSTEM_SALVAGE_ARM_MANUAL",
 	"test_protocol":"arm",
 	"warn_if_electric_below":100,
+	"equipment_type":"EQUIPMENT_MANIPULATION_ARMS",
 	"slot_type":"HARDPOINT",
 	"alignment":"ALIGNMENT_CENTER",
-	"equipment_type":"EQUIPMENT_MANIPULATION_ARMS",
 }
 
 const _004 = {
@@ -129,13 +130,13 @@ const _008 = {
 
 const _009 = {
 	"system":"SYSTEM_MWTIGHTBEAM_PDT-R",
+	"price":265000,
 	"name_override":"SYSTEM_MWTIGHTBEAM_PDT",
 	"manual":"SYSTEM_PDMWG_MANUAL",
-	"price":265000,
 	"test_protocol":"pdt",
+	"equipment_type":"EQUIPMENT_TURRETS",
 	"slot_type":"HARDPOINT",
 	"alignment":"ALIGNMENT_RIGHT",
-	"equipment_type":"EQUIPMENT_TURRETS",
 }
 
 const _010 = {
@@ -153,16 +154,16 @@ const _010 = {
 
 const _011 = {
 	"system":"SYSTEM_PDTL-L",
+	"price":300000,
 	"name_override":"SYSTEM_PDTL",
 	"manual":"SYSTEM_PDTL_MANUAL",
-	"price":300000,
 	"test_protocol":"pdt",
-	"slot_type":"HARDPOINT",
-	"alignment":"ALIGNMENT_LEFT",
-	"warn_if_electric_below":100,
 	"story_flag":"hardware.nakamura",
 	"story_flag_min":5,
+	"warn_if_electric_below":100,
 	"equipment_type":"EQUIPMENT_TURRETS",
+	"slot_type":"HARDPOINT",
+	"alignment":"ALIGNMENT_LEFT",
 }
 
 const _012 = {
@@ -191,119 +192,119 @@ const _013 = {
 
 const _014 = {
 	"system":"SYSTEM_DND_HARVHAUL",
-	"manual":"SYSTEM_DND_HAUL_MANUAL",
 	"price":525000,
+	"manual":"SYSTEM_DND_HAUL_MANUAL",
 	"test_protocol":"drone",
 	"warn_if_electric_below":50,
-	"slot_type":"HARDPOINT",
 	"equipment_type":"EQUIPMENT_NANODRONES",
+	"slot_type":"HARDPOINT",
 }
 
 const _015 = {
 	"system":"SYSTEM_EXODYN-L",
+	"price":132500,
 	"name_override":"SYSTEM_EXODYN",
 	"manual":"SYSTEM_EXSTORAGE_MANUAL",
-	"price":132500,
 	"test_protocol":"detach",
+	"equipment_type":"EQUIPMENT_CARGO_CONTAINER",
 	"slot_type":"HARDPOINT",
 	"alignment":"ALIGNMENT_LEFT",
-	"equipment_type":"EQUIPMENT_CARGO_CONTAINER",
 }
 
 const _016 = {
 	"system":"SYSTEM_EXODYN-R",
+	"price":132500,
 	"name_override":"SYSTEM_EXODYN",
 	"manual":"SYSTEM_EXSTORAGE_MANUAL",
-	"price":132500,
 	"test_protocol":"detach",
+	"equipment_type":"EQUIPMENT_CARGO_CONTAINER",
 	"slot_type":"HARDPOINT",
 	"alignment":"ALIGNMENT_RIGHT",
-	"equipment_type":"EQUIPMENT_CARGO_CONTAINER",
 }
 
 const _017 = {
-	"num_val":200,
 	"system":"SYSTEM_AMMO_200",
-	"manual":"SYSTEM_AMMO_MANUAL",
 	"price":500,
+	"manual":"SYSTEM_AMMO_MANUAL",
+	"num_val":200,
 	"test_protocol":"takeoff",
-	"slot_type":"MASS_DRIVER_AMMUNITION",
 	"equipment_type":"CONSUMABLE_MASS_DRIVER_AMMUNITION",
+	"slot_type":"MASS_DRIVER_AMMUNITION",
 	"REGISTER_AMMO":{
 		"delivery_speed":100
 	},
 }
 
 const _018 = {
-	"num_val":100000,
 	"system":"SYSTEM_AMMO_100000",
-	"manual":"SYSTEM_AMMO_MANUAL",
 	"price":750000,
+	"manual":"SYSTEM_AMMO_MANUAL",
+	"num_val":100000,
 	"test_protocol":"takeoff",
-	"slot_type":"MASS_DRIVER_AMMUNITION",
 	"equipment_type":"CONSUMABLE_MASS_DRIVER_AMMUNITION",
+	"slot_type":"MASS_DRIVER_AMMUNITION",
 }
 
 const _019 = {
-	"num_val":100000,
 	"system":"SYSTEM_DND_100000",
-	"manual":"SYSTEM_DND_MANUAL",
 	"price":2000000,
+	"manual":"SYSTEM_DND_MANUAL",
+	"num_val":100000,
 	"test_protocol":"drone",
-	"slot_type":"NANODRONE_STORAGE",
 	"equipment_type":"CONSUMABLE_NANODRONES",
+	"slot_type":"NANODRONE_STORAGE",
 }
 
 const _020 = {
-	"num_val":1000000,
 	"system":"SYSTEM_FUEL_1000000",
-	"manual":"SYSTEM_FUEL_MANUAL",
 	"price":750000,
+	"manual":"SYSTEM_FUEL_MANUAL",
+	"num_val":1000000,
 	"test_protocol":"takeoff",
-	"slot_type":"PROPELLANT_TANK",
 	"equipment_type":"CONSUMABLE_PROPELLANT",
+	"slot_type":"PROPELLANT_TANK",
 }
 
 const _021 = {
-	"num_val":2000000,
 	"system":"SYSTEM_FUEL_2000000",
-	"manual":"SYSTEM_FUEL_MANUAL",
 	"price":1950000,
+	"manual":"SYSTEM_FUEL_MANUAL",
+	"num_val":2000000,
 	"test_protocol":"takeoff",
-	"slot_type":"PROPELLANT_TANK",
 	"equipment_type":"CONSUMABLE_PROPELLANT",
+	"slot_type":"PROPELLANT_TANK",
 }
 
 const _022 = {
 	"system":"SYSTEM_THRUSTER_PNTRM",
-	"manual":"SYSTEM_THRUSTER_MANUAL",
 	"price":22750,
+	"manual":"SYSTEM_THRUSTER_MANUAL",
 	"test_protocol":"autopilot",
 	"warn_if_thermal_below":0.9,
 	"warn_if_electric_below":40,
-	"slot_type":"STANDARD_REACTION_CONTROL_THRUSTERS",
 	"equipment_type":"THRUSTER_STANDARD_REACTION_CONTROL_THRUSTERS",
+	"slot_type":"STANDARD_REACTION_CONTROL_THRUSTERS",
 }
 
 const _023 = {
 	"system":"SYSTEM_THRUSTER_BLAST",
-	"manual":"SYSTEM_THRUSTER_MANUAL",
 	"price":15500,
+	"manual":"SYSTEM_THRUSTER_MANUAL",
 	"test_protocol":"autopilot",
 	"warn_if_thermal_below":3,
 	"warn_if_electric_below":72,
-	"slot_type":"STANDARD_REACTION_CONTROL_THRUSTERS",
 	"equipment_type":"THRUSTER_STANDARD_REACTION_CONTROL_THRUSTERS",
+	"slot_type":"STANDARD_REACTION_CONTROL_THRUSTERS",
 }
 
 const _024 = {
 	"system":"SYSTEM_THRUSTER_PIN150",
-	"manual":"SYSTEM_THRUSTER_MANUAL",
 	"price":31500,
+	"manual":"SYSTEM_THRUSTER_MANUAL",
 	"test_protocol":"autopilot",
 	"warn_if_electric_below":90,
-	"slot_type":"STANDARD_REACTION_CONTROL_THRUSTERS",
 	"equipment_type":"THRUSTER_STANDARD_REACTION_CONTROL_THRUSTERS",
+	"slot_type":"STANDARD_REACTION_CONTROL_THRUSTERS",
 }
 
 const _025 = {
@@ -312,8 +313,8 @@ const _025 = {
 	"manual":"SYSTEM_MAIN_ENGINE_MANUAL",
 	"test_protocol":"autopilot",
 	"warn_if_electric_below":60,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"THRUSTER_STANDARD_MAIN_ENGINE",
+	"slot_type":"STANDARD_MAIN_ENGINE",
 }
 
 const _026 = {
@@ -324,8 +325,8 @@ const _026 = {
 	"story_flag":"ringrace",
 	"story_flag_min":1,
 	"warn_if_electric_below":100,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"THRUSTER_STANDARD_MAIN_ENGINE",
+	"slot_type":"STANDARD_MAIN_ENGINE",
 }
 
 const _027 = {
@@ -335,8 +336,8 @@ const _027 = {
 	"test_protocol":"autopilot",
 	"warn_if_thermal_below":5.6,
 	"warn_if_electric_below":250,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"THRUSTER_STANDARD_MAIN_ENGINE",
+	"slot_type":"STANDARD_MAIN_ENGINE",
 }
 
 const _028 = {
@@ -346,8 +347,8 @@ const _028 = {
 	"test_protocol":"autopilot",
 	"warn_if_thermal_below":4.5,
 	"warn_if_electric_below":20,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"THRUSTER_STANDARD_MAIN_ENGINE",
+	"slot_type":"STANDARD_MAIN_ENGINE",
 }
 
 const _029 = {
@@ -356,8 +357,8 @@ const _029 = {
 	"manual":"SYSTEM_MAIN_ENGINE_MANUAL",
 	"test_protocol":"autopilot",
 	"warn_if_electric_below":200,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"THRUSTER_STANDARD_MAIN_ENGINE",
+	"slot_type":"STANDARD_MAIN_ENGINE",
 }
 
 const _030 = {
@@ -366,8 +367,8 @@ const _030 = {
 	"manual":"SYSTEM_MAIN_ENGINE_MANUAL",
 	"test_protocol":"autopilot",
 	"warn_if_electric_below":550,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"THRUSTER_STANDARD_MAIN_ENGINE",
+	"slot_type":"STANDARD_MAIN_ENGINE",
 }
 
 const _031 = {
@@ -376,8 +377,8 @@ const _031 = {
 	"manual":"SYSTEM_MAIN_ENGINE_MANUAL",
 	"test_protocol":"autopilot",
 	"warn_if_electric_below":445,
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"THRUSTER_STANDARD_MAIN_ENGINE",
+	"slot_type":"STANDARD_MAIN_ENGINE",
 }
 
 const _032 = {
@@ -386,8 +387,8 @@ const _032 = {
 	"manual":"SYSTEM_RODS_MANUAL",
 	"num_val":1,
 	"test_protocol":"takeoff",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"POWER_FISSION_RODS",
+	"slot_type":"FISSION_RODS",
 }
 
 const _033 = {
@@ -396,8 +397,8 @@ const _033 = {
 	"manual":"SYSTEM_CAPACITOR_MANUAL",
 	"num_val":100,
 	"test_protocol":"bootup",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"POWER_ULTRACAPACITOR",
+	"slot_type":"ULTRACAPACITOR",
 }
 
 const _034 = {
@@ -406,8 +407,8 @@ const _034 = {
 	"manual":"SYSTEM_CAPACITOR_MANUAL",
 	"num_val":700,
 	"test_protocol":"bootup",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"POWER_ULTRACAPACITOR",
+	"slot_type":"ULTRACAPACITOR",
 }
 
 const _035 = {
@@ -416,47 +417,47 @@ const _035 = {
 	"manual":"SYSTEM_CAPACITOR_MANUAL",
 	"num_val":1400,
 	"test_protocol":"bootup",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"POWER_ULTRACAPACITOR",
+	"slot_type":"ULTRACAPACITOR",
 }
 
 const _036 = {
-	"num_val":20,
 	"system":"SYSTEM_TURBINE_20",
-	"manual":"SYSTEM_TURBINE_MANUAL",
 	"price":5000,
+	"manual":"SYSTEM_TURBINE_MANUAL",
+	"num_val":20,
 	"test_protocol":"bootup",
-	"slot_type":"FISSION_TURBINE",
 	"equipment_type":"POWER_FISSION_TURBINE",
+	"slot_type":"FISSION_TURBINE",
 }
 
 const _037 = {
-	"num_val":160,
 	"system":"SYSTEM_TURBINE_160",
-	"manual":"SYSTEM_TURBINE_MANUAL",
 	"price":95000,
+	"manual":"SYSTEM_TURBINE_MANUAL",
+	"num_val":160,
 	"test_protocol":"bootup",
-	"slot_type":"FISSION_TURBINE",
 	"equipment_type":"POWER_FISSION_TURBINE",
+	"slot_type":"FISSION_TURBINE",
 }
 
 const _038 = {
-	"num_val":320,
 	"system":"SYSTEM_TURBINE_320",
-	"manual":"SYSTEM_TURBINE_MANUAL",
 	"price":200000,
+	"manual":"SYSTEM_TURBINE_MANUAL",
+	"num_val":320,
 	"test_protocol":"bootup",
-	"slot_type":"FISSION_TURBINE",
 	"equipment_type":"POWER_FISSION_TURBINE",
+	"slot_type":"FISSION_TURBINE",
 }
 
 const _039 = {
 	"system":"SYSTEM_AUX_MPD_1400",
-	"manual":"SYSTEM_AUX_MPD_MANUAL",
 	"price":1150000,
+	"manual":"SYSTEM_AUX_MPD_MANUAL",
 	"test_protocol":"bootup",
-	"slot_type":"AUX_POWER_SLOT",
 	"equipment_type":"POWER_AUX_POWER_SLOT",
+	"slot_type":"AUX_POWER_SLOT",
 	"auxiliary_power_unit":{
 		"slots":[
 			"aux.power"
@@ -476,11 +477,11 @@ const _039 = {
 
 const _040 = {
 	"system":"SYSTEM_IOE_AUX_HYBRID",
-	"manual":"SYSTEM_IOE_AUX_HYBRID_MANUAL",
 	"price":915000,
+	"manual":"SYSTEM_IOE_AUX_HYBRID_MANUAL",
 	"test_protocol":"bootup",
-	"slot_type":"AUX_POWER_SLOT",
 	"equipment_type":"POWER_AUX_POWER_SLOT",
+	"slot_type":"AUX_POWER_SLOT",
 	"auxiliary_power_unit":{
 		"slots":[
 			"aux.power"
@@ -503,8 +504,8 @@ const _041 = {
 	"price":1425000,
 	"manual":"SYSTEM_AUX_MPD_MANUAL",
 	"test_protocol":"bootup",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"POWER_AUX_POWER_SLOT",
+	"slot_type":"AUX_POWER_SLOT",
 }
 
 const _042 = {
@@ -512,8 +513,8 @@ const _042 = {
 	"price":140000,
 	"manual":"SYSTEM_AUX_SMES_MANUAL",
 	"test_protocol":"bootup",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"POWER_AUX_POWER_SLOT",
+	"slot_type":"AUX_POWER_SLOT",
 }
 
 const _043 = {
@@ -522,8 +523,8 @@ const _043 = {
 	"manual":"SYSTEM_CARGO_MPU_MANUAL",
 	"capability_lock":true,
 	"test_protocol":"cargo",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"CARGO_BAY",
+	"slot_type":"CARGO_BAY",
 }
 
 const _044 = {
@@ -532,17 +533,17 @@ const _044 = {
 	"manual":"SYSTEM_CARGO_MPU_MANUAL",
 	"capability_lock":true,
 	"test_protocol":"cargo",
-	"equipment_type":"EQUIPMENT_EIME_M",
-	"slot_type":"PROPULSION_EIME_M",
+	"equipment_type":"CARGO_BAY",
+	"slot_type":"CARGO_BAY",
 }
 
 const _045 = {
 	"system":"SYSTEM_CARGO_MOD_BOLTS",
 	"price":2500,
 	"test_protocol":"takeoff",
+	"equipment_type":"EQUIPMENT_HOLD_MODIFIER",
 	"slot_type":"HOLD_MODIFIERS",
 	"restriction":"HOLDMODIFIER_AMORPHIC",
-	"equipment_type":"EQUIPMENT_HOLD_MODIFIER",
 }
 
 const _046 = {
@@ -724,38 +725,38 @@ const _063 = {
 
 const _064 = {
 	"system":"SYSTEM_CREW_ADD_BUNK",
-	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"price":4000,
+	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"test_protocol":"takeoff",
-	"slot_type":"CREW_MODIFIERS",
 	"equipment_type":"CREW_MODIFIER",
+	"slot_type":"CREW_MODIFIERS",
 }
 
 const _065 = {
 	"system":"SYSTEM_CREW_ADD_BUNK2",
-	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"price":7500,
+	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"test_protocol":"takeoff",
-	"slot_type":"CREW_MODIFIERS",
 	"equipment_type":"CREW_MODIFIER",
+	"slot_type":"CREW_MODIFIERS",
 }
 
 const _066 = {
 	"system":"SYSTEM_CREW_MOD_HOME",
-	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"price":35000,
+	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"test_protocol":"takeoff",
-	"slot_type":"CREW_MODIFIERS",
 	"equipment_type":"CREW_MODIFIER",
+	"slot_type":"CREW_MODIFIERS",
 }
 
 const _067 = {
 	"system":"SYSTEM_CREW_ADD_CAPSULE",
-	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"price":67500,
+	"manual":"SYSTEM_CREW_ADD_MANUAL",
 	"test_protocol":"takeoff",
-	"slot_type":"CREW_MODIFIERS",
 	"equipment_type":"CREW_MODIFIER",
+	"slot_type":"CREW_MODIFIERS",
 }
 
 const _068 = {

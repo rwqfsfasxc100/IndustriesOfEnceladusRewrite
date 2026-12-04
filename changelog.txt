@@ -1,3 +1,7 @@
+[2.11.3]
+
+1=* Fixed issue with equipment tagging caused by an old build of DVTools
+
 [2.11.2]
 
 1=* Updated the ATE-CLAW's hull shader path.
