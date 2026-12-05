@@ -68,7 +68,7 @@ func getPower():
 	return 0.0
 
 func get_minimum_filler_content():
-	return clamp(pow(minimum_filler_content, 2.0 - (get_preprocessor_kgps() / minimum_filler_content)) / 1.5, 0.05, 1.0)
+	return clamp(pow(minimum_filler_content, 2.0 - (get_preprocessor_kgps() / self_kgps)) / 1.5, 0.05, 0.85)
 
 func get_preprocessor_kgps() -> float:
 	return ship.getTunedValue(slotName, "IOE_TUNE_PREPROC_RECLAIM", self_kgps)

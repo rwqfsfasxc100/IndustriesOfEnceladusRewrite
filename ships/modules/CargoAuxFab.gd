@@ -62,6 +62,7 @@ var power : float = 0
 
 func getStatus():
 	return 100
+
 func getPower():
 	return clamp(power, 0, 1)
 
