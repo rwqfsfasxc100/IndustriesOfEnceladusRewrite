@@ -34,13 +34,9 @@ extends "res://ships/ship-ctrl.gd"
 func sensorGet(sensor):
 	match sensor:
 		"hold":
-			match processedCargoStorageType:
-				"divided":
-					return processedCargoCapacity * CurrentGame.traceMinerals.size()
-				"amorphic":
-					return processedCargoCapacity
-				"mono":
-					return processedCargoCapacity
+			if processedCargoStorageType == "divided":
+				return processedCargoCapacity * CurrentGame.traceMinerals.size()
+			return processedCargoCapacity
 		"hold.fill":
 			return getProcessedCargoMass() / sensorGet("hold")
 		"crew.quality":
