@@ -30,13 +30,13 @@
 # [/license]
 
 const LOAD_RESOURCES = {
-	"ships/modules/MineralProcessingUnit.patch.gd":{"load_type":"script"},
-	"hud/trtl/ShipParams.tscn":{"load_type":"resource"},
-	"ships/ship-ctrl.gd":{"load_type":"script"},
-	"sfx/torch-PMS.tscn":{"load_type":"scene"},
-	"sfx/torch-ZUBRIN.tscn":{"load_type":"scene","original_path":"res://sfx/torch-ZUBRIN.tscn"},
-	"weapons/railgun_tor.tscn":{"load_type":"resource","original_path":"res://weapons/railgun_tor.tscn"},
-	"enceladus/Dealer.gd":{"load_type":"script"},
-	"enceladus/Upgrades.gd":{"load_type":"script"},
-	"comms/conversation/subtrees/DIALOG_PIRATE_SUPPORT.tscn":{"load_type":"scene","onready":true}
+	"ships/modules/MineralProcessingUnit.patch.gd":{"original_path":"res://ships/modules/MineralProcessingUnit.gd"},
+	"hud/trtl/ShipParams.tscn":{"original_path":"res://hud/trtl/ShipParams.tscn"},
+	"ships/ship-ctrl.gd":{"original_path":"res://ships/ship-ctrl.gd"},
+	"sfx/torch-PMS.tscn":{"original_path":"res://sfx/torch-PMS.tscn"},
+	"sfx/torch-ZUBRIN.tscn":{"original_path":"res://sfx/torch-ZUBRIN.tscn"},
+	"weapons/railgun_tor.tscn":{"original_path":"res://weapons/railgun_tor.tscn"},
+	"enceladus/Dealer.gd":{"original_path":"res://enceladus/Dealer.gd"},
+	"enceladus/Upgrades.gd":{"original_path":"res://enceladus/Upgrades.gd"},
+	"comms/conversation/subtrees/DIALOG_PIRATE_SUPPORT.tscn":{"original_path":"res://comms/conversation/subtrees/DIALOG_PIRATE_SUPPORT.tscn"}
 }

@@ -113,16 +113,15 @@ func getTuneables():
 	return Dictionary()
 
 func _ready():
-	if not removing:
-		if not is_ready_to_build:
-			yield(self,"do_build_system")
-		var shipSystems : Dictionary = ship.getSystems()
-		var current_mpu : String = ship.getConfig("cargo.equipment","")
-		for sys in shipSystems.keys():
-			var node : Dictionary = shipSystems[sys]
-			if node.name == current_mpu:
-				modifyProcessor(node.ref)
-				break
+	if not is_ready_to_build:
+		yield(self,"do_build_system")
+	var shipSystems : Dictionary = ship.getSystems()
+	var current_mpu : String = ship.getConfig("cargo.equipment","")
+	for sys in shipSystems.keys():
+		var node : Dictionary = shipSystems[sys]
+		if node.name == current_mpu:
+			modifyProcessor(node.ref)
+			break
 
 onready var ventRemass : Particles2D = $VentRemass
 onready var ventMineral : Particles2D = $VentMineral

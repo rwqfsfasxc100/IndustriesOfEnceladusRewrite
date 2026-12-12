@@ -139,15 +139,14 @@ func getDroneCost():
 
 
 func _ready():
-	if not removing:
-		if not is_ready_to_build:
-			yield(self,"do_build_system")
-		var current_mpu : String = ship.getConfig("cargo.equipment","")
-		calculate_costs()
-		for node in ship.get_children():
-			if "systemName" in node and node.systemName == current_mpu and "mineralEfficiency" in node and "kgps" in node and "powerDrawPerKg" in node:
-				modifyProcessor(node,node.kgps,node.powerDrawPerKg)
-				break
+	if not is_ready_to_build:
+		yield(self,"do_build_system")
+	var current_mpu : String = ship.getConfig("cargo.equipment","")
+	calculate_costs()
+	for node in ship.get_children():
+		if "systemName" in node and node.systemName == current_mpu and "mineralEfficiency" in node and "kgps" in node and "powerDrawPerKg" in node:
+			modifyProcessor(node,node.kgps,node.powerDrawPerKg)
+			break
 
 func _physics_process(delta : float):
 	if enabled:

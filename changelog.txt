@@ -1,3 +1,13 @@
+[2.11.5]
+
+1=* Improved middle RCS placement of the OCK Peeper
+1.1=* This should give it the ability to strafe when using fixed RCS or an autopilot without FBW enabled.
+2=* Improved efficiency of the `hold` sensor.
+3=* Updated `NODE_DEFINITIONS.gd` to use the new `needs_config` feature.
+3.1=* This should make the loading of ships much faster as ships will now only add a bay accessory or IoE MPU if it was actually installed.
+3.2=* Large ship lists (dealership, fleet, etc.) are now significantly faster as a result, and heavily improves loading of larger saves.
+4=* Updated `LOAD_RESOURCES.gd` to use modern optimizations
+
 [2.11.4]
 
 1=* Fixed typo that caused preprocessors to only be able to process ore chunks with 100% water content.

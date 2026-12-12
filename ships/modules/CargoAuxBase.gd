@@ -56,24 +56,18 @@ signal do_build_system
 
 var is_ready_to_build : bool = true
 
-var removing : bool = false
-
 func _ready():
 	ship = getShip()
 	name = systemName
 	ship.registerCapability(slot, systemName)
-	if ship.getConfig(slot,"") != systemName:
-		removing = true
-		Tool.remove(self)
-	else:
-		visible = true
-		if registerExternal:
-			ship.externalSystems.append(self)
-		if not ship.setup:
-			is_ready_to_build = false
-			yield(ship,"setup")
-			emit_signal("do_build_system")
-		make_mirror()
+	visible = true
+	if registerExternal:
+		ship.externalSystems.append(self)
+	if not ship.setup:
+		is_ready_to_build = false
+		yield(ship,"setup")
+		emit_signal("do_build_system")
+	make_mirror()
 
 func make_mirror():
 	if ship.getConfig(slot,"") == systemName and mirrorCollider:

@@ -63,7 +63,11 @@ const IOE_PREPROC_0x30 = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"SYSTEM_CARGO_AUX_PREPROC_0x30"
+	}
 }
 const IOE_PREPROC_20x10 = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxPreProc20x10.tscn",
@@ -99,7 +103,11 @@ const IOE_PREPROC_20x10 = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_PREPROC_20x10"
+	}
 }
 const IOE_PREPROC_40x20 = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxPreProc40x20.tscn",
@@ -135,7 +143,11 @@ const IOE_PREPROC_40x20 = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_PREPROC_40x20"
+	}
 }
 const IOE_STORAGE_4K = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxStorage4K.tscn",
@@ -163,7 +175,11 @@ const IOE_STORAGE_4K = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_STORAGE_4K"
+	}
 }
 const IOE_STORAGE_8K = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxStorProc8K.tscn",
@@ -209,7 +225,11 @@ const IOE_STORAGE_8K = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_STORAGE_8K"
+	}
 }
 const IOE_FABAUX_FAB = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxFab.tscn",
@@ -237,7 +257,11 @@ const IOE_FABAUX_FAB = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_FABAUX_FAB"
+	}
 }
 const IOE_FABAUX_BIGFAB = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxBigFab.tscn",
@@ -265,7 +289,11 @@ const IOE_FABAUX_BIGFAB = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_FABAUX_BIGFAB"
+	}
 }
 const IOE_ICEBREAKER_M35 = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxPreProcM35.tscn",
@@ -293,7 +321,11 @@ const IOE_ICEBREAKER_M35 = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_ICEBREAKER_M35"
+	}
 }
 const IOE_ICEBREAKER_M85 = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxPreProcM85.tscn",
@@ -321,7 +353,11 @@ const IOE_ICEBREAKER_M85 = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_ICEBREAKER_M85"
+	}
 }
 const IOE_ICEBREAKER_P15 = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/CargoAuxPreProcP15.tscn",
@@ -349,7 +385,11 @@ const IOE_ICEBREAKER_P15 = {
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
 		"SHIP_CK69",
-	]
+	],
+	"needs_config":{
+		"slot":"cargo.aux",
+		"system":"IOE_ICEBREAKER_P15"
+	}
 }
 const IOE_OCP_DOCKING_BAY_UPPER = {
 	"path":"res://weapons/WeaponSlot.tscn",
@@ -458,8 +498,16 @@ const IOE_BAY_AUX_PERSIST = {
 const IOE_MPU_BULKER = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/MineralProcessingUnit_Bulker.tscn",
 	"position":[0,-17],
+	"needs_config":{
+		"slot":"cargo.equipment",
+		"system":"IOE_MPU_BULKER"
+	},
 }
 const IOE_MPU_FURNACE = {
 	"path":"res://IndustriesOfEnceladusRewrite/ships/modules/MineralProcessingUnit_Furnace.tscn",
 	"position":[0,-11],
+	"needs_config":{
+		"slot":"cargo.equipment",
+		"system":"IOE_MPU_FURNACE"
+	},
 }

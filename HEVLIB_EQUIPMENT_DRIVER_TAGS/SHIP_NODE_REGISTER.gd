@@ -92,7 +92,7 @@ const SHIP_TRTL = {
 				"scale":[0.8]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"properties":{
 				"polygon":{
@@ -122,7 +122,7 @@ const SHIP_TRTL = {
 const SHIP_TRTL_LCB = {
 	"ship_name":"SHIP_TRTL_LCB",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,3],
@@ -144,7 +144,7 @@ const SHIP_TRTL_R = {
 				"position":[0,-9],
 			},
 		},
-		"IOE_MPU_FURNACE":{},
+		"IOE_MPU_FURNACE":Dictionary(),
 	}
 }
 
@@ -156,7 +156,7 @@ const SHIP_TRTL_T = {
 				"position":[0,-13],
 			},
 		},
-		"IOE_MPU_FURNACE":{},
+		"IOE_MPU_FURNACE":Dictionary(),
 	}
 }
 
@@ -203,7 +203,7 @@ const SHIP_PROSPECTOR_BALD = {
 const SHIP_TRTL_K44 = {
 	"ship_name":"SHIP_TRTL_K44",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,23],
@@ -220,39 +220,39 @@ const SHIP_TRTL_K44 = {
 const SHIP_PROSPECTOR_LUX = {
 	"ship_name":"SHIP_PROSPECTOR_LUX",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 	}
 }
 
 const SHIP_COTHON_V = {
 	"ship_name":"SHIP_COTHON_V",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 	}
 }
 
 const SHIP_COTHON_LND = {
 	"ship_name":"SHIP_COTHON_LND",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 	}
 }
 
 const SHIP_COTHON_CHK = {
 	"ship_name":"SHIP_COTHON_CHK",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 	}
 }
 
 const SHIP_OCP209_DD = {
 	"ship_name":"SHIP_OCP209_DD",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
-		"IOE_OCP_DOCKING_BAY_UPPER":{},
-		"IOE_OCP_DOCKING_BAY_LOWER":{},
-		"IOE_OCP_DRONE_BAY_UPPER":{},
-		"IOE_OCP_DRONE_BAY_LOWER":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
+		"IOE_OCP_DOCKING_BAY_UPPER":Dictionary(),
+		"IOE_OCP_DOCKING_BAY_LOWER":Dictionary(),
+		"IOE_OCP_DRONE_BAY_UPPER":Dictionary(),
+		"IOE_OCP_DRONE_BAY_LOWER":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,-200],
@@ -285,20 +285,20 @@ const SHIP_OCP209_DD = {
 const SHIP_OCP213_TWIN = {
 	"ship_name":"SHIP_OCP213_TWIN",
 	"node_definitions":{
-		"IOE_OCP_DOCKING_BAY_UPPER":{},
-		"IOE_OCP_DOCKING_BAY_LOWER":{},
-		"IOE_OCP_TURRET_BAY_UPPER":{},
-		"IOE_OCP_TURRET_BAY_LOWER":{},
+		"IOE_OCP_DOCKING_BAY_UPPER":Dictionary(),
+		"IOE_OCP_DOCKING_BAY_LOWER":Dictionary(),
+		"IOE_OCP_TURRET_BAY_UPPER":Dictionary(),
+		"IOE_OCP_TURRET_BAY_LOWER":Dictionary(),
 	}
 }
 
 const SHIP_OCP209_SNAP = {
 	"ship_name":"SHIP_OCP209_SNAP",
 	"node_definitions":{
-		"IOE_OCP_DOCKING_BAY_UPPER":{},
-		"IOE_OCP_DOCKING_BAY_LOWER":{},
-		"IOE_OCP_DRONE_BAY_UPPER":{},
-		"IOE_OCP_DRONE_BAY_LOWER":{},
+		"IOE_OCP_DOCKING_BAY_UPPER":Dictionary(),
+		"IOE_OCP_DOCKING_BAY_LOWER":Dictionary(),
+		"IOE_OCP_DRONE_BAY_UPPER":Dictionary(),
+		"IOE_OCP_DRONE_BAY_LOWER":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[-110,0],
@@ -354,8 +354,8 @@ const SHIP_OCP_SALVAGE = {
 				}
 			}
 		},
-		"IOE_OCP_DRONE_BAY_UPPER":{},
-		"IOE_OCP_DRONE_BAY_LOWER":{},
+		"IOE_OCP_DRONE_BAY_UPPER":Dictionary(),
+		"IOE_OCP_DRONE_BAY_LOWER":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,192],
@@ -432,7 +432,7 @@ const SHIP_MADCERF_CIV = {
 				"scale":[2]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[184, -118],
@@ -540,7 +540,7 @@ const SHIP_MADCERF_CIV_INVERSE = {
 				"rotation":180
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[-184, 118],
@@ -577,7 +577,7 @@ const SHIP_MADCERF_CIV_INVERSE = {
 const SHIP_AT225_STUB = {
 	"ship_name":"SHIP_AT225_STUB",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,12],
@@ -663,7 +663,7 @@ const SHIP_AT225_STUB = {
 const SHIP_AT225_EIME = {
 	"ship_name":"SHIP_AT225_EIME",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,12],
@@ -749,14 +749,14 @@ const SHIP_AT225_EIME = {
 const SHIP_COTHON_LUX = {
 	"ship_name":"SHIP_COTHON_LUX",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 	}
 }
 
 const SHIP_TRTL_RAM = {
 	"ship_name":"SHIP_TRTL_RAM",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,3],
@@ -833,7 +833,7 @@ const SHIP_PROSPECTOR = {
 				"scale":[0.8]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,-32],
@@ -934,7 +934,7 @@ const SHIP_PROSPECTOR_VP = {
 				"scale":[0.8]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,-32],
@@ -1025,7 +1025,7 @@ const SHIP_AT225 = {
 				"position":[-32,-210]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,126],
@@ -1154,14 +1154,14 @@ const SHIP_AT225B = {
 				"scale":[3]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 	},
 }
 
 const SHIP_AT225R = {
 	"ship_name":"SHIP_AT225R",
 	"node_definitions":{
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 	}
 }
 
@@ -1228,7 +1228,7 @@ const SHIP_PROSPECTOR_FAT = {
 				"scale":[0.8]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,-32],
@@ -1411,10 +1411,10 @@ const SHIP_OCP209 = {
 				}
 			}
 		},
-		"IOE_OCP_DOCKING_BAY_UPPER":{},
-		"IOE_OCP_DOCKING_BAY_LOWER":{},
-		"IOE_OCP_TURRET_BAY_UPPER":{},
-		"IOE_OCP_TURRET_BAY_LOWER":{},
+		"IOE_OCP_DOCKING_BAY_UPPER":Dictionary(),
+		"IOE_OCP_DOCKING_BAY_LOWER":Dictionary(),
+		"IOE_OCP_TURRET_BAY_UPPER":Dictionary(),
+		"IOE_OCP_TURRET_BAY_LOWER":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,110],
@@ -1507,7 +1507,7 @@ const SHIP_COTHON = {
 				"position":[-43,-188]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0, -8],
@@ -1696,7 +1696,7 @@ const SHIP_TRTL_OCP = {
 				}
 			}
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,110],
@@ -1881,7 +1881,7 @@ const SHIP_TRTL_PEEPER = {
 				}
 			}
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,85],
@@ -1987,7 +1987,7 @@ const SHIP_TSUKUYOMI_IOT = {
 			},
 		
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,-498],
@@ -2086,7 +2086,7 @@ const SHIP_PROSPECTOR_PIGEON = {
 				"scale":[0.8]
 			},
 		},
-		"IOE_BAY_AUX_PERSIST":{},
+		"IOE_BAY_AUX_PERSIST":Dictionary(),
 		"IOE_MPU_BULKER":{
 			"position_data":{
 				"position":[0,-32],
