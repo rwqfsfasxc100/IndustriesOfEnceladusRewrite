@@ -59,7 +59,6 @@ var is_ready_to_build : bool = true
 func _ready():
 	ship = getShip()
 	name = systemName
-	ship.registerCapability(slot, systemName)
 	visible = true
 	if registerExternal:
 		ship.externalSystems.append(self)

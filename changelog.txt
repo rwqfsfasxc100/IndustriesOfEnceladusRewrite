@@ -1,3 +1,8 @@
+[2.11.6]
+
+1=* Added proper capability locks to accessory and MPU ship config requirements
+2=* Fixed typos with config requirement system names
+
 [2.11.5]
 
 1=* Improved middle RCS placement of the OCK Peeper
