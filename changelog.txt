@@ -1,3 +1,7 @@
+[2.11.7]
+
+1=* Fixed cargo bay issues with the OCP-214-DD
+
 [2.11.6]
 
 1=* Added proper capability locks to accessory and MPU ship config requirements

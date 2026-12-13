@@ -1282,7 +1282,7 @@ const SHIP_OCP209 = {
 					"value":[0,25,0,-25,16,-12,12,-4,12,4,16,12]
 				},
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1296,7 +1296,7 @@ const SHIP_OCP209 = {
 					"value":true
 				},
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1310,7 +1310,7 @@ const SHIP_OCP209 = {
 					"value":true
 				},
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1324,7 +1324,7 @@ const SHIP_OCP209 = {
 					"value":true
 				},
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1349,7 +1349,7 @@ const SHIP_OCP209 = {
 			},
 			"properties":{
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1360,7 +1360,7 @@ const SHIP_OCP209 = {
 			},
 			"properties":{
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1374,7 +1374,7 @@ const SHIP_OCP209 = {
 					"value":true
 				},
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1393,7 +1393,7 @@ const SHIP_OCP209 = {
 					"defer":true
 				},
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
@@ -1407,7 +1407,7 @@ const SHIP_OCP209 = {
 					"value":true
 				},
 				"set_rot":{
-					"value":45
+					"value":35
 				}
 			}
 		},
