@@ -47,7 +47,7 @@ func claimCargo(claimFor = self):
 	if Settings.opera.instantCargo:
 		var bayaux : String = getConfig("cargo.aux","SYSTEM_NONE")
 		if bayaux != "SYSTEM_NONE":
-			var system : CollisionPolygon2D = getSystems().get(bayaux,Dictionary()).get("ref",null)
-			if system != null and system.has_method("AsteroidOpera_auto_preprocess"):
+			var system : CollisionPolygon2D = getSystems().get(bayaux, Dictionary()).get("ref", null)
+			if system and system.has_method("AsteroidOpera_auto_preprocess"):
 				system.AsteroidOpera_auto_preprocess(cargo)
 	.claimCargo(claimFor)
