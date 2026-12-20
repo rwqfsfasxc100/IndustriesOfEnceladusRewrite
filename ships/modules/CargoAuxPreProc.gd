@@ -135,9 +135,34 @@ var swapover_fade = 0.0
 var swapover_direction = false
 var swapover_time = 0.0
 
+func AsteroidOpera_auto_preprocess(cargo : Array):
+	var minFillContent : float = get_minimum_filler_content()
+	var current_remassefficiency : float = get_preprocessor_efficiency()
+	for p in cargo:
+		if Tool.claim(p):
+			if "fillerContent" in p:
+				if p.fillerContent > minFillContent:
+					var mineralMass : float = p.mineralContent * p.mass
+					var fillerMass : float = (p.fillerContent - minFillContent) * p.mass
+					var nm : float = max(mineralMass, p.mass - fillerMass)
+					if nm > 0:
+						p.mass = nm
+						p.mineralContent = mineralMass / nm
+					p.fillerContent = 1 - p.mineralContent
+					if p.fillerContent <= minFillContent:
+						ventingMineral = ventTime
+					var massChange : float = p.mass - max(mineralMass, p.mass - fillerMass)
+					var shipRemass : float = ship.reactiveMass
+					var procRemass : float = massChange * 1000 * current_remassefficiency
+					var newRemass : float = clamp(shipRemass + procRemass, 0, ship.reactiveMassMax)
+					ship.reactiveMass = newRemass
+			Tool.release(p)
+
 var conserved_isproc : bool = false
 
 func _physics_process(delta : float):
+	if Settings.opera.instantCargo:
+		return
 	ventingMineral = max(0, ventingMineral - delta)
 
 	var venting : bool = false
@@ -277,6 +302,3 @@ func get_processable_object(delta : float):
 			return cargo
 	bayCount = 0
 	return Array()
-	
-	
-
