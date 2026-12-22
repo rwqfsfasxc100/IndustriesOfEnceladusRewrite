@@ -172,6 +172,8 @@
 # 
 # 
 
+extends Reference
+
 const SHIP_TRTL = { # Example configs for specifically K37s & variants
 	"ship_name":"TRTL",
 	"recurse_for_alias":true,

@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const SYSTEM_THRUSTER_PIN150 = {
 	"slots":["propulsion.rcs"],
 	"type":"RCS",

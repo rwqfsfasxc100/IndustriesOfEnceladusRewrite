@@ -29,42 +29,41 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
-const HOLD_MODIFIER_DIVIDED = {
+extends Reference
+
+const _000 = {
 	"system_slot":"cargo.modifierDivided",
 	"slot_node_name":"HoldModifiersDivided",
 	"slot_display_name":"SLOT_CARGOBAY_MOD",
-	"always_display":true,
 	"add_vanilla_equipment":false,
-	"slot_type":"HOLD_MODIFIERS", 
+	"slot_type":"HOLD_MODIFIERS",
 	"restriction":"HOLDMODIFIER_DIVIDED",
-	"restrict_hold_type":"divided"
+	"restrict_hold_type":"divided",
 }
-const HULL_CONSUMABLE_VAT = {
+
+const _001 = {
 	"system_slot":"cargo.consumableVat",
 	"slot_node_name":"HullConsumableVat",
 	"slot_display_name":"SLOT_HULL_CONSUMABLEVAT",
-	"always_display":true,
 	"add_vanilla_equipment":false,
 	"slot_type":"HULL_VAT",
 }
-const HOLD_MODIFIER_AMORPHIC = {
+
+const _002 = {
 	"system_slot":"cargo.modifierAmorphic",
 	"slot_node_name":"HoldModifiersAmorphic",
 	"slot_display_name":"SLOT_CARGOBAY_MOD",
-	"always_display":true,
 	"add_vanilla_equipment":false,
-	"slot_type":"HOLD_MODIFIERS", 
+	"slot_type":"HOLD_MODIFIERS",
 	"restriction":"HOLDMODIFIER_AMORPHIC",
-	"restrict_hold_type":"amorphic"
-	
+	"restrict_hold_type":"amorphic",
 }
-const CARGO_ACCESSORIES = {
+
+const _003 = {
 	"system_slot":"cargo.aux",
 	"slot_node_name":"CargoAccessories",
 	"slot_display_name":"SLOT_CARGO_AUX",
 	"always_display":false,
-	"add_vanilla_equipment":false,
-	"slot_type":"CARGO_ACCESSORIES",
 	"prevent_ships":[
 		"SHIP_PROSPECTOR_BALD",
 		"SHIP_KITSUNE",
@@ -79,49 +78,65 @@ const CARGO_ACCESSORIES = {
 		"SHIP_OBERON",
 		"SHIP_ATLAS_WASP",
 		"SHIP_CK65",
-		"SHIP_CK69",
+		"SHIP_CK69"
 	],
+	"add_vanilla_equipment":false,
+	"slot_type":"CARGO_ACCESSORIES",
 }
-const CREW_MODIFIERS = {
+
+const _004 = {
 	"system_slot":"crew.modifier",
 	"slot_node_name":"CrewModifiers",
 	"slot_display_name":"SLOT_CREW_MOD",
-	"always_display":true,
 	"add_vanilla_equipment":false,
-	"slot_type":"CREW_MODIFIERS"
+	"slot_type":"CREW_MODIFIERS",
 }
-const TURRET_LEFT = {
+
+const _005 = {
 	"system_slot":"weaponSlot.turretLeft.type",
 	"slot_node_name":"LeftTurretSlot",
 	"slot_display_name":"SLOT_TURRET_LEFT",
 	"always_display":false,
 	"slot_type":"HARDPOINT",
 	"hardpoint_type":"HARDPOINT_TURRET",
-	"alignment":"ALIGNMENT_LEFT"
+	"alignment":"ALIGNMENT_LEFT",
 }
-const TURRET_RIGHT = {
+
+const _006 = {
 	"system_slot":"weaponSlot.turretRight.type",
 	"slot_node_name":"RightTurretSlot",
 	"slot_display_name":"SLOT_TURRET_RIGHT",
 	"always_display":false,
 	"slot_type":"HARDPOINT",
 	"hardpoint_type":"HARDPOINT_TURRET",
-	"alignment":"ALIGNMENT_RIGHT"
+	"alignment":"ALIGNMENT_RIGHT",
 }
-const RCS_LARGE = {
+
+const _007 = {
 	"system_slot":"propulsion.rcsLarge",
 	"slot_node_name":"RCSLarge",
 	"slot_display_name":"SLOT_RCS_LARGE",
 	"always_display":false,
 	"slot_type":"STANDARD_MAIN_ENGINE",
 	"has_none":false,
-	"add_vanilla_equipment":true
+	"add_vanilla_equipment":true,
 }
-const TORCH_LARGE = {
+
+const _008 = {
 	"system_slot":"propulsion.mainLarge",
 	"slot_node_name":"TorchLarge",
 	"slot_display_name":"SLOT_MAIN_LARGE",
+	"has_none":false,
 	"always_display":false,
 	"slot_type":"LARGE_TORCH",
-	"has_none":false
 }
+
+const _009 = {
+	"system_slot":"hull.ioe_hull_shielding",
+	"slot_node_name":"IoEHullShielding",
+	"slot_display_name":"IOE_SLOT_HULL_SHIELDING",
+	"slot_type":"IOE_HULL_SHIELDING",
+	"story_flag":"ioe.achievement_unlocks.shield_tab",
+	"story_flag_min":1,
+}
+

@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const STORY_ONLY = {
 	"name":"SYSTEM_PDT",
 	"description":"SYSTEM_PDT_TOOLTIP",

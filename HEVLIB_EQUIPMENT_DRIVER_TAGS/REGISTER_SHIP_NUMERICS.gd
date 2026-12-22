@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const REGISTER_AMMO = {
 #	200:{
 #		"price":500,

@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const CREW = [
 	["usa","Pauline","Vo",0],
 	["usa","Brayden","Nguyen",1],

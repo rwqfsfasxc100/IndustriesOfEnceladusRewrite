@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const WEAPONSLOT_SHIP_TEMPLATES = {
 	"SHIP_OCP209":{
 		"leftBay1":{

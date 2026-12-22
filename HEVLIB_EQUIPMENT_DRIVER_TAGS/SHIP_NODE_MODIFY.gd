@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const SHIP_TRTL = {
 	"ship_name":"SHIP_TRTL",
 	"modifications":[

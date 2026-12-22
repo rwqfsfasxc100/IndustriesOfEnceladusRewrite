@@ -42,32 +42,32 @@ const TRANSLATIONS = {
 			"version_hash": 3275038314
 		},
 		"SYSTEM_CARGO_AUX_FAB_DESC": {
-			"string": "A custom-made and completely unlicensed monstrosity from Sin Space Engineering that became popular among ringside miners in the 2260s. The fabricator unit of a Voyager RSLS MPU has been torn out and placed further up in the cargo bay, along with a small mineral storage volume to replace its specialised feed hoppers. \n\nDue to the replacement of its power bus with a lower-grade distributor, moderate power efficiency losses are to be expected over the standard unit. \n\nDisclaimer: Nakamura Dynamics does not provide a warranty for this unit, and does not recognise it as part of its range of products, express or implied. Use of modified equipment may incur damages and present unexpected hazards.",
-			"version_hash": 2811765356
+			"string": "A custom-made and completely unlicensed monstrosity from Sin Space Engineering that became popular among ringside miners in the 2260s. The fabricator unit of a Voyager RSLS MPU has been torn out and placed further up in the cargo bay, along with a small mineral storage volume to replace its specialised feed hoppers.\n\nDue to the replacement of its power bus with a lower-grade distributor, moderate power efficiency losses are to be expected over the standard unit.\n\nDisclaimer: Nakamura Dynamics does not provide a warranty for this unit, and does not recognise it as part of its range of products, express or implied. Use of modified equipment may incur damages and present unexpected hazards.",
+			"version_hash": 2625643084
 		},
 		"SYSTEM_CARGO_AUX_FAB_SPECS": {
-			"string": "Print power draw: 120 MW \nPrinting capability: drones, ammunition\nAmmunition print speed: 2.5 kg / s\nDrone print speed: 7.14 kg / s\nCargo capacity: 2,000 kg / mineral (12,000 kg total) \nPropellant capacity: 6,000 kg \nMPU processing speed change: 155% nominal MPU speed \nMass: 5,000 kg\nManufacturer: SSE-Nakamura-Obonto",
-			"version_hash": 571134218
+			"string": "Print power draw: 120 MW\nPrinting capability: drones, ammunition\nAmmunition print speed: 2.5 kg / s\nDrone print speed: 7.14 kg / s\nCargo capacity: 2,000 kg / mineral (12,000 kg total)\nPropellant capacity: 6,000 kg\nMPU processing speed change: 155% nominal MPU speed\nMass: 5,000 kg\nManufacturer: SSE-Nakamura-Obonto",
+			"version_hash": 568369514
 		},
 		"SYSTEM_CARGO_AUX_FAB_MANUAL": {
-			"string": "Requires an MPU to properly utilise. \nPassively increases onboard processed cargo volume and propellant tank size. \nProcessed ore stored in seperate containers, with capacity limited per mineral type. \nIncreases MPU speed multiplicatively. \nChanged MPU processing speed and power per chunk.\nProduces kinetic ammunition from a 9:1 ratio of iron to vanadium. \nProduces nanodrone components from a 4:1 ratio of iron to platinum. \nTakes up some space in the cargo bay.",
-			"version_hash": 783944584
+			"string": "Requires an MPU to properly utilise.\nPassively increases onboard processed cargo volume and propellant tank size.\nProcessed ore stored in seperate containers, with capacity limited per mineral type.\nIncreases MPU speed multiplicatively.\nChanged MPU processing speed and power per chunk.\nProduces kinetic ammunition from a 9:1 ratio of iron to vanadium.\nProduces nanodrone components from a 4:1 ratio of iron to platinum.\nTakes up some space in the cargo bay.",
+			"version_hash": 1459977672
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB": {
 			"string": "RMS-PAL Fabricator",
 			"version_hash": 1206647390
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_DESC": {
-			"string": "Rasamama Material Solutions' Portable Assembly Line is a true marvel of automation, incorporating two Class-1 AIs (ARTEMIS and APOLLO) that oversee eachother's work in an adversarial relationship. Its remarkable production speed is entirely owed to the two's constant situational optimisations, and its large output hoppers can be connected to vessels' internal magazines as auxiliary consumable storage units. \n\nDisclaimer: AI specifications comply with Class-1 categorisation as per the Los Angeles Convention of 2184. Neither ARTEMIS nor APOLLO are intended to be capable of sapience or communication. Report any aberrant behaviour to ATLAS immediately.",
-			"version_hash": 3039338460
+			"string": "Rasamama Material Solutions' Portable Assembly Line is a true marvel of automation, incorporating two Class-1 AIs (ARTEMIS and APOLLO) that oversee eachother's work in an adversarial relationship. Its remarkable production speed is entirely owed to the two's constant situational optimisations, and its large output hoppers can be connected to vessels' internal magazines as auxiliary consumable storage units.\n\nDisclaimer: AI specifications comply with Class-1 categorisation as per the Los Angeles Convention of 2184. Neither ARTEMIS nor APOLLO are intended to be capable of sapience or communication. Report any aberrant behaviour to ATLAS immediately.",
+			"version_hash": 1588016508
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_SPECS": {
-			"string": "Print power draw: 210 MW \nPrinting capability: drones, ammunition\nAmmunition print speed: 5.56 kg / s\nDrone print speed: 20 kg / s\nAmmunition capacity: 5,000 kg \nDrone capacity: 5,000 kg \nMass: 10,500 kg \nManufacturer: Rasamama Material Solutions",
-			"version_hash": 441347358
+			"string": "Print power draw: 210 MW\nPrinting capability: drones, ammunition\nAmmunition print speed: 5.56 kg / s\nDrone print speed: 20 kg / s\nAmmunition capacity: 5,000 kg\nDrone capacity: 5,000 kg\nMass: 10,500 kg\nManufacturer: Rasamama Material Solutions",
+			"version_hash": 4143812958
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_MANUAL": {
-			"string": "Requires an MPU to properly utilise. \nPassively increases onboard ammo and nanodrone storages. \nProduces kinetic ammunition from a 9:1 ratio of iron to vanadium. \nProduces nanodrone components from a 4:1 ratio of iron to platinum. \nTakes up some space in the cargo bay.",
-			"version_hash": 1621372241
+			"string": "Requires an MPU to properly utilise.\nPassively increases onboard ammo and nanodrone storages.\nProduces kinetic ammunition from a 9:1 ratio of iron to vanadium.\nProduces nanodrone components from a 4:1 ratio of iron to platinum.\nTakes up some space in the cargo bay.",
+			"version_hash": 3505335089
 		},
 		"SYSTEM_CARGO_MPU_FURN": {
 			"string": "Rusatom-Antonoff MPU Mk2",
@@ -78,8 +78,8 @@ const TRANSLATIONS = {
 			"version_hash": 2643942531
 		},
 		"SYSTEM_CARGO_MPU_FURN_SPECS": {
-			"string": "Processing capacity: 25 kg/s \nPower draw: 25 MW / chunk \nMineral processing efficiency: 60% \nRemass processing efficiency: 40% \nMass: 3,000 kg\nManufacturer: Rusatom-Antonoff",
-			"version_hash": 3043746311
+			"string": "Processing capacity: 25 kg/s\nPower draw: 25 MW / chunk\nMineral processing efficiency: 60%\nRemass processing efficiency: 40%\nMass: 3,000 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 3969521863
 		},
 		"SYSTEM_CARGO_MPU_BULK": {
 			"string": "THI Bulker MPU",
@@ -90,8 +90,8 @@ const TRANSLATIONS = {
 			"version_hash": 3962860489
 		},
 		"SYSTEM_CARGO_MPU_BULK_SPECS": {
-			"string": "Cargo capacity: 10,000 kg / mineral (60,000 kg total) \nProcessing capacity: 40 kg/s \nPower draw: 100 MW / chunk \nMineral processing efficiency: 70% \nRemass processing efficiency: 20% \nMass: 8,000 kg\nManufacturer: Titan Heavy Industries",
-			"version_hash": 262388787
+			"string": "Cargo capacity: 10,000 kg / mineral (60,000 kg total)\nProcessing capacity: 40 kg/s\nPower draw: 100 MW / chunk\nMineral processing efficiency: 70%\nRemass processing efficiency: 20%\nMass: 8,000 kg\nManufacturer: Titan Heavy Industries",
+			"version_hash": 3863890195
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30": {
 			"string": "Rasamama RP-25",
@@ -102,32 +102,32 @@ const TRANSLATIONS = {
 			"version_hash": 2781581084
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30_SPECS": {
-			"string": "Ice melt rate: 22.5 kg/s \nPreprocessor remass processing efficiency: 45% \nPreprocessor power draw: 1,000 KW / chunk \nSimultaneous ore processing limit: 10 \nMPU processing speed change: -10 kg/s\nMass: 750 kg\nManufacturer: Rasamama Material Solutions",
-			"version_hash": 1096350833
+			"string": "Ice melt rate: 22.5 kg/s\nPreprocessor remass processing efficiency: 45%\nPreprocessor power draw: 1,000 KW / chunk\nSimultaneous ore processing limit: 10\nMPU processing speed change: -10 kg/s\nMass: 750 kg\nManufacturer: Rasamama Material Solutions",
+			"version_hash": 1728823793
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10": {
 			"string": "NDBMT",
 			"version_hash": 229172282
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_DESC": {
-			"string": "Nakamura Dynamics' Big MT Ore Preprocessor utilises the fundamental principles of its operation to its advantage when processing ore chunks. Free steam in the cargo bay is superheated by the unit's massive toroidal radiator, quickly sublimating ice and preheating the resultant metal particulates for more efficient processing.\n\nWhile some process steam can be reclaimed as propellant, the unit's compact condenser is often overloaded by the sheer volume and high temperatures. \n\nDisclaimer: no Lobotomites were harmed in the development of this unit.",
-			"version_hash": 1452141553
+			"string": "Nakamura Dynamics' Big MT Ore Preprocessor utilises the fundamental principles of its operation to its advantage when processing ore chunks. Free steam in the cargo bay is superheated by the unit's massive toroidal radiator, quickly sublimating ice and preheating the resultant metal particulates for more efficient processing.\n\nWhile some process steam can be reclaimed as propellant, the unit's compact condenser is often overloaded by the sheer volume and high temperatures.\n\nDisclaimer: no Lobotomites were harmed in the development of this unit.",
+			"version_hash": 1574438929
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_SPECS": {
-			"string": "Ice melt rate: 25 kg/s \nPreprocessor remass processing efficiency: 25% \nPreprocessor power draw: 750 KW / chunk \nSimultaneous ore processing limit: 7 \nMPU mineral efficiency multiplier: x115%\nMPU processing speed change: 90% nominal MPU speed \nMass: 2,000 kg \nManufacturer: Nakamura Dynamics",
-			"version_hash": 2292237463
+			"string": "Ice melt rate: 25 kg/s\nPreprocessor remass processing efficiency: 25%\nPreprocessor power draw: 750 KW / chunk\nSimultaneous ore processing limit: 7\nMPU mineral efficiency multiplier: x115%\nMPU processing speed change: 90% nominal MPU speed\nMass: 2,000 kg\nManufacturer: Nakamura Dynamics",
+			"version_hash": 1291369367
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20": {
 			"string": "Rusatom-Antonoff MPP-N1",
 			"version_hash": 2547585297
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_DESC": {
-			"string": "The MPP-N1 is one of the best mineral preprocessors on the market, offering excellent efficiency gains and propellant reclamation yields with a magnetohydrodynamic system.\n\nThe unit repurposes reactor powerplant exhaust as its heat source, emitting it into the bay through a bulb at its centre. Electromagnetic coils surrounding the bulb control temperatures through inductive heating. \n\nProcess steam and trace minerals are recovered by a baffled condenser. Replacement of the condenser assembly is recommended after 320 flight-hours to ensure maximum efficiency.",
-			"version_hash": 663972734
+			"string": "The MPP-N1 is one of the best mineral preprocessors on the market, offering excellent efficiency gains and propellant reclamation yields with a magnetohydrodynamic system.\n\nThe unit repurposes reactor powerplant exhaust as its heat source, emitting it into the bay through a bulb at its centre. Electromagnetic coils surrounding the bulb control temperatures through inductive heating.\n\nProcess steam and trace minerals are recovered by a baffled condenser. Replacement of the condenser assembly is recommended after 320 flight-hours to ensure maximum efficiency.",
+			"version_hash": 45996414
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_SPECS": {
-			"string": "Ice melt rate: 10 kg/s \nPreprocessor remass processing efficiency: 20%\nPreprocessor power draw: 375 KW / chunk \nSimultaneous ore processing limit: 5 \nMPU mineral efficiency multiplier: x135% \nMPU processing speed change: 80% nominal MPU speed \nMass: 6,500 kg \nManufacturer: Rusatom-Antonoff",
-			"version_hash": 3897150114
+			"string": "Ice melt rate: 10 kg/s\nPreprocessor remass processing efficiency: 20%\nPreprocessor power draw: 375 KW / chunk\nSimultaneous ore processing limit: 5\nMPU mineral efficiency multiplier: x135%\nMPU processing speed change: 80% nominal MPU speed\nMass: 6,500 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 2856991426
 		},
 		"SYSTEM_CARGO_PREPROC_P15": {
 			"string": "Rusatom Chunk Cutter",
@@ -138,12 +138,12 @@ const TRANSLATIONS = {
 			"version_hash": 3900349306
 		},
 		"SYSTEM_CARGO_PREPROC_P15_SPECS": {
-			"string": "Ice melt rate: 17.5 kg/s \nPreprocessor Power draw: 50 KW / chunk\nMPU processing speed change: +25 kg/s \nSimultaneous ore processing limit: 12 \nMass: 1,220 kg\nManufacturer: Rusatom",
-			"version_hash": 549556827
+			"string": "Ice melt rate: 17.5 kg/s\nPreprocessor Power draw: 50 KW / chunk\nMPU processing speed change: +25 kg/s\nSimultaneous ore processing limit: 12\nMass: 1,220 kg\nManufacturer: Rusatom",
+			"version_hash": 735694235
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_SPEED_ADD_MANUAL": {
-			"string": "Reduces ice mass of chunks within a large area. \nIncreases MPU speed additively. \nOre chunks in the cargo bay have their water mass reduced while this unit is powered.\nPower requirements and processing speed listed per chunk. \nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
-			"version_hash": 709281800
+			"string": "Reduces ice mass of chunks within a large area.\nIncreases MPU speed additively.\nOre chunks in the cargo bay have their water mass reduced while this unit is powered.\nPower requirements and processing speed listed per chunk.\nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
+			"version_hash": 3432951176
 		},
 		"SYSTEM_CARGO_PREPROC_M35": {
 			"string": "MAD Heating Coils",
@@ -154,12 +154,12 @@ const TRANSLATIONS = {
 			"version_hash": 2940725549
 		},
 		"SYSTEM_CARGO_PREPROC_M35_SPECS": {
-			"string": "Ice melt rate: 12.5 kg/s \nPreprocessor remass processing efficiency: 20% \nPreprocessor Power draw: 550 KW / chunk \nMPU processing speed change: 135% nominal MPU speed\nSecondary MPU processing speed modifier: 10 kg/s \nSimultaneous ore processing limit: 7 \nMPU mineral efficiency multiplier: x110% \nMass: 4,780 kg \nManufacturer: Machines Astro-Dynamiques",
-			"version_hash": 2475637041
+			"string": "Ice melt rate: 12.5 kg/s\nPreprocessor remass processing efficiency: 20%\nPreprocessor Power draw: 550 KW / chunk\nMPU processing speed change: 135% nominal MPU speed\nSecondary MPU processing speed modifier: 10 kg/s\nSimultaneous ore processing limit: 7\nMPU mineral efficiency multiplier: x110%\nMass: 4,780 kg\nManufacturer: Machines Astro-Dynamiques",
+			"version_hash": 168707505
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_SPEED_ADD_AND_MULTI_MANUAL": {
-			"string": "Reduces ice mass of chunks within a large area. \nReplenishes propellant. \nIncreases MPU efficiency multiplicatively.\nIncreases MPU speed multiplicatively and additively. \nProcesses multiple ore chunks simultaneously. \nPower requirements and processing speed listed per chunk. \nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
-			"version_hash": 2275502767
+			"string": "Reduces ice mass of chunks within a large area.\nReplenishes propellant.\nIncreases MPU efficiency multiplicatively.\nIncreases MPU speed multiplicatively and additively.\nProcesses multiple ore chunks simultaneously.\nPower requirements and processing speed listed per chunk.\nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
+			"version_hash": 3885072751
 		},
 		"SYSTEM_CARGO_PREPROC_M85": {
 			"string": "MS Frakker",
@@ -170,20 +170,20 @@ const TRANSLATIONS = {
 			"version_hash": 3954154303
 		},
 		"SYSTEM_CARGO_PREPROC_M85_SPECS": {
-			"string": "MPU processing speed factor: 185% MPU speed \nIce melt rate: 35 kg/s \nPreprocessor Power draw: 12.5 MW / chunk\nSimultaneous ore processing limit: 20 \nGoverning AI: Class-1 \nMass: 12,550 kg\nManufacturer: Mitsudaya-Starbus",
-			"version_hash": 4053516819
+			"string": "MPU processing speed factor: 185% MPU speed\nIce melt rate: 35 kg/s\nPreprocessor Power draw: 12.5 MW / chunk\nSimultaneous ore processing limit: 20\nGoverning AI: Class-1\nMass: 12,550 kg\nManufacturer: Mitsudaya-Starbus",
+			"version_hash": 3259134355
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_SPEED_MULTI_MANUAL": {
-			"string": "Reduces ice mass of chunks within a large area. \nIncreases MPU speed multiplicatively. \nOre chunks in the cargo bay have their water mass reduced while this unit is powered.\nPower requirements and processing speed listed per chunk. \nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
-			"version_hash": 3157397034
+			"string": "Reduces ice mass of chunks within a large area.\nIncreases MPU speed multiplicatively.\nOre chunks in the cargo bay have their water mass reduced while this unit is powered.\nPower requirements and processing speed listed per chunk.\nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
+			"version_hash": 2569063210
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_MANUAL": {
-			"string": "Reduces ice mass of chunks within a large area. \nReplenishes propellant. \nIncreases MPU efficiency multiplicatively.\nDecreases MPU processing speed multiplicatively.\nProcesses multiple ore chunks simultaneously. \nPower requirements and processing speed listed per chunk. \nChanged MPU processing speed and power per chunk.\nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
-			"version_hash": 3525517822
+			"string": "Reduces ice mass of chunks within a large area.\nReplenishes propellant.\nIncreases MPU efficiency multiplicatively.\nDecreases MPU processing speed multiplicatively.\nProcesses multiple ore chunks simultaneously.\nPower requirements and processing speed listed per chunk.\nChanged MPU processing speed and power per chunk.\nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
+			"version_hash": 2564025214
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_NOMINERAL_MANUAL": {
-			"string": "Reduces ice mass of chunks within a large area. \nReplenishes propellant. \nProcesses multiple ore chunks simultaneously.\nPower requirements and processing speed listed per chunk. \nChanged MPU processing speed and power per chunk.\nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
-			"version_hash": 2478441497
+			"string": "Reduces ice mass of chunks within a large area.\nReplenishes propellant.\nProcesses multiple ore chunks simultaneously.\nPower requirements and processing speed listed per chunk.\nChanged MPU processing speed and power per chunk.\nDoes not extract minerals or destroy chunks.\nTakes up some space in the cargo bay.",
+			"version_hash": 1454217529
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K": {
 			"string": "Conlido Internal Storage Rack",
@@ -194,12 +194,12 @@ const TRANSLATIONS = {
 			"version_hash": 3406312981
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K_SPECS": {
-			"string": "Cargo capacity: 4,000 kg / mineral (24,000 kg total) \nAmmunition capacity: 3,000 kg \nDrone capacity: 3,000 kg \nPropellant capacity: 5,000 kg \nMass: 3,000 kg\nManufacturer: Conlido RVM",
-			"version_hash": 979951095
+			"string": "Cargo capacity: 4,000 kg / mineral (24,000 kg total)\nAmmunition capacity: 3,000 kg\nDrone capacity: 3,000 kg\nPropellant capacity: 5,000 kg\nMass: 3,000 kg\nManufacturer: Conlido RVM",
+			"version_hash": 1629899511
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_MANUAL": {
-			"string": "Requires an MPU to properly utilise. \nPassively increases onboard processed cargo volume. \nProcessed ore stored in seperate containers, with capacity limited per mineral type.\nTakes up some space in the cargo bay. \nDoes not require power or reactor heat.",
-			"version_hash": 1109945275
+			"string": "Requires an MPU to properly utilise.\nPassively increases onboard processed cargo volume.\nProcessed ore stored in seperate containers, with capacity limited per mineral type.\nTakes up some space in the cargo bay.\nDoes not require power or reactor heat.",
+			"version_hash": 427931803
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K": {
 			"string": "THI Mineral Tank Module",
@@ -210,12 +210,12 @@ const TRANSLATIONS = {
 			"version_hash": 3863630450
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K_SPECS": {
-			"string": "Cargo capacity: 8,000kg / mineral (48,000 kg total) \nIce melt rate: 5 kg/s \nPreprocessor remass processing efficiency: 15%\nPreprocessor power draw: 250 KW / chunk\nMPU processing speed change: 110% nominal MPU speed \nSimultaneous ore processing limit: 8\nMass: 8,000 kg \nManufacturer: Titan Heavy Industries",
-			"version_hash": 1192052042
+			"string": "Cargo capacity: 8,000kg / mineral (48,000 kg total)\nIce melt rate: 5 kg/s\nPreprocessor remass processing efficiency: 15%\nPreprocessor power draw: 250 KW / chunk\nMPU processing speed change: 110% nominal MPU speed\nSimultaneous ore processing limit: 8\nMass: 8,000 kg\nManufacturer: Titan Heavy Industries",
+			"version_hash": 1360290858
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_MANUAL": {
-			"string": "Requires an MPU to properly utilise. \nPassively increases onboard processed cargo volume. \nProcessed ore stored in seperate containers, with capacity limited per mineral type.\nReduces ice mass of chunks within a small area. \nChanged MPU processing speed and power per chunk.\nReplenishes propellant. \nTakes up some space in the cargo bay.",
-			"version_hash": 2664281654
+			"string": "Requires an MPU to properly utilise.\nPassively increases onboard processed cargo volume.\nProcessed ore stored in seperate containers, with capacity limited per mineral type.\nReduces ice mass of chunks within a small area.\nChanged MPU processing speed and power per chunk.\nReplenishes propellant.\nTakes up some space in the cargo bay.",
+			"version_hash": 1389958038
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_12K": {
 			"string": "MPI Roving Silo",
@@ -234,8 +234,8 @@ const TRANSLATIONS = {
 			"version_hash": 3564362393
 		},
 		"SYSTEM_AMMO_200_SPECS": {
-			"string": "Storage: 200 kg \nDelivery: 100 kg/s\nManufacturer: Rasamama Material Solutions",
-			"version_hash": 1728307928
+			"string": "Storage: 200 kg\nDelivery: 100 kg/s\nManufacturer: Rasamama Material Solutions",
+			"version_hash": 1479187384
 		},
 		"SYSTEM_AMMO_100000": {
 			"string": "Shipyard-class projectile magazine",
@@ -246,8 +246,8 @@ const TRANSLATIONS = {
 			"version_hash": 551948646
 		},
 		"SYSTEM_AMMO_100000_SPECS": {
-			"string": "Storage: 100,000 kg \nDelivery: 1,000 kg/s\nManufacturer: Nakamura Dynamics",
-			"version_hash": 534276821
+			"string": "Storage: 100,000 kg\nDelivery: 1,000 kg/s\nManufacturer: Nakamura Dynamics",
+			"version_hash": 3446240341
 		},
 		"SYSTEM_DND_100000": {
 			"string": "Shipyard-class nanodrone storage",
@@ -258,8 +258,8 @@ const TRANSLATIONS = {
 			"version_hash": 35071661
 		},
 		"SYSTEM_DND_100000_SPECS": {
-			"string": "Storage: 100,000 kg \nDelivery: 100 kg/s\nManufacturer: Nakamura Dynamics",
-			"version_hash": 3544326521
+			"string": "Storage: 100,000 kg\nDelivery: 100 kg/s\nManufacturer: Nakamura Dynamics",
+			"version_hash": 3456289529
 		},
 		"SLOT_CREW_MOD": {
 			"string": "Habitat Kits",
@@ -278,8 +278,8 @@ const TRANSLATIONS = {
 			"version_hash": 3010839357
 		},
 		"SYSTEM_CREW_ADD_BUNK_SPECS": {
-			"string": "Crew capacity: +1 \nCrew morale erosion per day: +30% (very poor) \nMass: 250 kg\nMass per crewmember capacity: 15 kg \nManufacturer: Conlido RVM",
-			"version_hash": 3302638490
+			"string": "Crew capacity: +1\nCrew morale erosion per day: +30% (very poor)\nMass: 250 kg\nMass per crewmember capacity: 15 kg\nManufacturer: Conlido RVM",
+			"version_hash": 1790935770
 		},
 		"SYSTEM_CREW_ADD_BUNK2": {
 			"string": "Conlido bunkX2",
@@ -290,8 +290,8 @@ const TRANSLATIONS = {
 			"version_hash": 913173296
 		},
 		"SYSTEM_CREW_ADD_BUNK2_SPECS": {
-			"string": "Crew capacity: +2 \nCrew morale erosion per day: +40% (very poor) \nMass: 500 kg\nMass per crewmember capacity: 35 kg \nManufacturer: Conlido RVM",
-			"version_hash": 2669481436
+			"string": "Crew capacity: +2\nCrew morale erosion per day: +40% (very poor)\nMass: 500 kg\nMass per crewmember capacity: 35 kg\nManufacturer: Conlido RVM",
+			"version_hash": 764238972
 		},
 		"SYSTEM_CREW_ADD_CAPSULE": {
 			"string": "Runasimi Habitation Capsules",
@@ -302,8 +302,8 @@ const TRANSLATIONS = {
 			"version_hash": 4278800497
 		},
 		"SYSTEM_CREW_ADD_CAPSULE_SPECS": {
-			"string": "Crew capacity: +2 \nCrew morale erosion per day: +25% (poor) \nMass: 1,000 kg\nMass per crewmember capacity: 60 kg \nManufacturer: Runasimi Inc.",
-			"version_hash": 746481602
+			"string": "Crew capacity: +2\nCrew morale erosion per day: +25% (poor)\nMass: 1,000 kg\nMass per crewmember capacity: 60 kg\nManufacturer: Runasimi Inc.",
+			"version_hash": 2496498786
 		},
 		"SYSTEM_CREW_ADD_MANUAL": {
 			"string": "Increases or decreases total crew capacity.\nIncreases or decreases crew morale erosion per day of operation.\nUnhappy crew may cause worse operational outcomes.\nDoes not require power or reactor heat.",
@@ -318,8 +318,8 @@ const TRANSLATIONS = {
 			"version_hash": 1541538016
 		},
 		"SYSTEM_CREW_MOD_HOME_SPECS": {
-			"string": "Crew morale erosion per day: -10% (good) \nMass: 200 kg\nMass per crewmember capacity: 75 kg \nManufacturer: Conlido RVM",
-			"version_hash": 484209855
+			"string": "Crew morale erosion per day: -10% (good)\nMass: 200 kg\nMass per crewmember capacity: 75 kg\nManufacturer: Conlido RVM",
+			"version_hash": 1753578047
 		},
 		"SYSTEM_CREW_MOD_KMX": {
 			"string": "Antonoff KMX Upfit",
@@ -330,8 +330,8 @@ const TRANSLATIONS = {
 			"version_hash": 634832562
 		},
 		"SYSTEM_CREW_MOD_KMX_SPECS": {
-			"string": "Crew capacity: -1 \nCrew morale erosion per day: -20% (good) \nMass: 500 kg\nMass per crewmember capacity: 150 kg \nManufacturer: Antonoff",
-			"version_hash": 590740684
+			"string": "Crew capacity: -1\nCrew morale erosion per day: -20% (good)\nMass: 500 kg\nMass per crewmember capacity: 150 kg\nManufacturer: Antonoff",
+			"version_hash": 1792157836
 		},
 		"SYSTEM_CREW_MOD_OCM": {
 			"string": "OCM-36 Upfit",
@@ -342,12 +342,12 @@ const TRANSLATIONS = {
 			"version_hash": 3448327638
 		},
 		"SYSTEM_CREW_MOD_OCM_SPECS": {
-			"string": "Crew capacity: -2 \nCrew morale erosion per day: -50% (excellent) \nMass: 700 kg\nMass per crewmember capacity: 200 kg \nManufacturer: Obonto Microengineering",
-			"version_hash": 4045491044
+			"string": "Crew capacity: -2\nCrew morale erosion per day: -50% (excellent)\nMass: 700 kg\nMass per crewmember capacity: 200 kg\nManufacturer: Obonto Microengineering",
+			"version_hash": 3941108612
 		},
 		"SYSTEM_CREW_MOD_MANUAL": {
-			"string": "Increases or decreases crew morale erosion per day of operation. \nUnhappy crew may cause worse operational outcomes.\nDoes not require power or reactor heat.",
-			"version_hash": 1090907183
+			"string": "Increases or decreases crew morale erosion per day of operation.\nUnhappy crew may cause worse operational outcomes.\nDoes not require power or reactor heat.",
+			"version_hash": 1926376623
 		},
 		"SYSTEM_DND_HARVTUG": {
 			"string": "OT Hard-Stop Tug Drones",
@@ -358,8 +358,8 @@ const TRANSLATIONS = {
 			"version_hash": 888894848
 		},
 		"SYSTEM_DND_HARVTUG_SPECS": {
-			"string": "Power draw: 120 MW \nEffective range: 800 m (line of sight) \nDrone launch capability: 100 dps \nDrone wet mass: 0.1 kg \nThrust: 1 kN (per drone) \nMass: 8,000 kg\nManufacturer: Obonto-Titan",
-			"version_hash": 3178522476
+			"string": "Power draw: 120 MW\nEffective range: 800 m (line of sight)\nDrone launch capability: 100 dps\nDrone wet mass: 0.1 kg\nThrust: 1 kN (per drone)\nMass: 8,000 kg\nManufacturer: Obonto-Titan",
+			"version_hash": 1103663756
 		},
 		"SYSTEM_DND_HARVHAUL": {
 			"string": "THI Harvester-class Haul Drones",
@@ -370,8 +370,8 @@ const TRANSLATIONS = {
 			"version_hash": 1989403555
 		},
 		"SYSTEM_DND_HARVHAUL_SPECS": {
-			"string": "Power draw: 120 MW \nEffective range: 800 m (line of sight) \nDrone launch capability: 100 dps \nDrone wet mass: 0.1 kg \nThrust: 1 kN (per drone) \nMass: 8,000 kg\nManufacturer: Titan Heavy Industries",
-			"version_hash": 3675108725
+			"string": "Power draw: 120 MW\nEffective range: 800 m (line of sight)\nDrone launch capability: 100 dps\nDrone wet mass: 0.1 kg\nThrust: 1 kN (per drone)\nMass: 8,000 kg\nManufacturer: Titan Heavy Industries",
+			"version_hash": 376064149
 		},
 		"SYSTEM_EXODYN": {
 			"string": "THI Dyna-Cargo Container",
@@ -382,8 +382,8 @@ const TRANSLATIONS = {
 			"version_hash": 2045859745
 		},
 		"SYSTEM_EXODYN_SPECS": {
-			"string": "Cargo capacity: 72,000 kg (combined) \nPower usage (nominal): 20 MW \nCradle mass: 500 kg\nManufacturer: Titan Heavy Industries",
-			"version_hash": 2179654831
+			"string": "Cargo capacity: 72,000 kg (combined)\nPower usage (nominal): 20 MW\nCradle mass: 500 kg\nManufacturer: Titan Heavy Industries",
+			"version_hash": 582786703
 		},
 		"DIALOG_PIRATE_BUSINESS_SHIP_TWIN": {
 			"string": "Some of the construction crew for Obonto Seven left one of their dual torch construction ships out, and never noticed them being \"collected.\" It's too unwieldy for our liking, so you can take a look for 500 grand.",
@@ -466,8 +466,8 @@ const TRANSLATIONS = {
 			"version_hash": 576496090
 		},
 		"SYSTEM_CARGO_MOD_2K_SPECS": {
-			"string": "Cargo capacity: 2,000 kg / mineral (12,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 1,600 kg\nManufacturer: Sin Space Engineering",
-			"version_hash": 3347972372
+			"string": "Cargo capacity: 2,000 kg / mineral (12,000 kg total)\nCompatibility: Divided and Dynamic\nMass: 1,600 kg\nManufacturer: Sin Space Engineering",
+			"version_hash": 3579583860
 		},
 		"SYSTEM_CARGO_MOD_4K": {
 			"string": "E-Prime Hold Rejoin",
@@ -478,8 +478,8 @@ const TRANSLATIONS = {
 			"version_hash": 323616069
 		},
 		"SYSTEM_CARGO_MOD_4K_SPECS": {
-			"string": "Cargo capacity: 4,000 kg / mineral (24,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 4,300 kg\nManufacturer: Enceladus Corporation",
-			"version_hash": 1978285852
+			"string": "Cargo capacity: 4,000 kg / mineral (24,000 kg total)\nCompatibility: Divided and Dynamic\nMass: 4,300 kg\nManufacturer: Enceladus Corporation",
+			"version_hash": 1515834940
 		},
 		"SYSTEM_CARGO_MOD_6K": {
 			"string": "Conlido freightReady Hoppers",
@@ -490,8 +490,8 @@ const TRANSLATIONS = {
 			"version_hash": 4226783348
 		},
 		"SYSTEM_CARGO_MOD_6K_SPECS": {
-			"string": "Cargo capacity: 6,000 kg / mineral (36,000 kg total) \nCompatibility: Divided and Dynamic \nMass: 8,500 kg\nManufacturer: Conlido RVM",
-			"version_hash": 1125205792
+			"string": "Cargo capacity: 6,000 kg / mineral (36,000 kg total)\nCompatibility: Divided and Dynamic\nMass: 8,500 kg\nManufacturer: Conlido RVM",
+			"version_hash": 1111257344
 		},
 		"SYSTEM_CARGO_MOD_BOTH_MANUAL": {
 			"string": "Requires an MPU to properly utilise.\nPassively increases onboard processed cargo volume.",
@@ -506,12 +506,12 @@ const TRANSLATIONS = {
 			"version_hash": 2550121865
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_SPECS": {
-			"string": "Conversion mode: Dynamic to Divided \nConversion ratio: 1:1 (no reduction)\nCrew morale erosion per day: -15%\nMass reduction: 2,650 kg",
-			"version_hash": 3475970796
+			"string": "Conversion mode: Dynamic to Divided\nConversion ratio: 1:1 (no reduction)\nCrew morale erosion per day: -15%\nMass reduction: 2,650 kg",
+			"version_hash": 2773295468
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_MANUAL": {
-			"string": "Converts the mineral hold storage volume to Divided.\nDivisions are equally divided into sixths of the total combined capacity. \nDoes not require power or reactor heat.",
-			"version_hash": 4000447061
+			"string": "Converts the mineral hold storage volume to Divided.\nDivisions are equally divided into sixths of the total combined capacity.\nDoes not require power or reactor heat.",
+			"version_hash": 3005279669
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4": {
 			"string": "Conlido aMorphIV",
@@ -522,8 +522,8 @@ const TRANSLATIONS = {
 			"version_hash": 3758504931
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_SPECS": {
-			"string": "Conversion mode: Divided to Dynamic \nConversion ratio: 2:1 (50% reduction) \nMass: 1,500 kg \nMechanism mass: 10 kg per tonne of processed space lost\nAmmunition capacity addition: 20%\nDrone part capacity addition: 20% \nManufacturer: Conlido RVM",
-			"version_hash": 1957913619
+			"string": "Conversion mode: Divided to Dynamic\nConversion ratio: 2:1 (50% reduction)\nMass: 1,500 kg\nMechanism mass: 10 kg per tonne of processed space lost\nAmmunition capacity addition: 20%\nDrone part capacity addition: 20%\nManufacturer: Conlido RVM",
+			"version_hash": 194923475
 		},
 		"SYSTEM_CARGO_MOD_AMORPH5": {
 			"string": "THI MD-5",
@@ -534,8 +534,8 @@ const TRANSLATIONS = {
 			"version_hash": 113879615
 		},
 		"SYSTEM_CARGO_MOD_AMORPH5_SPECS": {
-			"string": "Conversion mode: Divided to Dynamic \nConversion ratio: 3:2 (33% reduction) \nMass: 4,500 kg\nMechanism mass: 75 kg per tonne of processed space lost \nManufacturer: Titan Heavy Industries",
-			"version_hash": 2820366292
+			"string": "Conversion mode: Divided to Dynamic\nConversion ratio: 3:2 (33% reduction)\nMass: 4,500 kg\nMechanism mass: 75 kg per tonne of processed space lost\nManufacturer: Titan Heavy Industries",
+			"version_hash": 2882617108
 		},
 		"SYSTEM_CARGO_MOD_AMORPH6": {
 			"string": "NDSBH",
@@ -550,8 +550,8 @@ const TRANSLATIONS = {
 			"version_hash": 3607801810
 		},
 		"SYSTEM_CARGO_MOD_AMORPH_MANUAL": {
-			"string": "Requires an MPU to properly utilise. \nConverts the mineral hold storage volume to Dynamic. \nIncreases or decreases total hold storage volume according to the conversion ratio. Percentage indicated in specification.\nDoes not require power or reactor heat.",
-			"version_hash": 1241524766
+			"string": "Requires an MPU to properly utilise.\nConverts the mineral hold storage volume to Dynamic.\nIncreases or decreases total hold storage volume according to the conversion ratio. Percentage indicated in specification.\nDoes not require power or reactor heat.",
+			"version_hash": 2661214974
 		},
 		"HUD_HOLD_CAP": {
 			"string": "total hold capacity",
@@ -614,12 +614,12 @@ const TRANSLATIONS = {
 			"version_hash": 179636556
 		},
 		"SYSTEM_HULLVAT_AMMO_1_SPECS": {
-			"string": "Ammunition capacity: 6,000 kg \nNanodrone storage loss: 25% \nDry mass: 3,000 kg\nManufacturer: Mars Power Industries ",
-			"version_hash": 3108622655
+			"string": "Ammunition capacity: 6,000 kg\nNanodrone storage loss: 25%\nDry mass: 3,000 kg\nManufacturer: Mars Power Industries",
+			"version_hash": 597026623
 		},
 		"SYSTEM_HULLVAT_AMMO_MANUAL": {
-			"string": "Additional ammunition for mass drivers. Compatible with mass drivers and railguns.\nAmmunition delivery rate dependant on installed magazine. \nAmmunition sold separately at dive start.\nAny consumable reductions will not apply for the first 1/3 of the storage. \nHUD sensor displays may or may not display new values correctly.\nMinding Virtual Flight Service may not respect this equipment due to strict operational limits, providing only the exact amount listed on your ammunition magazine.",
-			"version_hash": 2099048926
+			"string": "Additional ammunition for mass drivers. Compatible with mass drivers and railguns.\nAmmunition delivery rate dependant on installed magazine.\nAmmunition sold separately at dive start.\nAny consumable reductions will not apply for the first 1/3 of the storage.\nHUD sensor displays may or may not display new values correctly.\nMinding Virtual Flight Service may not respect this equipment due to strict operational limits, providing only the exact amount listed on your ammunition magazine.",
+			"version_hash": 3636905630
 		},
 		"SYSTEM_HULLVAT_AMMO_2": {
 			"string": "NDHHAM",
@@ -630,8 +630,8 @@ const TRANSLATIONS = {
 			"version_hash": 1007879920
 		},
 		"SYSTEM_HULLVAT_AMMO_2_SPECS": {
-			"string": "Ammunition capacity: 15,000 kg \nNanodrone storage loss: 50% \nDry mass: 10,000 kg\nManufacturer: Nakamura Dynamics ",
-			"version_hash": 424271257
+			"string": "Ammunition capacity: 15,000 kg\nNanodrone storage loss: 50%\nDry mass: 10,150 kg\nManufacturer: Nakamura Dynamics",
+			"version_hash": 1592042431
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_1": {
 			"string": "Antonoff Ammunition Expansion Kit",
@@ -642,8 +642,8 @@ const TRANSLATIONS = {
 			"version_hash": 2860227491
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_1_SPECS": {
-			"string": "Ammunition capacity modifier: +33% \nAmmunition capacity: 1,000 kg \nProcessed mineral hold reduction: 10% \nDry mass: 9,000 kg\nManufacturer: Antonoff",
-			"version_hash": 2756158797
+			"string": "Ammunition capacity modifier: +33%\nAmmunition capacity: 1,000 kg\nProcessed mineral hold reduction: 10%\nDry mass: 9,000 kg\nManufacturer: Antonoff",
+			"version_hash": 1287610253
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_2": {
 			"string": "Antonoff 2x Ammunition Expansion Kit",
@@ -654,8 +654,8 @@ const TRANSLATIONS = {
 			"version_hash": 2771221711
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_2_SPECS": {
-			"string": "Ammunition capacity modifier: +67% \nAmmunition capacity: 2,000 kg \nProcessed mineral hold reduction: 20% \nDry mass: 20,000 kg\nManufacturer: Antonoff",
-			"version_hash": 753476287
+			"string": "Ammunition capacity modifier: +67%\nAmmunition capacity: 2,000 kg\nProcessed mineral hold reduction: 20%\nDry mass: 19,700 kg\nManufacturer: Antonoff",
+			"version_hash": 2492754030
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_3": {
 			"string": "Obonto Projectile Extendo+",
@@ -666,8 +666,8 @@ const TRANSLATIONS = {
 			"version_hash": 2006291509
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_3_SPECS": {
-			"string": "Ammunition capacity modifier: +100% \nAmmunition capacity: 1,000 kg \nPropellant tank reduction: 33% \nDry mass: 35,000 kg\nManufacturer: Obonto Microengineering",
-			"version_hash": 913558175
+			"string": "Ammunition capacity modifier: +100%\nAmmunition capacity: 1,000 kg\nPropellant tank reduction: 33%\nDry mass: 33,330 kg\nManufacturer: Obonto Microengineering",
+			"version_hash": 3074874819
 		},
 		"SYSTEM_HULLVAT_NANO_1": {
 			"string": "Runasimi Drone Component Vat",
@@ -678,12 +678,12 @@ const TRANSLATIONS = {
 			"version_hash": 2972814653
 		},
 		"SYSTEM_HULLVAT_NANO_1_SPECS": {
-			"string": "Drone part capacity: 6,000 kg \nAmmunition magazine loss: 25% \nDry mass: 4,500 kg\nManufacturer: Runasimi Inc.",
-			"version_hash": 3272993773
+			"string": "Drone part capacity: 6,000 kg\nAmmunition magazine loss: 25%\nDry mass: 4,500 kg\nManufacturer: Runasimi Inc.",
+			"version_hash": 3230490605
 		},
 		"SYSTEM_HULLVAT_NANO_MANUAL": {
-			"string": "Additional drone parts for nanodrone assembly units. Compatible with all drone launchers. \nDrone part delivery rate dependant on installed magazine. \nParts sold separately at dive start. \nAny consumable reductions will not apply for the first 1/3 of the storage.\nHUD sensor displays may or may not display new values correctly.\nMinding Virtual Flight Service may not respect this equipment due to strict operational limits, providing only the exact amount listed on your drone parts storage.",
-			"version_hash": 1846628783
+			"string": "Additional drone parts for nanodrone assembly units. Compatible with all drone launchers.\nDrone part delivery rate dependant on installed magazine.\nParts sold separately at dive start.\nAny consumable reductions will not apply for the first 1/3 of the storage.\nHUD sensor displays may or may not display new values correctly.\nMinding Virtual Flight Service may not respect this equipment due to strict operational limits, providing only the exact amount listed on your drone parts storage.",
+			"version_hash": 416827631
 		},
 		"SYSTEM_HULLVAT_NANO_2": {
 			"string": "Runasimi Hull-Fitted Nanodrone Locker",
@@ -694,8 +694,8 @@ const TRANSLATIONS = {
 			"version_hash": 3524422214
 		},
 		"SYSTEM_HULLVAT_NANO_2_SPECS": {
-			"string": "Drone part capacity: 15,000 kg \nAmmunition magazine loss: 50% \nDry mass: 12,000 kg\nManufacturer: Runasimi Inc.",
-			"version_hash": 1373418373
+			"string": "Drone part capacity: 15,000 kg\nAmmunition magazine loss: 50%\nDry mass: 12,790 kg\nManufacturer: Runasimi Inc.",
+			"version_hash": 1665675445
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_1": {
 			"string": "Antonoff Nano Storage Expansion",
@@ -706,48 +706,48 @@ const TRANSLATIONS = {
 			"version_hash": 2714536047
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_1_SPECS": {
-			"string": "Drone part capacity modifier: +33% \nDrone part capacity: 1,000 kg \nProcessed mineral hold reduction: 10% \nDry mass: 10,500 kg\nManufacturer: Antonoff",
-			"version_hash": 2336784630
+			"string": "Drone part capacity modifier: +33%\nDrone part capacity: 1,000 kg\nProcessed mineral hold reduction: 10%\nDry mass: 10,500 kg\nManufacturer: Antonoff",
+			"version_hash": 3599186550
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_2": {
 			"string": "Antonoff Dual Nano Storage Expansion",
 			"version_hash": 424000540
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_2_DESC": {
-			"string": "In a similar design choice to the munitions kits, Antonoff provided a double kitting to their NSE fits. Similar restrictions still apply. ",
-			"version_hash": 4235882865
+			"string": "In a similar design choice to the munitions kits, Antonoff provided a double kitting to their NSE fits. Similar restrictions still apply.",
+			"version_hash": 3512273713
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_2_SPECS": {
-			"string": "Drone part capacity modifier: +67% \nDrone part capacity: 2,000 kg \nProcessed mineral hold reduction: 20% \nDry mass: 25,000 kg\nManufacturer: Antonoff",
-			"version_hash": 2510244896
+			"string": "Drone part capacity modifier: +67%\nDrone part capacity: 2,000 kg\nProcessed mineral hold reduction: 20%\nDry mass: 22,000 kg\nManufacturer: Antonoff",
+			"version_hash": 2189157213
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_3": {
 			"string": "Obonto Liquid Nanobot Hold",
 			"version_hash": 1179264534
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_3_DESC": {
-			"string": "The nanodrone storage variation of Obonto's Projectile Extendo+, this kit replaces a decently sized portion of the propellant tank to store additional nanodrone components. This variant is surprisingly popular among construction crews despite the hit to their propellant storage, likely due to the recent laxing of rulings against tug and haul nanodrone mounts from being used during ring construction. ",
-			"version_hash": 3081086819
+			"string": "The nanodrone storage variation of Obonto's Projectile Extendo+, this kit replaces a decently sized portion of the propellant tank to store additional nanodrone components. This variant is surprisingly popular among construction crews despite the hit to their propellant storage, likely due to the recent laxing of rulings against tug and haul nanodrone mounts from being used during ring construction.",
+			"version_hash": 874269411
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_3_SPECS": {
-			"string": "Drone part capacity modifier: +100% \nDrone part capacity: 1,000 kg \nPropellant tank reduction: 33% \nDry mass: 40,000 kg\nManufacturer: Obonto Microengineering",
-			"version_hash": 141875351
+			"string": "Drone part capacity modifier: +100%\nDrone part capacity: 1,000 kg\nPropellant tank reduction: 33%\nDry mass: 40,550 kg\nManufacturer: Obonto Microengineering",
+			"version_hash": 4210322305
 		},
 		"SYSTEM_HULLVAT_PROP_1": {
 			"string": "Propellant Can Mk. I",
 			"version_hash": 3501193927
 		},
 		"SYSTEM_HULLVAT_PROP_1_DESC": {
-			"string": "Built off of Conlido's research into dynamic propellant tank expanders, these smaller extender kits are intended for crews involved in research, search and rescue, or construction due to the abundance of space left available by unused processed storage, and is able to repurpose some of it for reactive mass. ",
-			"version_hash": 480660045
+			"string": "Built off of Conlido's research into dynamic propellant tank expanders, these smaller extender kits are intended for crews involved in research, search and rescue, or construction due to the abundance of space left available by unused processed storage, and is able to repurpose some of it for reactive mass.",
+			"version_hash": 2227124365
 		},
 		"SYSTEM_HULLVAT_PROP_1_SPECS": {
-			"string": "Propellant capacity: 10,000 kg \nProcessed mineral hold reduction: 10% \nDry mass: 1,500 kg\nManufacturer: Conlido RVM",
-			"version_hash": 4086044900
+			"string": "Propellant capacity: 10,000 kg\nProcessed mineral hold reduction: 10%\nDry mass: 1,500 kg\nManufacturer: Conlido RVM",
+			"version_hash": 2320008100
 		},
 		"SYSTEM_HULLVAT_PROP_MANUAL": {
-			"string": "Additional reaction mass for thrusters and turbines. \nReactive mass sold separately at dive start.\nAny consumable reductions will not apply for the first 1/3 of the storage.\nHUD sensor displays may or may not display new values correctly.\nMinding Virtual Flight Service may not respect this equipment due to strict operational limits, providing only the exact amount listed on your tank.",
-			"version_hash": 4229656179
+			"string": "Additional reaction mass for thrusters and turbines.\nReactive mass sold separately at dive start.\nAny consumable reductions will not apply for the first 1/3 of the storage.\nHUD sensor displays may or may not display new values correctly.\nMinding Virtual Flight Service may not respect this equipment due to strict operational limits, providing only the exact amount listed on your tank.",
+			"version_hash": 3842819187
 		},
 		"SYSTEM_HULLVAT_PROP_2": {
 			"string": "Propellant Can Mk. II",
@@ -758,8 +758,8 @@ const TRANSLATIONS = {
 			"version_hash": 2342587130
 		},
 		"SYSTEM_HULLVAT_PROP_2_SPECS": {
-			"string": "Propellant capacity: 25,000 kg \nProcessed mineral hold reduction: 22.5%\nDry mass: 7,000 kg \nManufacturer: Conlido RVM",
-			"version_hash": 4228987441
+			"string": "Propellant capacity: 25,000 kg\nProcessed mineral hold reduction: 22.5%\nDry mass: 7,400 kg\nManufacturer: Conlido RVM",
+			"version_hash": 2420674741
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_1": {
 			"string": "Reaction Mass Tank Expander",
@@ -770,32 +770,32 @@ const TRANSLATIONS = {
 			"version_hash": 3807540147
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_1_SPECS": {
-			"string": "Propellant capacity modifier: +25% \nAmmunition magazine reduction: 17% \nDrone part capacity reduction: 17% \nDry mass: 3,000 kg\nManufacturer: Conlido RVM",
-			"version_hash": 2398896048
+			"string": "Propellant capacity modifier: +25%\nAmmunition magazine reduction: 17%\nDrone part capacity reduction: 17%\nDry mass: 2,900 kg\nManufacturer: Conlido RVM",
+			"version_hash": 1341162616
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2": {
 			"string": "2x Reaction Mass Tank Expander",
 			"version_hash": 284167773
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2_DESC": {
-			"string": "Focusing on consistent interplanetary travel, Conlido designed this equipment to trade out parts of the mass driver magazine and nanodrone component storages, both being left unused for travel at such distances, to fit more propellant into a ship. Despite the standard interplanetary tanks being legally the minimum required, the added redundancy permits pilots to be able to make additional maneuvers without risking emptying the tank and drifting the rest of the way.\n\nA double fitting of this equipment allows for additional propellant storage for vessels that need it. ",
-			"version_hash": 1897745097
+			"string": "Focusing on consistent interplanetary travel, Conlido designed this equipment to trade out parts of the mass driver magazine and nanodrone component storages, both being left unused for travel at such distances, to fit more propellant into a ship. Despite the standard interplanetary tanks being legally the minimum required, the added redundancy permits pilots to be able to make additional maneuvers without risking emptying the tank and drifting the rest of the way.\n\nA double fitting of this equipment allows for additional propellant storage for vessels that need it.",
+			"version_hash": 3050969481
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2_SPECS": {
-			"string": "Propellant capacity modifier: +50% \nAmmunition magazine reduction: 25% \nDrone part capacity reduction: 25% \nDry mass: 8,000 kg\nManufacturer: Conlido RVM",
-			"version_hash": 3256748785
+			"string": "Propellant capacity modifier: +50%\nAmmunition magazine reduction: 25%\nDrone part capacity reduction: 25%\nDry mass: 8,300 kg\nManufacturer: Conlido RVM",
+			"version_hash": 409858484
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3": {
 			"string": "Super Reaction Mass Tank Expander",
 			"version_hash": 251378402
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3_DESC": {
-			"string": "Focusing on consistent interplanetary travel, Conlido designed this equipment to trade out parts of the mass driver magazine and nanodrone component storages, both being left unused for travel at such distances, to fit more propellant into a ship. Despite the standard interplanetary tanks being legally the minimum required, the added redundancy permits pilots to be able to make additional maneuvers without risking emptying the tank and drifting the rest of the way. \n\nA tripple fitting of this equipment allows for additional propellant storage for vessels that really need it.",
-			"version_hash": 3734981527
+			"string": "Focusing on consistent interplanetary travel, Conlido designed this equipment to trade out parts of the mass driver magazine and nanodrone component storages, both being left unused for travel at such distances, to fit more propellant into a ship. Despite the standard interplanetary tanks being legally the minimum required, the added redundancy permits pilots to be able to make additional maneuvers without risking emptying the tank and drifting the rest of the way.\n\nA tripple fitting of this equipment allows for additional propellant storage for vessels that really need it.",
+			"version_hash": 219850007
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3_SPECS": {
-			"string": "Propellant capacity modifier: +75% \nAmmunition magazine reduction: 38% \nDrone part capacity reduction: 38% \nDry mass: 15,000 kg\nManufacturer: Conlido RVM",
-			"version_hash": 2866517550
+			"string": "Propellant capacity modifier: +75%\nAmmunition magazine reduction: 38%\nDrone part capacity reduction: 38%\nDry mass: 15,000 kg\nManufacturer: Conlido RVM",
+			"version_hash": 2355226926
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_1": {
 			"string": "Tetsuo SCARLETTE Delivery Driver",
@@ -806,12 +806,12 @@ const TRANSLATIONS = {
 			"version_hash": 730057691
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_1_SPECS": {
-			"string": "Consumable storage delivery speed: +75%\nDry mass: 3,800 kg \nManufacturer: Tetsuo Engineering",
-			"version_hash": 1444740798
+			"string": "Consumable storage delivery speed: +75%\nDry mass: 3,800 kg\nManufacturer: Tetsuo Engineering",
+			"version_hash": 3382132446
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_MANUAL": {
-			"string": "Speeds up the delivery speed of applicable consumable storages by a percentage.\nBest if used in conjunction with industrial-grade equipment. ",
-			"version_hash": 2167944361
+			"string": "Speeds up the delivery speed of applicable consumable storages by a percentage.\nBest if used in conjunction with industrial-grade equipment.",
+			"version_hash": 2538555241
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_2": {
 			"string": "Tetsuo RamDrive Delivery Module",
@@ -822,16 +822,16 @@ const TRANSLATIONS = {
 			"version_hash": 1824627807
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_2_SPECS": {
-			"string": "Consumable storage delivery speed: +150% \nDry mass: 12,000 kg\nManufacturer: Tetsuo Engineering",
-			"version_hash": 2472109104
+			"string": "Consumable storage delivery speed: +150%\nDry mass: 10,435 kg\nManufacturer: Tetsuo Engineering",
+			"version_hash": 3203743354
 		},
 		"SHIP_YME": {
 			"string": "Y-ME Fission Retrofit",
 			"version_hash": 318184807
 		},
 		"SHIP_YME_SPECS": {
-			"string": "Make: Angry Ex-Eon Interstellar Employees\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 2\nCrew: 5\nDry mass: 29,300 kg \nCargo bay: 140 m^3 \nProcessed cargo storage (per mineral): 11,000 kg",
-			"version_hash": 2674179350
+			"string": "Make: Angry Ex-Eon Interstellar Employees\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 2\nCrew: 5\nDry mass: 29,300 kg\nCargo bay: 140 m^3\nProcessed cargo storage (per mineral): 11,000 kg",
+			"version_hash": 3340493430
 		},
 		"SHIP_YME_DESC": {
 			"string": "This ship was created by several annoyed employees of Eon Interstellar who split off due to how the company mismanaged both it's employees and PR. They banded together to create a more economically viable vessel, making the shining hull of the EIME more accessible to those outside of very well to do positions.\n\nDue to the nature of the EIME's original hull, a custom liquid-drum reactor had to be put in place, something many end-users wanted with the original vessel. An older reactor left over from K37s being decommissioned for Enceladus Prime's habitat constructions was used for the retrofit, being in common supply.",
@@ -858,8 +858,8 @@ const TRANSLATIONS = {
 			"version_hash": 216355051
 		},
 		"SHIP_CK65_SPECS": {
-			"string": "Make: Conlido / Rusatom-Antonoff\nLow-Stress Hardpoints: 2\nDrone Hardpoints: 2\nCrew: 12\nDry mass: 78,700 kg \nCargo bay: 55 m^3\nProcessed cargo storage (per mineral): 37,500 kg",
-			"version_hash": 487980583
+			"string": "Make: Conlido / Rusatom-Antonoff\nLow-Stress Hardpoints: 2\nDrone Hardpoints: 2\nCrew: 12\nDry mass: 78,700 kg\nCargo bay: 55 m^3\nProcessed cargo storage (per mineral): 37,500 kg",
+			"version_hash": 1788525799
 		},
 		"SHIP_CK65_DESC": {
 			"string": "The rise of mineral processors gave a need for ships that could carry significant quantities of it for interplanetary travel. The century-old venture of the Cothon class of ships showed the viability of automated ships to be used for travel, and the Eagles were chosen as the ship of choice to complete the new venture. A large portion of it's cargo bay was gutted to fit 6 ginormous bays to store processed cargo, alongside a luxury living quarter space to house 12 passengers. A large portion of the Eagle's hardware was left in for the convenience of captains, however the grinder was replaced with a standard excavator to ensure a more reliable experience.",
@@ -870,8 +870,8 @@ const TRANSLATIONS = {
 			"version_hash": 216355055
 		},
 		"SHIP_CK69_SPECS": {
-			"string": "Make: Conlido / Rusatom-Antonoff\nLow-Stress Hardpoints: 2\nDrone Hardpoints: 2\nCrew: 12\nDry mass: 102,000 kg \nCargo bay: 55 m^3\nProcessed cargo storage (combined): 200,000 kg",
-			"version_hash": 1892565817
+			"string": "Make: Conlido / Rusatom-Antonoff\nLow-Stress Hardpoints: 2\nDrone Hardpoints: 2\nCrew: 12\nDry mass: 102,000 kg\nCargo bay: 55 m^3\nProcessed cargo storage (combined): 200,000 kg",
+			"version_hash": 734131801
 		},
 		"SHIP_CK69_DESC": {
 			"string": "The success of the CK-65 led to a more advanced CK-69 to handle any quantity of ore, at the cost of a slightly lower total hold. It saw its use during dips in throughput at Enceladus, where space would be wasted on a stock CK-65 due to the lack of a specific mineral, however was very popular among miners who could bring back large quantities of ore more reliably.",
@@ -898,16 +898,16 @@ const TRANSLATIONS = {
 			"version_hash": 1103260156
 		},
 		"SHIP_TRTL_PEEPER_SPECS": {
-			"string": "Make: Conlido / Obonto Microengineering \nHigh-Stress Hardpoints: 1 \nLow-Stress Hardpoints: 4 \nCrew: 4 \nDry mass: 115,700 kg \nCargo bay: 555 m^3\nProcessed cargo storage (combined): 55,000 kg",
-			"version_hash": 2092457439
+			"string": "Make: Conlido / Obonto Microengineering\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 4\nCrew: 4\nDry mass: 115,700 kg\nCargo bay: 555 m^3\nProcessed cargo storage (combined): 55,000 kg",
+			"version_hash": 3755716799
 		},
 		"SHIP_MADCERF_CIV_INVERSE_DESC": {
 			"string": "This civilian refit, made in collaboration with Obonto Microengineering, introduces a number of modifications for the diverse requirements of the ring environment. Its compact top-mounted habitat has been relocated to the bow and replaced with an expanded OCP-standard centrifuge, increasing its effective crew capacity to eight. Further, the docking bay has been enclosed with a mesh basket and the clamps removed to support mining operations, and its rear bulkhead bears an enormous sliding door for acceptance of large cargo. Much of the bow substructure has also been replaced by hold volumes, lending the vessel more processed mineral space than any other vessel on the civilian market.\n\nA third party modification to the Civilian modification puts the autopilot and visual sensors to flip forwards and put it excavator-first.",
 			"version_hash": 2286313866
 		},
 		"SHIP_MADCERF_CIV_INVERSE_SPECS": {
-			"string": "Make: Machines Astro-Dynamiques / Obonto Microengineering \nHigh-Stress Hardpoints: 1 \nLow-Stress Hardpoints: 2 \nTurret Hardpoints: 2 \nDrone Bays: 2\nDocking Bays: 2 \nCrew: 8\nDry mass: 241,300 kg \nCargo bay: 1,175 m^3\nProcessed cargo storage (per mineral): 35,000 kg",
-			"version_hash": 1827786035
+			"string": "Make: Machines Astro-Dynamiques / Obonto Microengineering\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 2\nTurret Hardpoints: 2\nDrone Bays: 2\nDocking Bays: 2\nCrew: 8\nDry mass: 241,300 kg\nCargo bay: 1,175 m^3\nProcessed cargo storage (per mineral): 35,000 kg",
+			"version_hash": 3435068403
 		},
 		"SYSTEM_AUX_MPD_1400": {
 			"string": "OPG-14 StatPlasma",
@@ -918,8 +918,8 @@ const TRANSLATIONS = {
 			"version_hash": 2076272883
 		},
 		"SYSTEM_AUX_MPD_1400_SPECS": {
-			"string": "Power draw: 200 MW \nThermal draw: 2.5 GW \nPower (nominal): 1,400 MW \nWarmup time: 5 s \nMass: 12,250 kg\nType: MPDG \nManufacturer: Obonto Microengineering",
-			"version_hash": 1292112867
+			"string": "Power draw: 200 MW\nThermal draw: 2.5 GW\nPower (nominal): 1,400 MW\nWarmup time: 5 s\nMass: 12,250 kg\nType: MPDG\nManufacturer: Obonto Microengineering",
+			"version_hash": 1481165027
 		},
 		"SYSTEM_AUX_MPD_2000": {
 			"string": "MPI City-class MPDG",
@@ -930,8 +930,8 @@ const TRANSLATIONS = {
 			"version_hash": 3322090922
 		},
 		"SYSTEM_AUX_MPD_2000_SPECS": {
-			"string": "Power draw: 300 MW \nThermal draw: 4 GW \nPower (nominal): 2,000 MW \nWarmup time: 15 s \nMass: 16,660 kg\nType: MPDG with recovery turbine assembly \nManufacturer: Mars Power Industries",
-			"version_hash": 3145271346
+			"string": "Power draw: 300 MW\nThermal draw: 4 GW\nPower (nominal): 2,000 MW\nWarmup time: 15 s\nMass: 16,660 kg\nType: MPDG with recovery turbine assembly\nManufacturer: Mars Power Industries",
+			"version_hash": 2060075090
 		},
 		"SYSTEM_AUX_SMES_10K": {
 			"string": "OPS-10 Capacitor Bank",
@@ -942,8 +942,8 @@ const TRANSLATIONS = {
 			"version_hash": 912523547
 		},
 		"SYSTEM_AUX_SMES_10K_SPECS": {
-			"string": "Capacity: 10,000 MJ \nCharge power draw: 50 MW \nDischarge power (peak): 10,000 MW \nMass: 6,500 kg\nType: High-density graphene fractal ultracapacitor array \nManufacturer: Obonto Microengineering",
-			"version_hash": 4056781120
+			"string": "Capacity: 10,000 MJ\nCharge power draw: 50 MW\nDischarge power (peak): 10,000 MW\nMass: 6,500 kg\nType: High-density graphene fractal ultracapacitor array\nManufacturer: Obonto Microengineering",
+			"version_hash": 4029394688
 		},
 		"SYSTEM_CAPACITOR_100": {
 			"string": "Light Ultracapacitor",
@@ -954,8 +954,8 @@ const TRANSLATIONS = {
 			"version_hash": 3017059897
 		},
 		"SYSTEM_CAPACITOR_100_SPECS": {
-			"string": "Capacity: 100 MJ \nPeak power: 10 GW \nMass: 400 kg\nManufacturer: Obonto Microengineering",
-			"version_hash": 3802359083
+			"string": "Capacity: 100 MJ\nPeak power: 10 GW\nMass: 400 kg\nManufacturer: Obonto Microengineering",
+			"version_hash": 3621878155
 		},
 		"SYSTEM_CAPACITOR_700": {
 			"string": "ND-iSMB",
@@ -966,8 +966,8 @@ const TRANSLATIONS = {
 			"version_hash": 3284585865
 		},
 		"SYSTEM_CAPACITOR_700_SPECS": {
-			"string": "Capacity: 700 MJ \nPeak power: 10 GW \nMass: 1,800 kg\nManufacturer: Nakamura Dynamics",
-			"version_hash": 1657466468
+			"string": "Capacity: 700 MJ\nPeak power: 10 GW\nMass: 1,800 kg\nManufacturer: Nakamura Dynamics",
+			"version_hash": 3092552004
 		},
 		"SYSTEM_CAPACITOR_1400": {
 			"string": "ND-iSMB Dual Coupling",
@@ -978,8 +978,8 @@ const TRANSLATIONS = {
 			"version_hash": 1268707516
 		},
 		"SYSTEM_CAPACITOR_1400_SPECS": {
-			"string": "Capacity: 1,400 MJ \nPeak power: 10 GW \nMass: 3,200 kg\nManufacturer: Nakamura Dynamics",
-			"version_hash": 4053885882
+			"string": "Capacity: 1,400 MJ\nPeak power: 10 GW\nMass: 3,200 kg\nManufacturer: Nakamura Dynamics",
+			"version_hash": 4028330010
 		},
 		"SYSTEM_RODS_1": {
 			"string": "1x SO6 fuel rod",
@@ -990,8 +990,8 @@ const TRANSLATIONS = {
 			"version_hash": 524843267
 		},
 		"SYSTEM_RODS_1_SPECS": {
-			"string": "Manufacturer: Rusatom-Antonoff \nOperating temperature: 3,500 K \nFailure point: 4,500 K \nMass: 400 kg\nThermal power: 1 GW",
-			"version_hash": 2761789210
+			"string": "Manufacturer: Rusatom-Antonoff\nOperating temperature: 3,500 K\nFailure point: 4,500 K\nMass: 400 kg\nThermal power: 1 GW",
+			"version_hash": 2556295642
 		},
 		"SYSTEM_TURBINE_20": {
 			"string": "Thermocouple Array",
@@ -1002,8 +1002,8 @@ const TRANSLATIONS = {
 			"version_hash": 2395727699
 		},
 		"SYSTEM_TURBINE_20_SPECS": {
-			"string": "Power (nominal): 20 MW \nPropellant consumption: 20 g/s \nMass: 100 kg\nManufacturer: Rusatom-Antonoff",
-			"version_hash": 3551155359
+			"string": "Power (nominal): 20 MW\nPropellant consumption: 20 g/s\nMass: 100 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 3370138175
 		},
 		"SYSTEM_TURBINE_160": {
 			"string": "Laminar Turbine",
@@ -1014,8 +1014,8 @@ const TRANSLATIONS = {
 			"version_hash": 272358522
 		},
 		"SYSTEM_TURBINE_160_SPECS": {
-			"string": "Power (nominal): 160 MW \nPropellant consumption: 160 g/s \nMass: 600 kg\nManufacturer: Boltzmann Waermerkraftmaschinen",
-			"version_hash": 830340465
+			"string": "Power (nominal): 160 MW\nPropellant consumption: 160 g/s\nMass: 600 kg\nManufacturer: Boltzmann Waermerkraftmaschinen",
+			"version_hash": 2927193905
 		},
 		"SYSTEM_TURBINE_320": {
 			"string": "Dual Laminar Turbine",
@@ -1026,8 +1026,8 @@ const TRANSLATIONS = {
 			"version_hash": 255502870
 		},
 		"SYSTEM_TURBINE_320_SPECS": {
-			"string": "Power (nominal): 320 MW \nPropellant consumption: 320 g/s \nMass: 1,200 kg\nManufacturer: Boltzmann Waermerkraftmaschinen",
-			"version_hash": 283092582
+			"string": "Power (nominal): 320 MW\nPropellant consumption: 320 g/s\nMass: 1,200 kg\nManufacturer: Boltzmann Waermerkraftmaschinen",
+			"version_hash": 3697514726
 		},
 		"SHIP_TSUKUYOMI_IOT": {
 			"string": "Tsukuyomi-Class Frigate (Decommissioned)",
@@ -1038,8 +1038,8 @@ const TRANSLATIONS = {
 			"version_hash": 1890888933
 		},
 		"SHIP_TSUKUYOMI_IOT_SPECS": {
-			"string": "Make: Sin Space Engineering / Nakamura Dynamics \nHigh-Stress Hardpoints: 1 \nLow-Stress Hardpoints: 4 \nDocking Bays: 4 \nTurret Mounts: 2\nCrew: 16 \nDry mass: 1,351,900 kg \nCargo bay: 1,100 m^3 \nProcessed cargo storage (per mineral): 81,000 kg",
-			"version_hash": 1262598562
+			"string": "Make: Sin Space Engineering / Nakamura Dynamics\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 4\nDocking Bays: 4\nTurret Mounts: 2\nCrew: 16\nDry mass: 1,351,900 kg\nCargo bay: 1,100 m^3\nProcessed cargo storage (per mineral): 81,000 kg",
+			"version_hash": 2048085058
 		},
 		"SYSTEM_REACTOR_TSUYUKOMI_IOT-A": {
 			"string": "Tsukuyomi Reactor Core A",
@@ -1062,8 +1062,8 @@ const TRANSLATIONS = {
 			"version_hash": 2746927220
 		},
 		"SHIP_OCP209_DD_SPECS": {
-			"string": "Make: Obonto Microengineering \nHigh-Stress Hardpoints: 2 \nLow-Stress Hardpoints: 2 \nDocking Bays: 2 \nDrone Bays: 2\nCrew: 8 \nDry mass: 235,300 kg\nCargo bay: 675 m^3\nProcessed cargo storage (combined): 36,000 kg",
-			"version_hash": 1853876397
+			"string": "Make: Obonto Microengineering\nHigh-Stress Hardpoints: 2\nLow-Stress Hardpoints: 2\nDocking Bays: 2\nDrone Bays: 2\nCrew: 8\nDry mass: 235,300 kg\nCargo bay: 675 m^3\nProcessed cargo storage (combined): 36,000 kg",
+			"version_hash": 3156532365
 		},
 		"SHIP_OCP209_SNAP": {
 			"string": "OCP-207-SNAP \"Piranha\"",
@@ -1074,8 +1074,8 @@ const TRANSLATIONS = {
 			"version_hash": 1684185953
 		},
 		"SHIP_OCP209_SNAP_SPECS": {
-			"string": "Make: Obonto Microengineering \nHigh-Stress Hardpoints: 2 \nLow-Stress Hardpoints: 2 \nDocking Bays: 2 \nDrone Bays: 2\nCrew: 8 \nDry mass: 230,300 kg\nCargo bay: 610 m^3\nProcessed cargo storage (combined): 50,000 kg",
-			"version_hash": 3629084377
+			"string": "Make: Obonto Microengineering\nHigh-Stress Hardpoints: 2\nLow-Stress Hardpoints: 2\nDocking Bays: 2\nDrone Bays: 2\nCrew: 8\nDry mass: 230,300 kg\nCargo bay: 610 m^3\nProcessed cargo storage (combined): 50,000 kg",
+			"version_hash": 636773049
 		},
 		"SHIP_COTHON_LUX": {
 			"string": "SSE Cothon-2200-XL",
@@ -1086,8 +1086,8 @@ const TRANSLATIONS = {
 			"version_hash": 343966100
 		},
 		"SHIP_COTHON_LUX_SPECS": {
-			"string": "Make: Sin Space Engineering / Conlido RVM \nLow-Stress Hardpoints: 4 \nCrew: 6\nDry mass: 92,000 kg \nCargo bay: 260 m^3 \nProcessed cargo storage (per mineral): 25,000 kg",
-			"version_hash": 1532414608
+			"string": "Make: Sin Space Engineering / Conlido RVM\nLow-Stress Hardpoints: 4\nCrew: 6\nDry mass: 92,000 kg\nCargo bay: 260 m^3\nProcessed cargo storage (per mineral): 25,000 kg",
+			"version_hash": 1465535856
 		},
 		"SHIP_MADCERF_CIV": {
 			"string": "MAD-CERF (Civilian Refit)",
@@ -1098,8 +1098,8 @@ const TRANSLATIONS = {
 			"version_hash": 3053400826
 		},
 		"SHIP_MADCERF_CIV_SPECS": {
-			"string": "Make: Machines Astro-Dynamiques / Obonto Microengineering \nHigh-Stress Hardpoints: 1 \nLow-Stress Hardpoints: 2 \nTurret Hardpoints: 2 \nDrone Bays: 2 \nDocking Bays: 2 \nCrew: 8\nDry mass: 241,300 kg \nCargo bay: 1,175 m^3 \nProcessed cargo storage (per mineral): 35,000 kg",
-			"version_hash": 2079811827
+			"string": "Make: Machines Astro-Dynamiques / Obonto Microengineering\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 2\nTurret Hardpoints: 2\nDrone Bays: 2\nDocking Bays: 2\nCrew: 8\nDry mass: 241,300 kg\nCargo bay: 1,175 m^3\nProcessed cargo storage (per mineral): 35,000 kg",
+			"version_hash": 3435068403
 		},
 		"SHIP_MADCERF_DESC": {
 			"string": "The Machines Astro-Dynamiques Cernunnos Modèle II, otherwise known as the MAD-CERF, is the staple ship of salvage companies within the rings of Saturn. Its heavily-armoured bow, rated for asteroid belt travel, is an inelegant but effective solution to the many hazards posed by interplanetary excursions. Twin reactors on either side of the vessel each power their own pair of torches and maneuvering thrusters.",
@@ -1114,8 +1114,8 @@ const TRANSLATIONS = {
 			"version_hash": 495024941
 		},
 		"SHIP_OBERON_SPECS": {
-			"string": "Make: United Machine Cults / Custom-built \nHigh-Stress Hardpoints: 2 \nDrone Bays: 1\nCrew: 4 \nDry mass: 54,000 kg \nCargo bay: 50 m^3 \nProcessed cargo storage (combined): 12,000 kg",
-			"version_hash": 2350388226
+			"string": "Make: United Machine Cults / Custom-built\nHigh-Stress Hardpoints: 2\nDrone Bays: 1\nCrew: 4\nDry mass: 54,000 kg\nCargo bay: 50 m^3\nProcessed cargo storage (combined): 12,000 kg",
+			"version_hash": 3237438594
 		},
 		"SYSTEM_REACTOR_OBERON": {
 			"string": "Oberon performance reactor",
@@ -1130,8 +1130,8 @@ const TRANSLATIONS = {
 			"version_hash": 2164652602
 		},
 		"SHIP_TRTL_RAM_SPECS": {
-			"string": "Make: Rusatom-Antonoff / Custom-built\nHigh-Stress Hardpoints: 1 \nLow-Stress Hardpoints: 2 \nDrone Bays: 2\nCrew: 4 \nDry mass: 46,000 kg \nCargo bay: 110 m^3 \nProcessed cargo storage (combined): 28,000 kg \nEMP shielding: 50 MW",
-			"version_hash": 1156198524
+			"string": "Make: Rusatom-Antonoff / Custom-built\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 2\nDrone Bays: 2\nCrew: 4\nDry mass: 46,000 kg\nCargo bay: 110 m^3\nProcessed cargo storage (combined): 28,000 kg\nEMP shielding: 50 MW",
+			"version_hash": 1857330012
 		},
 		"SYSTEM_REACTOR_TNTRL_FORT": {
 			"string": "Braced K37 nuclear reactor",
@@ -1142,12 +1142,12 @@ const TRANSLATIONS = {
 			"version_hash": 2881116469
 		},
 		"SHIP_ATLAS_WASP_DESC": {
-			"string": "Manufactured in the mid-2200s, the Nakamura Dynamics Wasp-class of automated tactical scouts utilise [REDACTED] as their power source and [REDACTED], delivering a constant [REDACTED] megawatts of electrical energy as long as the vehicle's [REDACTED] is [REDACTED]. A Faraday cage mesh insulates much of the vehicle, protecting it from static discharges in dense space environments and providing a convenient charge dissipation vector for the [REDACTED].\n\nNow wasn't that fun? This version, coming to you exclusive from the Sin Space Engineering shipyards, is totally declassified, decommissioned, and probably deillegaled, with a range of nice benefits like a performance propellant-remass reaction wheel, a \"Reactor Housing\" where the redacted-whatever was torn out (it was like that when we got it), and a probably-functional cargo bay, all topped with the Conlido Classic™ converted lifepod for her pleasure. \n\nWarranty? Hell no. Fly the goddamn ship, ringa. And, if anyone asks where you got this thing, give us a call and send your logs for 25% off your next purchase.",
-			"version_hash": 3099079112
+			"string": "Manufactured in the mid-2200s, the Nakamura Dynamics Wasp-class of automated tactical scouts utilise [REDACTED] as their power source and [REDACTED], delivering a constant [REDACTED] megawatts of electrical energy as long as the vehicle's [REDACTED] is [REDACTED]. A Faraday cage mesh insulates much of the vehicle, protecting it from static discharges in dense space environments and providing a convenient charge dissipation vector for the [REDACTED].\n\nNow wasn't that fun? This version, coming to you exclusive from the Sin Space Engineering shipyards, is totally declassified, decommissioned, and probably deillegaled, with a range of nice benefits like a performance propellant-remass reaction wheel, a \"Reactor Housing\" where the redacted-whatever was torn out (it was like that when we got it), and a probably-functional cargo bay, all topped with the Conlido Classic™ converted lifepod for her pleasure.\n\nWarranty? Hell no. Fly the goddamn ship, ringa. And, if anyone asks where you got this thing, give us a call and send your logs for 25% off your next purchase.",
+			"version_hash": 3107638440
 		},
 		"SHIP_ATLAS_WASP_SPECS": {
-			"string": "Make: Sin Space Engineering / Nakamura Dynamics \nLow-Stress Hardpoints: 2 \nThruster mount gimbal: 36 deg \nCrew: 3 \nDry mass: 23,250 kg\nCargo bay: 45 m^3 \nProcessed cargo storage (per mineral): 500 kg \nEMP shielding: 320 MW",
-			"version_hash": 1946998285
+			"string": "Make: Sin Space Engineering / Nakamura Dynamics\nLow-Stress Hardpoints: 2\nThruster mount gimbal: 36 deg\nCrew: 3\nDry mass: 23,250 kg\nCargo bay: 45 m^3\nProcessed cargo storage (per mineral): 500 kg\nEMP shielding: 320 MW",
+			"version_hash": 4194380653
 		},
 		"SYSTEM_REACTOR_JURYRIG": {
 			"string": "Jury-rigged reactor",
@@ -1166,8 +1166,8 @@ const TRANSLATIONS = {
 			"version_hash": 3885822122
 		},
 		"SHIP_PROSPECTOR_PIGEON_SPECS": {
-			"string": "Make: Mitsudaya-Starbus / Conlido RVM \nHigh-Stress Hardpoints: 1 \nLow-Stress Hardpoints: 2 \nDrone Bays: 2 \nCrew: 6\nDry mass: 22,700 kg \nCargo bay: 180 m^3 \nProcessed cargo storage (per mineral): 10,000 kg",
-			"version_hash": 277331401
+			"string": "Make: Mitsudaya-Starbus / Conlido RVM\nHigh-Stress Hardpoints: 1\nLow-Stress Hardpoints: 2\nDrone Bays: 2\nCrew: 6\nDry mass: 22,700 kg\nCargo bay: 180 m^3\nProcessed cargo storage (per mineral): 10,000 kg",
+			"version_hash": 3226572553
 		},
 		"SHIP_AT225_STUB": {
 			"string": "Antonoff-Titan K225-SH",
@@ -1178,20 +1178,20 @@ const TRANSLATIONS = {
 			"version_hash": 33006397
 		},
 		"SHIP_AT225_STUB_SPECS": {
-			"string": "Make: Antonoff-Titan Heavy Industries \nLow-Stress Hardpoints: 2 \nDrone Bays: 2 \nDocking Bays: 4 \nCrew: 12\nDry mass: 146,700 kg\nCargo bay: 260 m^3 \nProcessed cargo storage (per mineral): 5,000 kg",
-			"version_hash": 4195005669
+			"string": "Make: Antonoff-Titan Heavy Industries\nLow-Stress Hardpoints: 2\nDrone Bays: 2\nDocking Bays: 4\nCrew: 12\nDry mass: 146,700 kg\nCargo bay: 260 m^3\nProcessed cargo storage (per mineral): 5,000 kg",
+			"version_hash": 443424709
 		},
 		"SHIP_TRTL_OCP": {
 			"string": "SSE OK720 TNTRL",
 			"version_hash": 2216868439
 		},
 		"SHIP_TRTL_OCP_DESC": {
-			"string": "\"Oh, dear God, what is that?\", they said. \"That won't fly,\" they said. \"Stop calling us or we'll press charges,\" both Antonoff and Obonto said, in unison. It was in this chorus of naysaying and whining that we created the miracle that is the OK720 TNTRL.\n\nTwo spare bay halves from Obonto surplus and the resectioned corpse of a K37 come together to create this masterpiece, originally a \"joke\" posted to the RingChan /dreamship/ board by user snownukitro. With a truly enormous cargo bay and support hardware for OCP-standard MPUs and accessories, four low-stress equipment hardpoints, and incredibly low mass for the volume of its bay, this monster is perfectly suited for ring mining - as long as it doesn't hit anything. \n\nLimited warranty applies. We won't replace it if you get stuck in a tight space, but we'll sell you replacement panels.",
-			"version_hash": 774365902
+			"string": "\"Oh, dear God, what is that?\", they said. \"That won't fly,\" they said. \"Stop calling us or we'll press charges,\" both Antonoff and Obonto said, in unison. It was in this chorus of naysaying and whining that we created the miracle that is the OK720 TNTRL.\n\nTwo spare bay halves from Obonto surplus and the resectioned corpse of a K37 come together to create this masterpiece, originally a \"joke\" posted to the RingChan /dreamship/ board by user snownukitro. With a truly enormous cargo bay and support hardware for OCP-standard MPUs and accessories, four low-stress equipment hardpoints, and incredibly low mass for the volume of its bay, this monster is perfectly suited for ring mining - as long as it doesn't hit anything.\n\nLimited warranty applies. We won't replace it if you get stuck in a tight space, but we'll sell you replacement panels.",
+			"version_hash": 3155650222
 		},
 		"SHIP_TRTL_OCP_SPECS": {
-			"string": "Make: Rusatom-Antonoff / Obonto Microengineering / Sin Space Engineering \nLow-Stress Hardpoints: 4\nCrew: 4 \nDry mass: 85,700 kg \nCargo bay: 620 m^3 \nProcessed cargo storage (per mineral): 5,000 kg",
-			"version_hash": 1670466016
+			"string": "Make: Rusatom-Antonoff / Obonto Microengineering / Sin Space Engineering\nLow-Stress Hardpoints: 4\nCrew: 4\nDry mass: 85,700 kg\nCargo bay: 620 m^3\nProcessed cargo storage (per mineral): 5,000 kg",
+			"version_hash": 2347008096
 		},
 		"SHIP_OCP209_SPECS": {
 			"string": "Make: Obonto Microengineering\nHigh-Stress Hardpoints: 2\nLow-Stress Hardpoints: 2\nDocking Bays: 2\nTurret Mounts: 2\nCrew: 8\nDry mass: 184,500 kg\nCargo bay: 610 m^3\nProcessed cargo storage (combined): 50,000 kg",
@@ -1258,8 +1258,8 @@ const TRANSLATIONS = {
 			"version_hash": 1271884051
 		},
 		"SYSTEM_THRUSTER_PIN150_SPECS": {
-			"string": "Thrust: 150 kN \nExhaust velocity: 90 km/s\nPropellant consumption: 1.6 kg/s \nPower consumption: 90 MW \nOperation mode: Virtual variable thrust \nVectored thrust angle: 36 deg \nPropellant: Hydrogen plasma \nMass: 185 kg (per thruster) \nManufacturer: Rasamama Material Solutions",
-			"version_hash": 913236076
+			"string": "Thrust: 150 kN\nExhaust velocity: 90 km/s\nPropellant consumption: 1.6 kg/s\nPower consumption: 90 MW\nOperation mode: Virtual variable thrust\nVectored thrust angle: 36 deg\nPropellant: Hydrogen plasma\nMass: 185 kg (per thruster)\nManufacturer: Rasamama Material Solutions",
+			"version_hash": 2034170764
 		},
 		"SYSTEM_THRUSTER_BLAST": {
 			"string": "ERS-BlasTR 7200 thruster",
@@ -1270,8 +1270,8 @@ const TRANSLATIONS = {
 			"version_hash": 1965070975
 		},
 		"SYSTEM_THRUSTER_BLAST_SPECS": {
-			"string": "Thrust: 450 kN\nExhaust velocity: 22 km/s \nPropellant consumption: 20.5 kg/s \nPower consumption: 72 MW \nThermal consumption: 5.0 GW \nOperation mode: Variable thrust \nPropellant: Oxygen-Hydrogen plasma \nMass: 145 kg (per thruster) \nManufacturer: Electro Ride Systems",
-			"version_hash": 187101429
+			"string": "Thrust: 450 kN\nExhaust velocity: 22 km/s\nPropellant consumption: 20.5 kg/s\nPower consumption: 72 MW\nThermal consumption: 5.0 GW\nOperation mode: Variable thrust\nPropellant: Oxygen-Hydrogen plasma\nMass: 145 kg (per thruster)\nManufacturer: Electro Ride Systems",
+			"version_hash": 1423786389
 		},
 		"SYSTEM_THRUSTER_PNTRM": {
 			"string": "NDPNTRm thruster",
@@ -1282,32 +1282,32 @@ const TRANSLATIONS = {
 			"version_hash": 3905767052
 		},
 		"SYSTEM_THRUSTER_PNTRM_SPECS": {
-			"string": "Thrust: 450 kN\nExhaust velocity: 5 km/s \nPropellant consumption: 90.0 kg/s \nPower consumption: 40 MW \nThermal consumption: 1.8 GW \nOperation mode: Pulsed thrust \nVectored thrust angle: 60 deg \nPropellant: Oxygen-Hydrogen plasma \nMass: 25 kg (per thruster) \nManufacturer: Nakamura Dynamics",
-			"version_hash": 1889676704
+			"string": "Thrust: 450 kN\nExhaust velocity: 5 km/s\nPropellant consumption: 90.0 kg/s\nPower consumption: 40 MW\nThermal consumption: 1.8 GW\nOperation mode: Pulsed thrust\nVectored thrust angle: 60 deg\nPropellant: Oxygen-Hydrogen plasma\nMass: 25 kg (per thruster)\nManufacturer: Nakamura Dynamics",
+			"version_hash": 3788441216
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY": {
 			"string": "Rusatom-Antonoff ORD",
 			"version_hash": 3844473405
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_DESC": {
-			"string": "Through the course of their collaboration on the KTA24, Rusatom-Antonoff quickly recognised the shortcomings of the Triskellion-Armstrong AR-1500. A slow and delicate device, its usage as an ore recovery tool quickly wears out its precision servos and carefully-constructed docking adapter. The ORD is their response to such shortcomings.\n\nWhile especially heavy and power-hungry on account of its bulky support structure, its hard-wearing motors and bearings offer a viable and durable alternative to its counterpart. ",
-			"version_hash": 2319603105
+			"string": "Through the course of their collaboration on the KTA24, Rusatom-Antonoff quickly recognised the shortcomings of the Triskellion-Armstrong AR-1500. A slow and delicate device, its usage as an ore recovery tool quickly wears out its precision servos and carefully-constructed docking adapter. The ORD is their response to such shortcomings.\n\nWhile especially heavy and power-hungry on account of its bulky support structure, its hard-wearing motors and bearings offer a viable and durable alternative to its counterpart.",
+			"version_hash": 3063753057
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_SPECS": {
-			"string": "Arm strength: 3,200 kN \nReach: 40 m \nPower draw (peak): 220 MW \nMounting Location: High-stress only \nMass: 14,000 kg\nManufacturer: Rusatom-Antonoff",
-			"version_hash": 890191113
+			"string": "Arm strength: 3,200 kN\nReach: 40 m\nPower draw (peak): 220 MW\nMounting Location: High-stress only\nMass: 14,000 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 1249927465
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT": {
 			"string": "Runasimi KRB-500",
 			"version_hash": 3632982126
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_DESC": {
-			"string": "The Runasimi KRB-500 Sample Manipulator was originally developed for the vessels of lesser-funded research organisations, but has recently found a new niche in the mining sector as a convenient alternative to nanodrone systems.\n\nThe manipulator's actuators use fluid couplings with brake discs to simulate the precision of stepper or servo motors, a novel implementation that minimises maintenance expenses and overall mass. In addition, its claw can be magnetised to clamp to the outer hull of small ferromagnetic objects such as drone hulls, but its holding strength may be inadequate for larger vessels. \n\nNote: analysis and experiment packages are available as a separate purchase.",
-			"version_hash": 3810894454
+			"string": "The Runasimi KRB-500 Sample Manipulator was originally developed for the vessels of lesser-funded research organisations, but has recently found a new niche in the mining sector as a convenient alternative to nanodrone systems.\n\nThe manipulator's actuators use fluid couplings with brake discs to simulate the precision of stepper or servo motors, a novel implementation that minimises maintenance expenses and overall mass. In addition, its claw can be magnetised to clamp to the outer hull of small ferromagnetic objects such as drone hulls, but its holding strength may be inadequate for larger vessels.\n\nNote: analysis and experiment packages are available as a separate purchase.",
+			"version_hash": 1657234550
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_SPECS": {
-			"string": "Arm strength: 500 kN \nReach: 35 m \nPower draw (peak): 60 MW \nMass: 2,050 kg\nManufacturer: Runasimi Inc.",
-			"version_hash": 431506001
+			"string": "Arm strength: 500 kN\nReach: 35 m\nPower draw (peak): 60 MW\nMass: 2,050 kg\nManufacturer: Runasimi Inc.",
+			"version_hash": 565115153
 		},
 		"SYSTEM_SALVAGE_ARM_LONG": {
 			"string": "TR-60 Extended Manipulator",
@@ -1318,8 +1318,8 @@ const TRANSLATIONS = {
 			"version_hash": 2981052471
 		},
 		"SYSTEM_SALVAGE_ARM_LONG_SPECS": {
-			"string": "Arm strength: 700 kN \nReach: 60 m \nPower draw (peak): 170 MW \nMass: 7,750 kg\nManufacturer: Triskelion-Armstrong",
-			"version_hash": 705504333
+			"string": "Arm strength: 700 kN\nReach: 60 m\nPower draw (peak): 170 MW\nMass: 7,750 kg\nManufacturer: Triskelion-Armstrong",
+			"version_hash": 4026944653
 		},
 		"SYSTEM_MAIN_ENGINE_NANI": {
 			"string": "SSE NANI Torch Refit",
@@ -1330,8 +1330,8 @@ const TRANSLATIONS = {
 			"version_hash": 29273335
 		},
 		"SYSTEM_MAIN_ENGINE_NANI_SPECS": {
-			"string": "Thrust: 3,450 kN \nExhaust velocity: 132 km/s \nPropellant consumption: 0.5 kg/s \nPower consumption: 200 MW \nThermal consumption: 2 GW \nPropellant: Supercritical liquid uranium salt\nBurn time: 1 minute (est) \nMass: 10,000 kg \nManufacturer: Sin Space Engineering / Omaewamou-Shindeiru",
-			"version_hash": 846653473
+			"string": "Thrust: 3,450 kN\nExhaust velocity: 132 km/s\nPropellant consumption: 0.5 kg/s\nPower consumption: 200 MW\nThermal consumption: 2 GW\nPropellant: Supercritical liquid uranium salt\nBurn time: 1 minute (est)\nMass: 10,000 kg\nManufacturer: Sin Space Engineering / Omaewamou-Shindeiru",
+			"version_hash": 3356261505
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI": {
 			"string": "MA-NTR600-II dual engine",
@@ -1342,20 +1342,20 @@ const TRANSLATIONS = {
 			"version_hash": 4245011721
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI_SPECS": {
-			"string": "Thrust: 1,200 kN \nExhaust velocity: 28 km/s \nPropellant consumption: 52 kg/s \nPower consumption: 250 MW \nThermal consumption: 16.8 GW \nVectored thrust angle: 60 deg \nVectoring speed: 20 deg/s \nOperation mode: Variable thrust \nPropellant: Hydrogen plasma\nMass: 4,350 kg \nManufacturer: Mitsudaya-Starbus",
-			"version_hash": 359774482
+			"string": "Thrust: 1,200 kN\nExhaust velocity: 28 km/s\nPropellant consumption: 52 kg/s\nPower consumption: 250 MW\nThermal consumption: 16.8 GW\nVectored thrust angle: 60 deg\nVectoring speed: 20 deg/s\nOperation mode: Variable thrust\nPropellant: Hydrogen plasma\nMass: 4,350 kg\nManufacturer: Mitsudaya-Starbus",
+			"version_hash": 1379291954
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ": {
 			"string": "RA-TNTRL-R44 quad engine",
 			"version_hash": 3205954369
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ_DESC": {
-			"string": "It's by no stretch of the imagination that this \"torch\" exists. Rusatom-Antonoff aimed to compete with other multiple-torch assemblies by introducing their own, but development was slow, and by the end of the 22nd century, many prototypes had been tried and failed with no viable solutions.\n\nMyths of its invention process vary, but generally suggest that the lead designer on the project was visited in a dream by the ghost of legendary Soviet rocket engineer Valentin Glushko. He spoke one word, 'Soyuz', and then departed, leaving the K44 RCS thruster at the designer's feet. \n\nProduction of these combined units continues to this day, and is part of the reason why the K44 thruster is still so abundant.",
-			"version_hash": 2622262715
+			"string": "It's by no stretch of the imagination that this \"torch\" exists. Rusatom-Antonoff aimed to compete with other multiple-torch assemblies by introducing their own, but development was slow, and by the end of the 22nd century, many prototypes had been tried and failed with no viable solutions.\n\nMyths of its invention process vary, but generally suggest that the lead designer on the project was visited in a dream by the ghost of legendary Soviet rocket engineer Valentin Glushko. He spoke one word, 'Soyuz', and then departed, leaving the K44 RCS thruster at the designer's feet.\n\nProduction of these combined units continues to this day, and is part of the reason why the K44 thruster is still so abundant.",
+			"version_hash": 227611579
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ_SPECS": {
-			"string": "Thrust: 1,600 kN \nExhaust velocity: 15 km/s \nPropellant consumption: 106.4 kg/s \nPower consumption: 60 MW \nThermal consumption: 12.0 GW\nOperation mode: Pulsed thrust \nPropellant: Oxygen-Hydrogen plasma \nMass: 650 kg \nManufacturer: Rusatom-Antonoff",
-			"version_hash": 1658291400
+			"string": "Thrust: 1,600 kN\nExhaust velocity: 15 km/s\nPropellant consumption: 106.4 kg/s\nPower consumption: 60 MW\nThermal consumption: 12.0 GW\nOperation mode: Pulsed thrust\nPropellant: Oxygen-Hydrogen plasma\nMass: 650 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 1196619528
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER": {
 			"string": "RA-K69V quad engine",
@@ -1366,8 +1366,8 @@ const TRANSLATIONS = {
 			"version_hash": 2146529517
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER_SPECS": {
-			"string": "Thrust: 1,600 kN \nExhaust velocity: 12 km/s \nPropellant consumption: 133.2 kg/s \nPower consumption: 100 MW \nThermal consumption: 14.4 GW \nGimbal angle: 25 deg \nGimbal speed: 360 deg/s \nOperation mode: Pulsed thrust, gimballed\nPropellant: Oxygen-Hydrogen plasma \nMass: 950 kg \nManufacturer: Custom-built / Rusatom-Antonoff",
-			"version_hash": 2233516597
+			"string": "Thrust: 1,600 kN\nExhaust velocity: 12 km/s\nPropellant consumption: 133.2 kg/s\nPower consumption: 100 MW\nThermal consumption: 14.4 GW\nGimbal angle: 25 deg\nGimbal speed: 360 deg/s\nOperation mode: Pulsed thrust, gimballed\nPropellant: Oxygen-Hydrogen plasma\nMass: 950 kg\nManufacturer: Custom-built / Rusatom-Antonoff",
+			"version_hash": 2230509301
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200": {
 			"string": "RMS Pin-M200 engine",
@@ -1378,8 +1378,8 @@ const TRANSLATIONS = {
 			"version_hash": 2466078966
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200_SPECS": {
-			"string": "Thrust: 1,200 kN \nExhaust velocity: 105 km/s \nPropellant consumption: 11.4 kg/s \nPower consumption: 550 MW\nVectoring angle: 40 deg \nOperation mode: Variable thrust \nPropellant: Hydrogen plasma / uranium salt \nBurn time: 90 minutes (est) \nMass: 11,350 kg \nManufacturer: Rasamama Material Solutions",
-			"version_hash": 1830654905
+			"string": "Thrust: 1,200 kN\nExhaust velocity: 105 km/s\nPropellant consumption: 11.4 kg/s\nPower consumption: 550 MW\nVectoring angle: 40 deg\nOperation mode: Variable thrust\nPropellant: Hydrogen plasma / uranium salt\nBurn time: 90 minutes (est)\nMass: 11,350 kg\nManufacturer: Rasamama Material Solutions",
+			"version_hash": 1134629561
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK": {
 			"string": "NDDFD engine",
@@ -1390,8 +1390,8 @@ const TRANSLATIONS = {
 			"version_hash": 1795382237
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK_SPECS": {
-			"string": "Thrust: 1,800 kN \nExhaust velocity: 1,850 km/s \nPropellant consumption: 1 kg/s\nPower consumption: 445 MW \nOperation mode: Pulsed thrust \n Propellant: Hydrogen plasma \nFusion fuel: D-T \nBurn time: 30 minutes (est) \nMass: 4,650 kg \nManufacturer: Nakamura Dynamics",
-			"version_hash": 919709828
+			"string": "Thrust: 1,800 kN\nExhaust velocity: 1,850 km/s\nPropellant consumption: 1 kg/s\nPower consumption: 445 MW\nOperation mode: Pulsed thrust\n Propellant: Hydrogen plasma\nFusion fuel: D-T\nBurn time: 30 minutes (est)\nMass: 4,650 kg\nManufacturer: Nakamura Dynamics",
+			"version_hash": 3321741636
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN": {
 			"string": "NDZB Zurbin engine",
@@ -1402,8 +1402,8 @@ const TRANSLATIONS = {
 			"version_hash": 601565468
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN_SPECS": {
-			"string": "Thrust: 6,900 kN \nExhaust velocity: 66 km/s \nPropellant consumption: 104.5 kg/s \nPower consumption: 50 MW \nOperation mode: Variable thrust \nPropellant: Oxygen-Hydrogen plasma \nMass: 10,000 kg\nManufacturer: Nakamura Dynamics",
-			"version_hash": 1441569589
+			"string": "Thrust: 6,900 kN\nExhaust velocity: 66 km/s\nPropellant consumption: 104.5 kg/s\nPower consumption: 50 MW\nOperation mode: Variable thrust\nPropellant: Oxygen-Hydrogen plasma\nMass: 10,000 kg\nManufacturer: Nakamura Dynamics",
+			"version_hash": 3654247093
 		},
 		"SYSTEM_MAIN_ENGINE_PMS": {
 			"string": "NDPMS engine",
@@ -1414,8 +1414,8 @@ const TRANSLATIONS = {
 			"version_hash": 2154944331
 		},
 		"SYSTEM_MAIN_ENGINE_PMS_SPECS": {
-			"string": "Thrust: 3,000 kN \nExhaust velocity: 3 km/s \nPropellant consumption: 1,000 kg/s \nPower consumption: 20 MW\nThermal consumption: 4.5 GW \nOperation mode: Variable thrust \nPropellant: Oxygen-Hydrogen plasma \nMass: 250 kg \nManufacturer: Nakamura Dynamics",
-			"version_hash": 2901639713
+			"string": "Thrust: 3,000 kN\nExhaust velocity: 3 km/s\nPropellant consumption: 1,000 kg/s\nPower consumption: 20 MW\nThermal consumption: 4.5 GW\nOperation mode: Variable thrust\nPropellant: Oxygen-Hydrogen plasma\nMass: 250 kg\nManufacturer: Nakamura Dynamics",
+			"version_hash": 1313168865
 		},
 		"IOER_TRANSIT_TIP_1": {
 			"string": "Preprocessor units draw water out of a chunk before it meets the mineral processing unit to speed up the time it takes for the chunk to be processed.",
@@ -1482,8 +1482,8 @@ const TRANSLATIONS = {
 			"version_hash": 2758148380
 		},
 		"SYSTEM_MWTIGHTBEAM_SPECS": {
-			"string": "Effective range: 800 m \nPower consumption: 120 MW \nOutput power: 90 MW \nWavelength: 1 cm \nMass: 400 kg\nManufacturer: Rusatom-Antonoff",
-			"version_hash": 298178068
+			"string": "Effective range: 800 m\nPower consumption: 120 MW\nOutput power: 90 MW\nWavelength: 1 cm\nMass: 400 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 382923508
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT": {
 			"string": "RADMW-8120",
@@ -1494,8 +1494,8 @@ const TRANSLATIONS = {
 			"version_hash": 3292718291
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT_SPECS": {
-			"string": "Effective range: 800 m \nTargeting AI: Class-1 \nPower consumption: 120 MW \nOutput power: 90 MW \nWavelength: 1 cm \nMass: 3,000 kg\nManufacturer: Rusatom",
-			"version_hash": 3649933006
+			"string": "Effective range: 800 m\nTargeting AI: Class-1\nPower consumption: 120 MW\nOutput power: 90 MW\nWavelength: 1 cm\nMass: 3,000 kg\nManufacturer: Rusatom",
+			"version_hash": 3551166414
 		},
 		"SYSTEM_PDTL": {
 			"string": "NDCL-1080",
@@ -1510,8 +1510,8 @@ const TRANSLATIONS = {
 			"version_hash": 3049125296
 		},
 		"SYSTEM_PDTL_SPECS": {
-			"string": "Effective range: 1,000 m \nTargeting AI: Class-1 \nPower consumption (peak): 80 MW \nMass: 1,500 kg\nManufacturer: Nakamura-Coherent",
-			"version_hash": 2684378606
+			"string": "Effective range: 1,000 m\nTargeting AI: Class-1\nPower consumption (peak): 80 MW\nMass: 1,500 kg\nManufacturer: Nakamura-Coherent",
+			"version_hash": 2828762478
 		},
 		"POI_WRECKAGE_UNKNOWN": {
 			"string": "Mysterious Wreckage",
@@ -1582,8 +1582,40 @@ const TRANSLATIONS = {
 			"version_hash": 1358667569
 		},
 		"SHIP_AT225_EIME_SPECS": {
-			"string": "Make: Antonoff-Titan Heavy Industries-Eon Interstellar\nLow-Stress Hardpoints: 2 \nDrone Bays: 2 \nDocking Bays: 2\nCrew: 12\nDry mass: 230,700 kg\nCargo bay: 700 m^3 \nProcessed cargo storage (per mineral): 10,000 kg",
-			"version_hash": 215662096
+			"string": "Make: Antonoff-Titan Heavy Industries-Eon Interstellar\nLow-Stress Hardpoints: 2\nDrone Bays: 2\nDocking Bays: 2\nCrew: 12\nDry mass: 230,700 kg\nCargo bay: 700 m^3\nProcessed cargo storage (per mineral): 10,000 kg",
+			"version_hash": 1464361296
+		},
+		"IOE_SLOT_HULL_SHIELDING": {
+			"string": "Hull Shielding",
+			"version_hash": 2905444977
+		},
+		"IOE_NOTIFICATION_NEW_EQUIPMENT": {
+			"string": "New Equipment License Obtained",
+			"version_hash": 3215608656
+		},
+		"IOE_NOTIFICATION_NEW_EQUIPMENT_DESC": {
+			"string": "{0} is now available!",
+			"version_hash": 1981543935
+		},
+		"IOE_SYSTEM_HULL_SHIELD_EMP": {
+			"string": "Electrical Protective Covering",
+			"version_hash": 813165855
+		},
+		"IOE_SYSTEM_HULL_SHIELD_MANUAL": {
+			"string": "Listed damage resilience will be a passive resistance.\nAll downsides are listed below upsides.",
+			"version_hash": 3604941722
+		},
+		"IOE_SYSTEM_HULL_SHIELD_EMP_DESC": {
+			"string": "Rudimentary Faraday shields fitted to any volatile electrical hardware, exposed or internal.\n\nTo prevent issues with the ship's main electrical power loop, this system draws from the ambient power of the consumable delivery system, and as a result it may not be able to perform at full capacity.",
+			"version_hash": 245300189
+		},
+		"IOE_SYSTEM_HULL_SHIELD_EMP_SPECS": {
+			"string": "EMP shielding: 50 MW\nConsumable storage delivery speed: -20%\nMass: 13,650 kg\nManufacturer: Conlido RVM",
+			"version_hash": 2871863151
+		},
+		"IOE_SYSTEM_HULL_SHIELD_KINETIC": {
+			"string": "Steel-plated impact absorbers",
+			"version_hash": 1486533290
 		}
 	},
 	"ru_RU": {
@@ -1592,15 +1624,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_FAB_DESC": {
-			"string": "Изготовленное на заказ и совершенно нелицензированное чудовище от Sin Space Engineering, ставшее популярным среди шахтёров кольца в 2260-х годах. Модуль-фабрикатор Voyager RSLS MPU был демонтирован и размещён выше в грузовом отсеке вместе с небольшим хранилищем минералов для замены специализированных загрузочных бункеров. \n\nВ связи с заменой шины питания на распределитель более низкого качества ожидается умеренное снижение энергоэффективности по сравнению со стандартным блоком. \n\nОтказ от ответственности: Nakamura Dynamics не предоставляет гарантию на этот блок и не считает его частью своего ассортимента продукции, явным или подразумеваемым. Использование модифицированного оборудования может привести к повреждениям и непредвиденным опасностям.",
+			"string": "Изготовленное на заказ и совершенно нелицензированное чудовище от Sin Space Engineering, ставшее популярным среди шахтёров кольца в 2260-х годах. Модуль-фабрикатор Voyager RSLS MPU был демонтирован и размещён выше в грузовом отсеке вместе с небольшим хранилищем минералов для замены специализированных загрузочных бункеров.\n\nВ связи с заменой шины питания на распределитель более низкого качества ожидается умеренное снижение энергоэффективности по сравнению со стандартным блоком.\n\nОтказ от ответственности: Nakamura Dynamics не предоставляет гарантию на этот блок и не считает его частью своего ассортимента продукции, явным или подразумеваемым. Использование модифицированного оборудования может привести к повреждениям и непредвиденным опасностям.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_FAB_SPECS": {
-			"string": "Потребляемая мощность при печати: 120 МВт \nВозможности печати: дроны, боеприпасы \nГрузоподъёмность: 2000 кг / минерал (всего 12 000 кг) \nЗапас топлива: 6000 кг \nКоэффициент скорости обработки УПМ: 155% от скорости УПМ \nДополнительные затраты мощности УПМ на единицу продукции: ~55% \nМасса: 5000 кг \nПроизводитель: Sin Space Engineering / Nakamura-Obonto",
+			"string": "Потребляемая мощность при печати: 120 МВт\nВозможности печати: дроны, боеприпасы\nГрузоподъёмность: 2000 кг / минерал (всего 12 000 кг)\nЗапас топлива: 6000 кг\nКоэффициент скорости обработки УПМ: 155% от скорости УПМ\nДополнительные затраты мощности УПМ на единицу продукции: ~55%\nМасса: 5000 кг\nПроизводитель: Sin Space Engineering / Nakamura-Obonto",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_FAB_MANUAL": {
-			"string": "Для корректной работы требуется установка переработки минералов (УПМ). \nПассивно увеличивает объём перерабатываемого груза на борту. \nПереработанная руда хранится в отдельных контейнерах, вместимость которых ограничена для каждого типа минерала. \nПроизводит кинетические боеприпасы из смеси железа и ванадия в соотношении 9:1. \nПроизводит компоненты нанодрона из смеси железа и платины в соотношении 4:1. \nЗанимает некоторое место в грузовом отсеке.",
+			"string": "Для корректной работы требуется установка переработки минералов (УПМ).\nПассивно увеличивает объём перерабатываемого груза на борту.\nПереработанная руда хранится в отдельных контейнерах, вместимость которых ограничена для каждого типа минерала.\nПроизводит кинетические боеприпасы из смеси железа и ванадия в соотношении 9:1.\nПроизводит компоненты нанодрона из смеси железа и платины в соотношении 4:1.\nЗанимает некоторое место в грузовом отсеке.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB": {
@@ -1608,11 +1640,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_DESC": {
-			"string": "Портативная сборочная линия Rasamama Material Solutions — настоящее чудо автоматизации, включающее два ИИ класса 1 (ARTEMIS и APOLLO), которые контролируют работу друг друга в условиях противостояния. Его выдающаяся производительность полностью обусловлена ​​постоянной оптимизацией ситуации, а его большие приёмные бункеры могут быть подключены к внутренним хранилищам судна в качестве вспомогательных мест хранения расходных материалов. \n\nВнимание: характеристики ИИ соответствуют категории 1 согласно Лос-Анджелесской конвенции 2184 года. Ни ARTEMIS, ни APOLLO не предназначены для разумного использования или коммуникации. Немедленно сообщайте в ATLAS о любых отклонениях в поведении.",
+			"string": "Портативная сборочная линия Rasamama Material Solutions — настоящее чудо автоматизации, включающее два ИИ класса 1 (ARTEMIS и APOLLO), которые контролируют работу друг друга в условиях противостояния. Его выдающаяся производительность полностью обусловлена ​​постоянной оптимизацией ситуации, а его большие приёмные бункеры могут быть подключены к внутренним хранилищам судна в качестве вспомогательных мест хранения расходных материалов.\n\nВнимание: характеристики ИИ соответствуют категории 1 согласно Лос-Анджелесской конвенции 2184 года. Ни ARTEMIS, ни APOLLO не предназначены для разумного использования или коммуникации. Немедленно сообщайте в ATLAS о любых отклонениях в поведении.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_SPECS": {
-			"string": "Потребляемая мощность при печати: 210 МВт \nВозможности печати: дроны, боеприпасы \nВместимость боеприпасов: 5000 кг \nВместимость дронов: 5000 кг \nМасса: 10 500 кг \nПроизводитель: Rasamama Material Solutions",
+			"string": "Потребляемая мощность при печати: 210 МВт\nВозможности печати: дроны, боеприпасы\nВместимость боеприпасов: 5000 кг\nВместимость дронов: 5000 кг\nМасса: 10 500 кг\nПроизводитель: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_MANUAL": {
@@ -1628,7 +1660,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_FURN_SPECS": {
-			"string": "Скорость переработки: 25 кг/с \nЭнергопотребление: 25 МВт/осколок \nЭффективность переработки минералов: 60% \nЭффективность переработки топлива: 40% \nМасса: 3000 кг \nПроизводитель: «Rusatom-Antonoff»",
+			"string": "Скорость переработки: 25 кг/с\nЭнергопотребление: 25 МВт/осколок\nЭффективность переработки минералов: 60%\nЭффективность переработки топлива: 40%\nМасса: 3000 кг\nПроизводитель: «Rusatom-Antonoff»",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_BULK": {
@@ -1636,11 +1668,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_BULK_DESC": {
-			"string": "УПМ «Bulker» от Titan Heavy Industries был представлен на рынке в середине 2200-х годов, но начал распространяться среди шахтёров Энцелада только после заключения торговых соглашений в 2260-х годах. Его простая конструкция — классический пример инженерного подхода THI «меньше значит больше». \n\nТяжёлый и неудобный для загрузки по сравнению с другими МПУ, «Булкер» уникален благодаря своей встроенной ёмкости для хранения. Внутренние компоненты дрона THI-CC размещены под зоной переработки. Несмотря на уменьшение размера бункеров, они по-прежнему способны значительно увеличить вместимость любого судна, на котором установлены.",
+			"string": "УПМ «Bulker» от Titan Heavy Industries был представлен на рынке в середине 2200-х годов, но начал распространяться среди шахтёров Энцелада только после заключения торговых соглашений в 2260-х годах. Его простая конструкция — классический пример инженерного подхода THI «меньше значит больше».\n\nТяжёлый и неудобный для загрузки по сравнению с другими МПУ, «Булкер» уникален благодаря своей встроенной ёмкости для хранения. Внутренние компоненты дрона THI-CC размещены под зоной переработки. Несмотря на уменьшение размера бункеров, они по-прежнему способны значительно увеличить вместимость любого судна, на котором установлены.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_BULK_SPECS": {
-			"string": "Грузоподъемность: 10 000 кг/минерал (всего 60 000 кг) \nСкорость переработки: 40 кг/с \nЭнергопотребление: 100 МВт/осколок \nЭффективность переработки минералов: 70% \nЭффективность переработки топлива: 20% \nМасса: 8 000 кг \nПроизводитель: Titan Heavy Industries",
+			"string": "Грузоподъемность: 10 000 кг/минерал (всего 60 000 кг)\nСкорость переработки: 40 кг/с\nЭнергопотребление: 100 МВт/осколок\nЭффективность переработки минералов: 70%\nЭффективность переработки топлива: 20%\nМасса: 8 000 кг\nПроизводитель: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30": {
@@ -1648,11 +1680,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30_DESC": {
-			"string": "Rasamama Material Solutions RP-25 — это малогабаритная установка предварительной обработки руды (препроцессор), предназначенная исключительно для растопления льда с кусков минералов в грузовом отсеке судна и не более того. Установка использует линию отбора пара из турбины реактора для получения тепловой энергии и требует очень мало электроэнергии для своей работы. \n\nРабочее тело получается за счёт пропускания отходящих газов через конденсаторно-радиаторную панель, установленную на корпусе судна. Rasamama MS рекомендует проводить ежемесячные испытания потока с последующей продувкой горячим газом для предотвращения загрязнения.",
+			"string": "Rasamama Material Solutions RP-25 — это малогабаритная установка предварительной обработки руды (препроцессор), предназначенная исключительно для растопления льда с кусков минералов в грузовом отсеке судна и не более того. Установка использует линию отбора пара из турбины реактора для получения тепловой энергии и требует очень мало электроэнергии для своей работы.\n\nРабочее тело получается за счёт пропускания отходящих газов через конденсаторно-радиаторную панель, установленную на корпусе судна. Rasamama MS рекомендует проводить ежемесячные испытания потока с последующей продувкой горячим газом для предотвращения загрязнения.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30_SPECS": {
-			"string": "Скорость таяния льда: 20 кг/с \nЭффективность переработки препроцессора: 45% \nЭнергопотребление: 1250 кВт/осколок \nКоэффициент эффективности обработки минералов УПМ: x100% (без изменений) \nИзменение скорости обработки УПМ: -10 кг/с \nИзменение мощности УПМ: минимальное снижение \nМасса: 750 кг \nПроизводитель: Rasamama Material Solutions",
+			"string": "Скорость таяния льда: 20 кг/с\nЭффективность переработки препроцессора: 45%\nЭнергопотребление: 1250 кВт/осколок\nКоэффициент эффективности обработки минералов УПМ: x100% (без изменений)\nИзменение скорости обработки УПМ: -10 кг/с\nИзменение мощности УПМ: минимальное снижение\nМасса: 750 кг\nПроизводитель: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10": {
@@ -1660,11 +1692,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_DESC": {
-			"string": "Установка предварительной обработки руды (препроцессор) Big MT компании Nakamura Dynamics использует основные принципы обработки руды в своих интересах. Свободный пар в грузовом отсеке перегревается мощным тороидальным радиатором установки, что обеспечивает быстрое сублимирование льда и предварительный нагрев образующихся металлических частиц для более эффективной обработки. \n\nХотя часть технологического пара может быть использована в качестве топлива, компактный конденсатор установки часто перегружен из-за большого объёма и высоких температур. \n\nВнимание: при разработке этой установки ни один лоботомит не пострадал.",
+			"string": "Установка предварительной обработки руды (препроцессор) Big MT компании Nakamura Dynamics использует основные принципы обработки руды в своих интересах. Свободный пар в грузовом отсеке перегревается мощным тороидальным радиатором установки, что обеспечивает быстрое сублимирование льда и предварительный нагрев образующихся металлических частиц для более эффективной обработки.\n\nХотя часть технологического пара может быть использована в качестве топлива, компактный конденсатор установки часто перегружен из-за большого объёма и высоких температур.\n\nВнимание: при разработке этой установки ни один лоботомит не пострадал.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_SPECS": {
-			"string": "Скорость таяния льда: 25 кг/с \nЭффективность переработки препроцессора: 10% \nЭнергопотребление: 125 кВт/осколок \nКоэффициент эффективности обработки минералов УПМ: x115% \nИзменение скорости обработки УПМ: 90% от номинальной \nИзменение мощности УПМ: снижение на 10% \nМасса: 2000 кг \nПроизводитель: Nakamura Dynamics",
+			"string": "Скорость таяния льда: 25 кг/с\nЭффективность переработки препроцессора: 10%\nЭнергопотребление: 125 кВт/осколок\nКоэффициент эффективности обработки минералов УПМ: x115%\nИзменение скорости обработки УПМ: 90% от номинальной\nИзменение мощности УПМ: снижение на 10%\nМасса: 2000 кг\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20": {
@@ -1672,11 +1704,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_DESC": {
-			"string": "MPP-N1 — один из лучших препроцессоров (установка предварительной обработки руды) на рынке, обеспечивающий превосходный прирост эффективности и выхода топлива благодаря магнитогидродинамической системе. \n\nУстановка использует выхлопные газы реакторной установки в качестве источника тепла, подавая их в отсек через колбу в центре. Электромагнитные катушки, окружающие колбу, регулируют температуру посредством индукционного нагрева. \n\nТехнологический пар и микроэлементы улавливаются конденсатором с перегородками. Для обеспечения максимальной эффективности рекомендуется замена конденсаторного блока через 320 летных часов.",
+			"string": "MPP-N1 — один из лучших препроцессоров (установка предварительной обработки руды) на рынке, обеспечивающий превосходный прирост эффективности и выхода топлива благодаря магнитогидродинамической системе.\n\nУстановка использует выхлопные газы реакторной установки в качестве источника тепла, подавая их в отсек через колбу в центре. Электромагнитные катушки, окружающие колбу, регулируют температуру посредством индукционного нагрева.\n\nТехнологический пар и микроэлементы улавливаются конденсатором с перегородками. Для обеспечения максимальной эффективности рекомендуется замена конденсаторного блока через 320 летных часов.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_SPECS": {
-			"string": "Скорость таяния льда: 40 кг/с \nЭффективность переработки рабочей массы препроцессором: 20% \nЭнергопотребление: 375 кВт/осколок \nКоэффициент эффективности обработки минералов УПМ: x130% \nИзменение скорости обработки УПМ: 80% от номинальной скорости \nИзменение мощности УПМ: снижение на 20% \nМасса: 6500 кг \nПроизводитель: «Rusatom-Antonoff»",
+			"string": "Скорость таяния льда: 40 кг/с\nЭффективность переработки рабочей массы препроцессором: 20%\nЭнергопотребление: 375 кВт/осколок\nКоэффициент эффективности обработки минералов УПМ: x130%\nИзменение скорости обработки УПМ: 80% от номинальной скорости\nИзменение мощности УПМ: снижение на 20%\nМасса: 6500 кг\nПроизводитель: «Rusatom-Antonoff»",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_P15": {
@@ -1684,11 +1716,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_P15_DESC": {
-			"string": "RCC был разработан на заре развития технологий модификации отсеков и, в отличие от большинства компаний того времени, фокусировался на способности пропускать руду через препроцессор, а не на эффективности её выхода. Используя постоянное, но тонкое покрытие из магния, подсвечиваемое лазерами зажигания препроцессора, вода искусственно вытапливается, что сокращает время прохождения куска через препроцессор. Дополнительное тепло, выделяемое при зажигании, приводит к небольшому дальнейшему плавлению, однако из-за сильного содержания примесей, образующихся в процессе, он непригоден для регенерации топлива. \n\nЗаправочные блоки из магниевого порошка доступны бесплатно на Энцеладе Прайм.",
+			"string": "RCC был разработан на заре развития технологий модификации отсеков и, в отличие от большинства компаний того времени, фокусировался на способности пропускать руду через препроцессор, а не на эффективности её выхода. Используя постоянное, но тонкое покрытие из магния, подсвечиваемое лазерами зажигания препроцессора, вода искусственно вытапливается, что сокращает время прохождения куска через препроцессор. Дополнительное тепло, выделяемое при зажигании, приводит к небольшому дальнейшему плавлению, однако из-за сильного содержания примесей, образующихся в процессе, он непригоден для регенерации топлива.\n\nЗаправочные блоки из магниевого порошка доступны бесплатно на Энцеладе Прайм.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_P15_SPECS": {
-			"string": "Коэффициент скорости переработки УПМ: 100% от скорости УПМ \nМодификатор скорости переработки вторичного УПМ: 15 кг/с \nДополнительные затраты мощности УПМ на один блок: минимальные \nЭнергопотребление: 150 кВт/осколок \nСкорость таяния льда: 5 кг/с \nМасса: 1220 кг \nПроизводитель: «Rusatom»",
+			"string": "Коэффициент скорости переработки УПМ: 100% от скорости УПМ\nМодификатор скорости переработки вторичного УПМ: 15 кг/с\nДополнительные затраты мощности УПМ на один блок: минимальные\nЭнергопотребление: 150 кВт/осколок\nСкорость таяния льда: 5 кг/с\nМасса: 1220 кг\nПроизводитель: «Rusatom»",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_SPEED_ADD_MANUAL": {
@@ -1700,11 +1732,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M35_DESC": {
-			"string": "Этот специализированный блок переработки использует структурированное плавление кусков руды, поступающих в отсек, для создания более хрупкой структуры льда. Этот блок также оснащен вторичным блоком повышения эффективности, который крепится к самому блоку УПМ для повышения скорости обработки и скорости извлечения минералов. \n\nЭто устройство подвергается серьёзной критике со стороны компаний, использующих его в течение длительного времени, поскольку фирменные компоненты быстро выходят из строя уже через несколько месяцев использования.",
+			"string": "Этот специализированный блок переработки использует структурированное плавление кусков руды, поступающих в отсек, для создания более хрупкой структуры льда. Этот блок также оснащен вторичным блоком повышения эффективности, который крепится к самому блоку УПМ для повышения скорости обработки и скорости извлечения минералов.\n\nЭто устройство подвергается серьёзной критике со стороны компаний, использующих его в течение длительного времени, поскольку фирменные компоненты быстро выходят из строя уже через несколько месяцев использования.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M35_SPECS": {
-			"string": "Коэффициент скорости переработки УПМ: 135% от скорости УПМ \nМодификатор скорости переработки вторичного УПМ: 10 кг/с \nДополнительные затраты мощности УПМ на один кусок: ~38% \nСкорость таяния льда: 30 кг/с \nЭффективность переработки топлива препроцессора: 10% \nЭнергопотребление: 550 кВт/осколок \nМножитель эффективности переработки минералов УПМ: x110% \nМасса: 4780 кг \nПроизводитель: Machines Astro-Dynamiques",
+			"string": "Коэффициент скорости переработки УПМ: 135% от скорости УПМ\nМодификатор скорости переработки вторичного УПМ: 10 кг/с\nДополнительные затраты мощности УПМ на один кусок: ~38%\nСкорость таяния льда: 30 кг/с\nЭффективность переработки топлива препроцессора: 10%\nЭнергопотребление: 550 кВт/осколок\nМножитель эффективности переработки минералов УПМ: x110%\nМасса: 4780 кг\nПроизводитель: Machines Astro-Dynamiques",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_SPEED_ADD_AND_MULTI_MANUAL": {
@@ -1716,11 +1748,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M85_DESC": {
-			"string": "Frakker от Mitsudaya-Starbus использует комбинацию высокопроизводительных катушек и чипов распознавания образов для оптимизации таяния и разрушения льда. Использование чипов ИИ с функцией распознавания образов связано с методом геологической разведки, распространённым в начале XXI века, когда был высок интерес к алгоритмам LLM для наблюдения и определения оптимального способа дробления руды с сохранением потерь минералов, превышающих потери базового блока. В результате использование этого блока сопряжено с большими энергозатратами, поскольку отслеживание каждого куска руды создаёт дополнительное потребление энергии за всё время его нахождения в зоне сканирования. \n\nВыделяемое этим блоком тепло также вызывает небольшое плавление кусков руды, однако система его переработки в рабочее тело так и не была создана.",
+			"string": "Frakker от Mitsudaya-Starbus использует комбинацию высокопроизводительных катушек и чипов распознавания образов для оптимизации таяния и разрушения льда. Использование чипов ИИ с функцией распознавания образов связано с методом геологической разведки, распространённым в начале XXI века, когда был высок интерес к алгоритмам LLM для наблюдения и определения оптимального способа дробления руды с сохранением потерь минералов, превышающих потери базового блока. В результате использование этого блока сопряжено с большими энергозатратами, поскольку отслеживание каждого куска руды создаёт дополнительное потребление энергии за всё время его нахождения в зоне сканирования.\n\nВыделяемое этим блоком тепло также вызывает небольшое плавление кусков руды, однако система его переработки в рабочее тело так и не была создана.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M85_SPECS": {
-			"string": "Коэффициент скорости переработки УПМ: 185% от скорость УПМ \nМодификатор скорости переработки вторичного УПМ: 0 кг/с \nДополнительные затраты мощности УПМ на один кусок: ~85% \nУправляющий ИИ: Класс 1 \nЭнергопотребление: 2500 кВт/осколок \nСкорость таяния льда: 12 кг/с \nМасса: 12 550 кг \nПроизводитель: Mitsudaya-Starbus",
+			"string": "Коэффициент скорости переработки УПМ: 185% от скорость УПМ\nМодификатор скорости переработки вторичного УПМ: 0 кг/с\nДополнительные затраты мощности УПМ на один кусок: ~85%\nУправляющий ИИ: Класс 1\nЭнергопотребление: 2500 кВт/осколок\nСкорость таяния льда: 12 кг/с\nМасса: 12 550 кг\nПроизводитель: Mitsudaya-Starbus",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_SPEED_MULTI_MANUAL": {
@@ -1728,11 +1760,11 @@ const TRANSLATIONS = {
 			"version_hash": 3157397034
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_MANUAL": {
-			"string": "Уменьшает массу льда на кусках на большой площади. \nПополняет запас топлива. \nМультипликативно увеличивает эффективность УПМ. \nМультипликативно снижает скорость обработки УПМ. \nОбрабатывает несколько кусков руды одновременно. \nТребования к мощности и скорости обработки указаны для одного куска. \nИзменяет скорость переработки УПМ и энергопотребление за один осколок. \nНе добывает минералы и не уничтожает осколки.",
+			"string": "Уменьшает массу льда на кусках на большой площади.\nПополняет запас топлива.\nМультипликативно увеличивает эффективность УПМ.\nМультипликативно снижает скорость обработки УПМ.\nОбрабатывает несколько кусков руды одновременно.\nТребования к мощности и скорости обработки указаны для одного куска.\nИзменяет скорость переработки УПМ и энергопотребление за один осколок.\nНе добывает минералы и не уничтожает осколки.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_NOMINERAL_MANUAL": {
-			"string": "Уменьшает массу льда в кусках на большой площади. \nПополняет запас топлива. \nОбрабатывает несколько кусков руды одновременно. \nТребования к мощности и скорость обработки указаны на один кусок. \nНе добывает минералы и не уничтожает куски.",
+			"string": "Уменьшает массу льда в кусках на большой площади.\nПополняет запас топлива.\nОбрабатывает несколько кусков руды одновременно.\nТребования к мощности и скорость обработки указаны на один кусок.\nНе добывает минералы и не уничтожает куски.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K": {
@@ -1740,15 +1772,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K_DESC": {
-			"string": "Внутренний стеллаж для хранения от Conlido RVM, испытанный и использовавшийся шахтерами пояса астероидов в начале 22-го века, представляет собой относительно простую концепцию со сложной реализацией. Этот модульный комплект для модернизации позволяет подключать существующие устройства к трубопроводам перерабатываемых материалов большинства крупных судов, доступных на рынке. \n\nДополнительные микроотсеки для расходных материалов изначально были сторонними модификациями, однако их огромная популярность побудила Conlindo внедрить их в базовую модель хотя и не очень изящно.",
+			"string": "Внутренний стеллаж для хранения от Conlido RVM, испытанный и использовавшийся шахтерами пояса астероидов в начале 22-го века, представляет собой относительно простую концепцию со сложной реализацией. Этот модульный комплект для модернизации позволяет подключать существующие устройства к трубопроводам перерабатываемых материалов большинства крупных судов, доступных на рынке.\n\nДополнительные микроотсеки для расходных материалов изначально были сторонними модификациями, однако их огромная популярность побудила Conlindo внедрить их в базовую модель хотя и не очень изящно.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K_SPECS": {
-			"string": "Хранилеще переработанной руды: 4000 кг / минерал (всего 24 000 кг) \nВместимость боеприпасов: 3000 кг \nВместимость дронов: 3000 кг \nЗапас топлива: 5000 кг \nМасса: 3000 кг \nПроизводитель: Conlido RVM",
+			"string": "Хранилеще переработанной руды: 4000 кг / минерал (всего 24 000 кг)\nВместимость боеприпасов: 3000 кг\nВместимость дронов: 3000 кг\nЗапас топлива: 5000 кг\nМасса: 3000 кг\nПроизводитель: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_MANUAL": {
-			"string": "Для корректной работы требуется установка переработки руды (УПМ). \nПассивно увеличивает объём хранилищ на борту. \nПереработанная руда хранится в отдельных контейнерах, вместимость которых ограничена для каждого типа минерала. \nЗанимает некоторое место в грузовом отсеке. \nНе требует электроэнергии или нагрева реактора.",
+			"string": "Для корректной работы требуется установка переработки руды (УПМ).\nПассивно увеличивает объём хранилищ на борту.\nПереработанная руда хранится в отдельных контейнерах, вместимость которых ограничена для каждого типа минерала.\nЗанимает некоторое место в грузовом отсеке.\nНе требует электроэнергии или нагрева реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K": {
@@ -1756,15 +1788,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K_DESC": {
-			"string": "Решение Titan Heavy Industries для внутреннего хранения является одновременно экспериментальным и новаторским. Благодаря использованию тепла реактора от радиаторов судна, обработанные материалы могут храниться в жидком состоянии неограниченное время, что повышает эффективность хранения до 20%. \n\nНекоторые горнодобывающие компании используют это устройство в качестве примитивного предварительного переработчика руды, поскольку относительно тонкая изоляция отводит тепло в пространство между резервуарами. THI не одобряет и не рекомендует использовать его таким образом.",
+			"string": "Решение Titan Heavy Industries для внутреннего хранения является одновременно экспериментальным и новаторским. Благодаря использованию тепла реактора от радиаторов судна, обработанные материалы могут храниться в жидком состоянии неограниченное время, что повышает эффективность хранения до 20%.\n\nНекоторые горнодобывающие компании используют это устройство в качестве примитивного предварительного переработчика руды, поскольку относительно тонкая изоляция отводит тепло в пространство между резервуарами. THI не одобряет и не рекомендует использовать его таким образом.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K_SPECS": {
-			"string": "Хранилеще переработанной руды: 8000 кг / минерал (всего 48 000 кг) \nСкорость таяния льда: 5 кг/с \nЭнергопотребление: 250 кВт/осколок (потери на нагрев) \nЭффективность переработки топлива: 10% \nИзменение скорости переработки УПМ: 110% от номинальной скорости \nИзменение энергопотребленния УПМ: увеличение на 10% \nМасса: 8000 кг \nПроизводитель: Titan Heavy Industries",
+			"string": "Хранилеще переработанной руды: 8000 кг / минерал (всего 48 000 кг)\nСкорость таяния льда: 5 кг/с\nЭнергопотребление: 250 кВт/осколок (потери на нагрев)\nЭффективность переработки топлива: 10%\nИзменение скорости переработки УПМ: 110% от номинальной скорости\nИзменение энергопотребленния УПМ: увеличение на 10%\nМасса: 8000 кг\nПроизводитель: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_MANUAL": {
-			"string": "Для корректной работы требуется установка переработки руды (УПМ). \nПассивно увеличивает объём хранилища на борту. \nПереработанная руда хранится в отдельных контейнерах, вместимость которых ограничена для каждого типа полезного ископаемого. \nУменьшает массу льда в кусках на небольшой площади. \nЗанимает некоторое пространство в грузовом отсеке.",
+			"string": "Для корректной работы требуется установка переработки руды (УПМ).\nПассивно увеличивает объём хранилища на борту.\nПереработанная руда хранится в отдельных контейнерах, вместимость которых ограничена для каждого типа полезного ископаемого.\nУменьшает массу льда в кусках на небольшой площади.\nЗанимает некоторое пространство в грузовом отсеке.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_12K": {
@@ -1784,7 +1816,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AMMO_200_SPECS": {
-			"string": "Масса: 200 кг \nПодача: 100 кг/с \nПроизводитель: Rasamama Material Solutions",
+			"string": "Масса: 200 кг\nПодача: 100 кг/с\nПроизводитель: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_AMMO_100000": {
@@ -1824,11 +1856,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK_DESC": {
-			"string": "Самый простой и недорогой комплект для расширения жилых помещений экипажа, доступный за деньги. Этот комплект включает в себя одну кровать смешанного типа с креплением на поверхность, выполненную из пены с эффектом памяти, с простыми текстильными чехлами и огнестойкой изоляцией. Они на удивление удобны, но отсутствие отдельных кают наверняка станет предметом споров между членами экипажа. \n\nДиспетчерская служба напоминает капитанам, что правила требуют выделение как минимум утроенной нормы пайков на каждого члена экипажа на протяжении всего запланированного времени экспедиции в кольца. Невыполнение этого требования может повлечь за собой штрафы от соответствующих регулирующих органов.",
+			"string": "Самый простой и недорогой комплект для расширения жилых помещений экипажа, доступный за деньги. Этот комплект включает в себя одну кровать смешанного типа с креплением на поверхность, выполненную из пены с эффектом памяти, с простыми текстильными чехлами и огнестойкой изоляцией. Они на удивление удобны, но отсутствие отдельных кают наверняка станет предметом споров между членами экипажа.\n\nДиспетчерская служба напоминает капитанам, что правила требуют выделение как минимум утроенной нормы пайков на каждого члена экипажа на протяжении всего запланированного времени экспедиции в кольца. Невыполнение этого требования может повлечь за собой штрафы от соответствующих регулирующих органов.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK_SPECS": {
-			"string": "Вместимость экипажа: +1 \nПодрыв морального духа экипажа в день: +30% (очень плохо) \nМасса: 250 кг \nВместимость на одного члена экипажа: 15 кг \nПроизводитель: Conlido RVM",
+			"string": "Вместимость экипажа: +1\nПодрыв морального духа экипажа в день: +30% (очень плохо)\nМасса: 250 кг\nВместимость на одного члена экипажа: 15 кг\nПроизводитель: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK2": {
@@ -1836,11 +1868,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK2_DESC": {
-			"string": "Ещё одна такая же коробка! BunkX2 — это, по сути, две bunkX1, поставляемые в гораздо более эффективной конфигурации, но на этом их преимущества заканчиваются. \n\nБольшинство потенциальных кандидатов отвернулись бы, увидев одну такую ​​на судне, не говоря уже о двух. Тем не менее, они, безусловно, являются вариантом для увеличения вместимости экипажа и часто используются в больших количествах на небольших межлунных транзитных судах, где вместительность и прибыль важнее комфорта пассажиров.",
+			"string": "Ещё одна такая же коробка! BunkX2 — это, по сути, две bunkX1, поставляемые в гораздо более эффективной конфигурации, но на этом их преимущества заканчиваются.\n\nБольшинство потенциальных кандидатов отвернулись бы, увидев одну такую ​​на судне, не говоря уже о двух. Тем не менее, они, безусловно, являются вариантом для увеличения вместимости экипажа и часто используются в больших количествах на небольших межлунных транзитных судах, где вместительность и прибыль важнее комфорта пассажиров.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK2_SPECS": {
-			"string": "Вместимость экипажа: +2 \nПодрыв морального духа экипажа в день: +40% (очень плохо) \nМасса: 500 кг \nМасса на одного члена экипажа: 35 кг \nПроизводитель: Conlido RVM",
+			"string": "Вместимость экипажа: +2\nПодрыв морального духа экипажа в день: +40% (очень плохо)\nМасса: 500 кг\nМасса на одного члена экипажа: 35 кг\nПроизводитель: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_CAPSULE": {
@@ -1848,15 +1880,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_CAPSULE_DESC": {
-			"string": "Вариант Runasimi на рынке жилых помещений для экипажа стал своего рода стандартом на рынке бюджетных гостиничных услуг. Он состоит из лёгкого герметичного блока с двумя внутренними капсульными кроватями, простым туалетом и местом для хранения вещей и провизии экипажа. Внутренний кислородный резервуар и стойки для скафандров гарантируют, что пробоины в корпусе не приведут к мгновенной потере трудоспособности экипажа в нерабочее время. \n\nСкафандры продаются отдельно. Регулярно проверяйте давление в резервуаре и проводите проверку герметичности, как указано в руководстве, не реже одного раза в неделю. Runasimi Inc. не несет ответственности за ущерб, причиненный ненадлежащим обслуживанием оборудования.",
+			"string": "Вариант Runasimi на рынке жилых помещений для экипажа стал своего рода стандартом на рынке бюджетных гостиничных услуг. Он состоит из лёгкого герметичного блока с двумя внутренними капсульными кроватями, простым туалетом и местом для хранения вещей и провизии экипажа. Внутренний кислородный резервуар и стойки для скафандров гарантируют, что пробоины в корпусе не приведут к мгновенной потере трудоспособности экипажа в нерабочее время.\n\nСкафандры продаются отдельно. Регулярно проверяйте давление в резервуаре и проводите проверку герметичности, как указано в руководстве, не реже одного раза в неделю. Runasimi Inc. не несет ответственности за ущерб, причиненный ненадлежащим обслуживанием оборудования.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_CAPSULE_SPECS": {
-			"string": "Вместимость экипажа: +2 \nСнижение морального духа экипажа в день: +25% (плохо) \nМасса: 1000 кг \nМасса на одного члена экипажа: 60 ​​кг \nПроизводитель: Runasimi Inc.",
+			"string": "Вместимость экипажа: +2\nСнижение морального духа экипажа в день: +25% (плохо)\nМасса: 1000 кг\nМасса на одного члена экипажа: 60 ​​кг\nПроизводитель: Runasimi Inc.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_MANUAL": {
-			"string": "Увеличивает или уменьшает общую вместимость экипажа. \nУвеличивает или уменьшает снижение морального духа экипажа в день. \nНедовольство экипажа может привести к понжению качества работы. \nНе требует электроэнергии или нагрева реактора.",
+			"string": "Увеличивает или уменьшает общую вместимость экипажа.\nУвеличивает или уменьшает снижение морального духа экипажа в день.\nНедовольство экипажа может привести к понжению качества работы.\nНе требует электроэнергии или нагрева реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_HOME": {
@@ -1864,11 +1896,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_HOME_DESC": {
-			"string": "MGHome от Conlido — это простой модульный комплект, предназначенный для семейных судов и лёгких транспортных судов. Он включает в себя общую многоканальную развлекательную систему для кают экипажа, холодильник и улучшенный кухонный блок для камбуза, а также ряд дополнительных функций для туалетной комнаты, таких как многорежимная душевая лейка и унитаз с эффектом памяти. \n\nПримечание: распылитель для душа не подходит для использования в условиях невесомости. Для достижения наилучших результатов не мойте поверхности или подушки чистящими средствами на основе отбеливателя.",
+			"string": "MGHome от Conlido — это простой модульный комплект, предназначенный для семейных судов и лёгких транспортных судов. Он включает в себя общую многоканальную развлекательную систему для кают экипажа, холодильник и улучшенный кухонный блок для камбуза, а также ряд дополнительных функций для туалетной комнаты, таких как многорежимная душевая лейка и унитаз с эффектом памяти.\n\nПримечание: распылитель для душа не подходит для использования в условиях невесомости. Для достижения наилучших результатов не мойте поверхности или подушки чистящими средствами на основе отбеливателя.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_HOME_SPECS": {
-			"string": "Снижение морального духа экипажа в день: -10% (хорошо) \nМасса: 200 кг \nМасса на одного члена экипажа: 75 кг \nПроизводитель: Conlido RVM",
+			"string": "Снижение морального духа экипажа в день: -10% (хорошо)\nМасса: 200 кг\nМасса на одного члена экипажа: 75 кг\nПроизводитель: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_KMX": {
@@ -1876,11 +1908,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_KMX_DESC": {
-			"string": "Antonoff KMX позиционируется как система повышения комфорта при длительных перелетах, предназначенная для экипажей межлунных грузовых и пассажирских судов. \n\nБлагодаря полной системе очистки воды, ряду усовершенствований камбуза, туалета и палубы для отдыха (и модернизации для их внедрения на большинстве распространенных типов корпусов, если таковые отсутствуют), а также дышащей обивке большинства стандартных сидений, экипажи обычно считают полеты с KMX предпочтительнее, чем без него.",
+			"string": "Antonoff KMX позиционируется как система повышения комфорта при длительных перелетах, предназначенная для экипажей межлунных грузовых и пассажирских судов.\n\nБлагодаря полной системе очистки воды, ряду усовершенствований камбуза, туалета и палубы для отдыха (и модернизации для их внедрения на большинстве распространенных типов корпусов, если таковые отсутствуют), а также дышащей обивке большинства стандартных сидений, экипажи обычно считают полеты с KMX предпочтительнее, чем без него.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_KMX_SPECS": {
-			"string": "Вместимость экипажа: -1 \nСнижение морального духа экипажа в день: -20% (хорошо) \nМасса: 500 кг \nМасса на одного члена экипажа: 150 кг \nПроизводитель: Antonoff",
+			"string": "Вместимость экипажа: -1\nСнижение морального духа экипажа в день: -20% (хорошо)\nМасса: 500 кг\nМасса на одного члена экипажа: 150 кг\nПроизводитель: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_OCM": {
@@ -1888,15 +1920,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_OCM_DESC": {
-			"string": "OCM-36 от Obonto Microengineering полностью обновляет обитаемые пространства корабля, добавляя современные удобства, которые покажутся очень знакомыми тем, кто посещал или жил на их станциях. Эта покупка покрывает полную стоимость работ реноваторов Obonto (или других лицензированных специалистов), включая использование системы искусственного интеллекта Nakamura Dynamics Class 2 для оптимизации с учетом изменяющейся внутренней геометрии. \n\nЕсли вам недостаточно отдельных кают экипажа с регулируемыми кроватями, независимыми системами развлечений и собственными ванными комнатами, всегда есть полноценная мини-кухня Yamato в камбузе, разнообразная и просторная зона отдыха и современный, элегантный кокпит, не говоря уже о приятной облицовке стен и низкопрофильных поручнях для навигации в невесомости.",
+			"string": "OCM-36 от Obonto Microengineering полностью обновляет обитаемые пространства корабля, добавляя современные удобства, которые покажутся очень знакомыми тем, кто посещал или жил на их станциях. Эта покупка покрывает полную стоимость работ реноваторов Obonto (или других лицензированных специалистов), включая использование системы искусственного интеллекта Nakamura Dynamics Class 2 для оптимизации с учетом изменяющейся внутренней геометрии.\n\nЕсли вам недостаточно отдельных кают экипажа с регулируемыми кроватями, независимыми системами развлечений и собственными ванными комнатами, всегда есть полноценная мини-кухня Yamato в камбузе, разнообразная и просторная зона отдыха и современный, элегантный кокпит, не говоря уже о приятной облицовке стен и низкопрофильных поручнях для навигации в невесомости.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_OCM_SPECS": {
-			"string": "Вместимость экипажа: -2 \nПодрыв морального духа экипажа в день: -50% (отлично) \nМасса: 700 кг \nМасса на одного члена экипажа: 200 кг \nПроизводитель: Obonto Microengineering",
+			"string": "Вместимость экипажа: -2\nПодрыв морального духа экипажа в день: -50% (отлично)\nМасса: 700 кг\nМасса на одного члена экипажа: 200 кг\nПроизводитель: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_MANUAL": {
-			"string": "Увеличивает или уменьшает снижение морального духа экипажа за день эксплуатации. \nНедовольство экипажа может привести к понжению качества работы. \nНе требует электроэнергии или нагрева реактора.",
+			"string": "Увеличивает или уменьшает снижение морального духа экипажа за день эксплуатации.\nНедовольство экипажа может привести к понжению качества работы.\nНе требует электроэнергии или нагрева реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVTUG": {
@@ -1908,7 +1940,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVTUG_SPECS": {
-			"string": "Энергопотребление: 120 МВт \nЭффективная дистанция: 800 м (прямая видимость) \nСкорость запуска дронов: 100 дронов/с \nНачльная масса дрона: 0,1 кг \nТяга: 1 кН (на дрона) \nМасса: 8000 кг \nПроизводитель: Obonto Micro Engineering / Titan Heavy Industries",
+			"string": "Энергопотребление: 120 МВт\nЭффективная дистанция: 800 м (прямая видимость)\nСкорость запуска дронов: 100 дронов/с\nНачльная масса дрона: 0,1 кг\nТяга: 1 кН (на дрона)\nМасса: 8000 кг\nПроизводитель: Obonto Micro Engineering / Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVHAUL": {
@@ -1920,7 +1952,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVHAUL_SPECS": {
-			"string": "Энергопотребление: 120 МВт \nЭффективная дистанция: 800 м (прямая видимость) \nСкорость запуска дронов: 100 дронов/с \nНачльная масса дрона: 0,1 кг \nТяга: 1 кН (на дрона) \nМасса: 8000 кг \nПроизводитель: Titan Heavy Industries",
+			"string": "Энергопотребление: 120 МВт\nЭффективная дистанция: 800 м (прямая видимость)\nСкорость запуска дронов: 100 дронов/с\nНачльная масса дрона: 0,1 кг\nТяга: 1 кН (на дрона)\nМасса: 8000 кг\nПроизводитель: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_EXODYN": {
@@ -1928,11 +1960,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_EXODYN_DESC": {
-			"string": "Экспериментальный динамический вариант грузового контейнера THI, представленный публике в середине 2200-х годов. Для использования требуется установка переработки минералов. Приобретение грузового контейнера включает в себя аренду, покрывающую поставку новых контейнеров в течение всего срока действия лицензии владельца. \n\nDyna-Cargo — товарный знак Titan Heavy Industries. Все права защищены. n\n\\Управление станции предупреждает: использование с определёнными РСУ в определённых конфигурациях может привести к перегревам микрореактора грузового контейнера. Капитаны несут всю ответственность за последствия таких инцидентов.",
+			"string": "Экспериментальный динамический вариант грузового контейнера THI, представленный публике в середине 2200-х годов. Для использования требуется установка переработки минералов. Приобретение грузового контейнера включает в себя аренду, покрывающую поставку новых контейнеров в течение всего срока действия лицензии владельца.\n\nDyna-Cargo — товарный знак Titan Heavy Industries. Все права защищены. n\n\\Управление станции предупреждает: использование с определёнными РСУ в определённых конфигурациях может привести к перегревам микрореактора грузового контейнера. Капитаны несут всю ответственность за последствия таких инцидентов.",
 			"version_hash": 0
 		},
 		"SYSTEM_EXODYN_SPECS": {
-			"string": "Вместимость хранилища: 72 000 кг (общая) \nЭнергопотребление (номинальное): 20 МВт \nМасса пустого аппарата: 500 кг \nПроизводитель: Titan Heavy Industries",
+			"string": "Вместимость хранилища: 72 000 кг (общая)\nЭнергопотребление (номинальное): 20 МВт\nМасса пустого аппарата: 500 кг\nПроизводитель: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"DIALOG_PIRATE_BUSINESS_SHIP_TWIN": {
@@ -1972,7 +2004,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_2K_SPECS": {
-			"string": "Грузоподъёмность: 2000 кг на тип руды (всего 12 000 кг) \nСовместимость: раздельная и динамическая \nМасса: 1620 кг \nПроизводитель: Sin Space Engineering",
+			"string": "Грузоподъёмность: 2000 кг на тип руды (всего 12 000 кг)\nСовместимость: раздельная и динамическая\nМасса: 1620 кг\nПроизводитель: Sin Space Engineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_4K": {
@@ -1984,7 +2016,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_4K_SPECS": {
-			"string": "Грузоподъемность: 4000 кг на тип руды (всего 24 000 кг) \nСовместимость: раздельная и динамическая \nМасса: 3340 кг \nПроизводитель: Н/Д",
+			"string": "Грузоподъемность: 4000 кг на тип руды (всего 24 000 кг)\nСовместимость: раздельная и динамическая\nМасса: 3340 кг\nПроизводитель: Н/Д",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_6K": {
@@ -1992,15 +2024,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_6K_DESC": {
-			"string": "Комплект встроенных в корпус контейнеров для минералов, в которых реализована запатентованная технология Never-Void, гарантирующая максимальное использование всего доступного пространства. Поставляется с гарантийным приложением. Этот продукт был протестирован РЕАЛЬНЫМИ шахтерами, работающими в РЕАЛЬНЫХ КОСМИЧЕСКИХ УСЛОВИЯХ! \n\nПримечание: суда, оснащенные оборудованием, выпущенным после 2237 года, не имеют права требовать компенсацию за травмы на рабочем месте, связанные с эксплуатацией / обслуживанием / установкой / демонтажом / использованием, а также визуальным / слуховым / вкусовым / обонятельным / физическим / психическим контактом с контейнерами Conlido freightReady. Ознакомьтесь с надлежащими рабочими процедурами и требованиями к ним, прежде чем приступать к работе с контейнерами Conlido freightReady.",
+			"string": "Комплект встроенных в корпус контейнеров для минералов, в которых реализована запатентованная технология Never-Void, гарантирующая максимальное использование всего доступного пространства. Поставляется с гарантийным приложением. Этот продукт был протестирован РЕАЛЬНЫМИ шахтерами, работающими в РЕАЛЬНЫХ КОСМИЧЕСКИХ УСЛОВИЯХ!\n\nПримечание: суда, оснащенные оборудованием, выпущенным после 2237 года, не имеют права требовать компенсацию за травмы на рабочем месте, связанные с эксплуатацией / обслуживанием / установкой / демонтажом / использованием, а также визуальным / слуховым / вкусовым / обонятельным / физическим / психическим контактом с контейнерами Conlido freightReady. Ознакомьтесь с надлежащими рабочими процедурами и требованиями к ним, прежде чем приступать к работе с контейнерами Conlido freightReady.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_6K_SPECS": {
-			"string": "Грузоподъемность: 6000 кг на тип руды (всего 36 000 кг) \nСовместимость: раздельная и динамическая \nМасса: 5560 кг \nПроизводитель: Conlido RVM",
+			"string": "Грузоподъемность: 6000 кг на тип руды (всего 36 000 кг)\nСовместимость: раздельная и динамическая\nМасса: 5560 кг\nПроизводитель: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOTH_MANUAL": {
-			"string": "Для правильного использования требуется УПМ. \nПассивно увеличивает объем хранилища руды.",
+			"string": "Для правильного использования требуется УПМ.\nПассивно увеличивает объем хранилища руды.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOLTS": {
@@ -2012,11 +2044,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_SPECS": {
-			"string": "Режим преобразования: Динамический в Раздельный \nКоэффициент преобразования: 1:1 (без сокращения) \nСокращение массы: 2650 кг",
+			"string": "Режим преобразования: Динамический в Раздельный\nКоэффициент преобразования: 1:1 (без сокращения)\nСокращение массы: 2650 кг",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_MANUAL": {
-			"string": "Преобразует объём хранения минеральных грузов в Раздельный. \nСекции делятся поровну на шесть частей от общей вместимости. \nНе требует электроэнергии или нагрева реактора.",
+			"string": "Преобразует объём хранения минеральных грузов в Раздельный.\nСекции делятся поровну на шесть частей от общей вместимости.\nНе требует электроэнергии или нагрева реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4": {
@@ -2024,7 +2056,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_DESC": {
-			"string": "Хотя экспериментальная геометрия хранилища Cothon-217 имела ограниченный успех, компания Conlido RVM по-прежнему была увлечена этой концепцией. После заключения соглашений между производителями судов на проведение испытаний, несмотря на неудачные старты и срывы сроков, комплект для переоборудования трюма aMorphIV в конечном итоге вышел на рынок. \n\nЕго модульные компоненты могут быть модернизированы под все судовые системы, доступные в настоящее время на рынке, и основаны на тех же фундаментальных принципах, что и судно-оригинал.",
+			"string": "Хотя экспериментальная геометрия хранилища Cothon-217 имела ограниченный успех, компания Conlido RVM по-прежнему была увлечена этой концепцией. После заключения соглашений между производителями судов на проведение испытаний, несмотря на неудачные старты и срывы сроков, комплект для переоборудования трюма aMorphIV в конечном итоге вышел на рынок.\n\nЕго модульные компоненты могут быть модернизированы под все судовые системы, доступные в настоящее время на рынке, и основаны на тех же фундаментальных принципах, что и судно-оригинал.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_SPECS": {
@@ -2052,11 +2084,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH6_SPECS": {
-			"string": "Режим преобразования: Раздельный в Динамический \nКоэффициент преобразования: 6:5 (снижение на 17%) \nМасса: 3750 кг \nМасса механизма: 165 кг на тонну потерянного обрабатываемого пространства \nПроизводитель: Nakamura Dynamics",
+			"string": "Режим преобразования: Раздельный в Динамический\nКоэффициент преобразования: 6:5 (снижение на 17%)\nМасса: 3750 кг\nМасса механизма: 165 кг на тонну потерянного обрабатываемого пространства\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH_MANUAL": {
-			"string": "Для правильного использования требуется УПМ. \nПреобразует объём хранилища минералов в Динамический. \nУвеличивает или уменьшает общий объём хранилища в зависимости от коэффициента преобразования. Процент указан в спецификации. \nНе требует электроэнергии или тепла реактора.",
+			"string": "Для правильного использования требуется УПМ.\nПреобразует объём хранилища минералов в Динамический.\nУвеличивает или уменьшает общий объём хранилища в зависимости от коэффициента преобразования. Процент указан в спецификации.\nНе требует электроэнергии или тепла реактора.",
 			"version_hash": 0
 		},
 		"HUD_HOLD_CAP": {
@@ -2120,11 +2152,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_1_SPECS": {
-			"string": "Вместимость: 6,000 kg \nУменьшение хранилища нанодронов: 25% \nСобственная масса: 3,000 kg \nПроизводитель: Mars Power Industries ",
+			"string": "Вместимость: 6,000 kg\nУменьшение хранилища нанодронов: 25%\nСобственная масса: 3,000 kg\nПроизводитель: Mars Power Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_MANUAL": {
-			"string": "Дополнительные боеприпасы для кинетического оружия. Совместим с электромагнитными пушками и рельсотронами.\n Скорость подачи боеприпасов зависит от установленного магазина.\n Боеприпасы продаются отдельно на старте полета. \nДатчики HUD могут отображать новые значения правильно или неправильно.",
+			"string": "Дополнительные боеприпасы для кинетического оружия. Совместим с электромагнитными пушками и рельсотронами.\n Скорость подачи боеприпасов зависит от установленного магазина.\n Боеприпасы продаются отдельно на старте полета.\nДатчики HUD могут отображать новые значения правильно или неправильно.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_2": {
@@ -2136,7 +2168,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_2_SPECS": {
-			"string": "Вместимость: 15,000 kg \nУменьшение хранилища нанодронов: 50% \nСобственная масса: 10,000 kg \nПроизводитель: Nakamura Dynamics ",
+			"string": "Вместимость: 15,000 kg\nУменьшение хранилища нанодронов: 50%\nСобственная масса: 10,000 kg\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_1": {
@@ -2148,7 +2180,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_1_SPECS": {
-			"string": "Модификатор вместимости боезапаса: +33% \nВместимость боезапаса: 1,000 кг \nУменьшение хранилища переработанных минералов: 10% \nСобственная масса: 9000 кг \nПроизводитель: Antonoff",
+			"string": "Модификатор вместимости боезапаса: +33%\nВместимость боезапаса: 1,000 кг\nУменьшение хранилища переработанных минералов: 10%\nСобственная масса: 9000 кг\nПроизводитель: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_2": {
@@ -2160,7 +2192,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_2_SPECS": {
-			"string": "Модификатор вместимости боезапаса: +67% \nВместимость боезапаса: 2,000 kg \nУменьшение хранилища переработанных минералов: 20% \nСобственная масса: 20,000 kg \nПроизводитель: Antonoff",
+			"string": "Модификатор вместимости боезапаса: +67%\nВместимость боезапаса: 2,000 kg\nУменьшение хранилища переработанных минералов: 20%\nСобственная масса: 20,000 kg\nПроизводитель: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_3": {
@@ -2172,7 +2204,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_3_SPECS": {
-			"string": "Модификатор вместимости боезапаса: +100% \nВместимость боезапаса: 1,000 kg \nУменьшение хранилища переработанных минералов: 33% \nСобственная масса: 35,000 kg \nПроизводитель: Obonto Microengineering",
+			"string": "Модификатор вместимости боезапаса: +100%\nВместимость боезапаса: 1,000 kg\nУменьшение хранилища переработанных минералов: 33%\nСобственная масса: 35,000 kg\nПроизводитель: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_1": {
@@ -2184,11 +2216,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_1_SPECS": {
-			"string": "Хранилище нанодронов: 6,000 kg \nУменьшение боезапаса: 25% \nСобственная масса: 4,500 kg \nПроизводитель: Runasimi ",
+			"string": "Хранилище нанодронов: 6,000 kg\nУменьшение боезапаса: 25%\nСобственная масса: 4,500 kg\nПроизводитель: Runasimi",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_MANUAL": {
-			"string": "Дополнительные детали для сборки нанодронов. Совместимы со всеми пусковыми установками для дронов. \nСкорость доставки деталей дрона зависит от установленного магазина. \nКомпоненты дронов продаются отдельно на старте полета. \nДисплеи датчиков HUD могут отображать новые значения корректно или нет.",
+			"string": "Дополнительные детали для сборки нанодронов. Совместимы со всеми пусковыми установками для дронов.\nСкорость доставки деталей дрона зависит от установленного магазина.\nКомпоненты дронов продаются отдельно на старте полета.\nДисплеи датчиков HUD могут отображать новые значения корректно или нет.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_2": {
@@ -2200,7 +2232,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_2_SPECS": {
-			"string": "Хранилище нанодронов: 15,000 kg \nУменьшение боезапаса: 50% \nСобственная масса: 12,000 kg \nПроизводитель: Runasimi",
+			"string": "Хранилище нанодронов: 15,000 kg\nУменьшение боезапаса: 50%\nСобственная масса: 12,000 kg\nПроизводитель: Runasimi",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_1": {
@@ -2212,7 +2244,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_1_SPECS": {
-			"string": "Модификатор вместимости хранилища нанодронов: +33% \nХранилище нанодронов: 1,000 kg \nУменьшение хранилища переработанных минералов: 10% \nСобственная масса: 10,500 kg \nПроизводитель: Antonoff",
+			"string": "Модификатор вместимости хранилища нанодронов: +33%\nХранилище нанодронов: 1,000 kg\nУменьшение хранилища переработанных минералов: 10%\nСобственная масса: 10,500 kg\nПроизводитель: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_2": {
@@ -2224,7 +2256,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_2_SPECS": {
-			"string": "Модификатор вместимости хранилища нанодронов: +67% \nХранилище нанодронов: 2,000 kg \nУменьшение хранилища переработанных минералов: 20% \nСобственная масса: 25,000 kg \nПроизводитель: Antonoff",
+			"string": "Модификатор вместимости хранилища нанодронов: +67%\nХранилище нанодронов: 2,000 kg\nУменьшение хранилища переработанных минералов: 20%\nСобственная масса: 25,000 kg\nПроизводитель: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_3": {
@@ -2236,7 +2268,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_3_SPECS": {
-			"string": "Модификатор вместимости хранилища нанодронов: +100% \nХранилище нанодронов: 1,000 kg \nУменьшение запаса рабочего тела: 33% \nСобственная масса: 40,000 kg \nПроизводитель: Obonto Microengineering",
+			"string": "Модификатор вместимости хранилища нанодронов: +100%\nХранилище нанодронов: 1,000 kg\nУменьшение запаса рабочего тела: 33%\nСобственная масса: 40,000 kg\nПроизводитель: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_1": {
@@ -2248,11 +2280,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_1_SPECS": {
-			"string": "Вместимость топлива: 10,000 kg \nУменьшение хранилища переработанных минералов: 10% \nСобственная масса: 1,500 kg \nПроизводитель: Conlindo RVM",
+			"string": "Вместимость топлива: 10,000 kg\nУменьшение хранилища переработанных минералов: 10%\nСобственная масса: 1,500 kg\nПроизводитель: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_MANUAL": {
-			"string": "Дополнительное рабочее тело для двигателей и турбин. \nРабочее тело продаётся отдельно в начале полета. \nДисплеи датчиков HUD могут отображать новые значения правильно или неправильно.",
+			"string": "Дополнительное рабочее тело для двигателей и турбин.\nРабочее тело продаётся отдельно в начале полета.\nДисплеи датчиков HUD могут отображать новые значения правильно или неправильно.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_2": {
@@ -2264,7 +2296,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_2_SPECS": {
-			"string": "Вместимость топлива: 25,000 kg \nУменьшение хранилища переработанных минералов: 22.5% \nСобственная масса: 7,000 kg \nПроизводитель: Conlindo RVM",
+			"string": "Вместимость топлива: 25,000 kg\nУменьшение хранилища переработанных минералов: 22.5%\nСобственная масса: 7,000 kg\nПроизводитель: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_1": {
@@ -2276,7 +2308,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_1_SPECS": {
-			"string": "Модификатор вместимости топлива: +25% \nУменьшение боезапаса: 17% \nУменьшения хранилища нанодронов: 17% \nСобственная масса: 3,000 kg \nПроизводитель: Conlindo RVM",
+			"string": "Модификатор вместимости топлива: +25%\nУменьшение боезапаса: 17%\nУменьшения хранилища нанодронов: 17%\nСобственная масса: 3,000 kg\nПроизводитель: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2": {
@@ -2288,7 +2320,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2_SPECS": {
-			"string": "Модификатор вместимости топлива: +50% \nУменьшение боезапаса: 25% \nУменьшения хранилища нанодронов: 25% \nСобственная масса: 8,000 kg \nПроизводитель: Conlindo RVM",
+			"string": "Модификатор вместимости топлива: +50%\nУменьшение боезапаса: 25%\nУменьшения хранилища нанодронов: 25%\nСобственная масса: 8,000 kg\nПроизводитель: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3": {
@@ -2300,7 +2332,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3_SPECS": {
-			"string": "Модификатор вместимости топлива: +75% \nУменьшение боезапаса: 38% \nУменьшения хранилища нанодронов: 38% \nСобственная масса: 15,000 kg \nПроизводитель: Conlindo RVM",
+			"string": "Модификатор вместимости топлива: +75%\nУменьшение боезапаса: 38%\nУменьшения хранилища нанодронов: 38%\nСобственная масса: 15,000 kg\nПроизводитель: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_1": {
@@ -2312,11 +2344,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_1_SPECS": {
-			"string": "Скорость доставки расходных материалов: +75% \nСобственная масса: 3,800 kg \nПроизводитель: Tetsuo Engineering",
+			"string": "Скорость доставки расходных материалов: +75%\nСобственная масса: 3,800 kg\nПроизводитель: Tetsuo Engineering",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_MANUAL": {
-			"string": "Увеличивает скорость поставки соответствующих расходных материалов на определенный процент. \nНаиболее эффективно использовать в сочетании с промышленным оборудованием.",
+			"string": "Увеличивает скорость поставки соответствующих расходных материалов на определенный процент.\nНаиболее эффективно использовать в сочетании с промышленным оборудованием.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_2": {
@@ -2328,7 +2360,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_2_SPECS": {
-			"string": "Скорость доставки расходных материалов: +150% \nСобственная масса: 9,000 kg \nПроизводитель: Tetsuo Engineering",
+			"string": "Скорость доставки расходных материалов: +150%\nСобственная масса: 9,000 kg\nПроизводитель: Tetsuo Engineering",
 			"version_hash": 0
 		},
 		"SHIP_YME": {
@@ -2336,11 +2368,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_YME_SPECS": {
-			"string": "Производитель: Злые бывшые работники-Eon Interstellar \nВысокопрочные подвесы: 1\nМалопрочные подвесы: 2\nЭкипаж: 5\nСухая масса: 34,500 kg \nОбъём грузового отсека: 140 m^3 \nХранилище переработанной руды (на каждый тип): 11,000 kg",
+			"string": "Производитель: Злые бывшые работники-Eon Interstellar\nВысокопрочные подвесы: 1\nМалопрочные подвесы: 2\nЭкипаж: 5\nСухая масса: 34,500 kg\nОбъём грузового отсека: 140 m^3\nХранилище переработанной руды (на каждый тип): 11,000 kg",
 			"version_hash": 0
 		},
 		"SHIP_YME_DESC": {
-			"string": "Этот корабль был создан несколькими недовольными сотрудниками Eon Interstellar, которые отделились из-за неэффективного управления компанией как своими сотрудниками, так и отделом по связям с общественностью. Они объединились, чтобы создать более экономически выгодное судно, сделав сияющий корпус EIME более доступным для тех, кто не занимает высокооплачиваемые должности. \n\nИз-за особенностей оригинального корпуса EIME пришлось установить специальный реактор с жидкостным барабаном, чего хотели многие конечные пользователи оригинального судна. Для модернизации был использован старый реактор, оставшийся от K37, списанных для строительства жилых зон Энцелада Прайм, поскольку он был в общем распоряжении.",
+			"string": "Этот корабль был создан несколькими недовольными сотрудниками Eon Interstellar, которые отделились из-за неэффективного управления компанией как своими сотрудниками, так и отделом по связям с общественностью. Они объединились, чтобы создать более экономически выгодное судно, сделав сияющий корпус EIME более доступным для тех, кто не занимает высокооплачиваемые должности.\n\nИз-за особенностей оригинального корпуса EIME пришлось установить специальный реактор с жидкостным барабаном, чего хотели многие конечные пользователи оригинального судна. Для модернизации был использован старый реактор, оставшийся от K37, списанных для строительства жилых зон Энцелада Прайм, поскольку он был в общем распоряжении.",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_EIME_REFIT": {
@@ -2364,7 +2396,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_CK65_SPECS": {
-			"string": "Производитель: Conlindo / Rusatom-Antonoff\nМалопрочные подвесы: 2\nПодвесы для дронов: 2\nЭкипаж: 12\\Сухая масса: 82,000 kg \nОбъём грузового отсека: 40 m^3\nХранилище переработанной руды (на каждый тип): 37,500 kg",
+			"string": "Производитель: Conlindo / Rusatom-Antonoff\nМалопрочные подвесы: 2\nПодвесы для дронов: 2\nЭкипаж: 12\\Сухая масса: 82,000 kg\nОбъём грузового отсека: 40 m^3\nХранилище переработанной руды (на каждый тип): 37,500 kg",
 			"version_hash": 0
 		},
 		"SHIP_CK65_DESC": {
@@ -2376,7 +2408,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_CK69_SPECS": {
-			"string": "Производитель: Conlindo / Rusatom-Antonoff\nМалопрочные подвесы: 2\nПодвесы для дронов: 2\nЭкипаж: 12\nСухая масса: 102,000 kg \nОбъём грузового отсека: 40 m^3 \nХранилище переработанной руды (общее): 200,000 kg",
+			"string": "Производитель: Conlindo / Rusatom-Antonoff\nМалопрочные подвесы: 2\nПодвесы для дронов: 2\nЭкипаж: 12\nСухая масса: 102,000 kg\nОбъём грузового отсека: 40 m^3\nХранилище переработанной руды (общее): 200,000 kg",
 			"version_hash": 0
 		},
 		"SHIP_CK69_DESC": {
@@ -2400,11 +2432,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TRTL_PEEPER_DESC": {
-			"string": "Модификация OK720 компании Sin Space Engineering, изготовленная по индивидуальному заказу. Жилой отсек для экипажа перенесён за грузовой отсек для повышения безопасности и снижения вероятности травмирования при горных работах. Необычная форма носовой части корабля значительно смещает узлы подвески относительно центра, однако дополнительные структурные элементы отсека позволяют разместить высокопрочный узел подвески вдоль хребта. \n\nВ связи с особенностями изменённого расположения жилого отсека для экипажа между ними установлен большой свинцовый экран радиационной защиты, а также экипажи получают бесплатный препарат Ketron Isoboost в дозе 150 мг в день во время и в течение месяца после полёта на этом судне.",
+			"string": "Модификация OK720 компании Sin Space Engineering, изготовленная по индивидуальному заказу. Жилой отсек для экипажа перенесён за грузовой отсек для повышения безопасности и снижения вероятности травмирования при горных работах. Необычная форма носовой части корабля значительно смещает узлы подвески относительно центра, однако дополнительные структурные элементы отсека позволяют разместить высокопрочный узел подвески вдоль хребта.\n\nВ связи с особенностями изменённого расположения жилого отсека для экипажа между ними установлен большой свинцовый экран радиационной защиты, а также экипажи получают бесплатный препарат Ketron Isoboost в дозе 150 мг в день во время и в течение месяца после полёта на этом судне.",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_PEEPER_SPECS": {
-			"string": "Производитель: Conlindo / Obonto Microengineering \nВысокопрочные подвесы: 1 \nМалопрочные подвесы: 4 \nЭкипаж: 4 \nСухая масса: 101,400 kg \nОбъём грузового отсека: 600 m^3 \nХранилище переработанной руды (общее): 25,000 kg",
+			"string": "Производитель: Conlindo / Obonto Microengineering\nВысокопрочные подвесы: 1\nМалопрочные подвесы: 4\nЭкипаж: 4\nСухая масса: 101,400 kg\nОбъём грузового отсека: 600 m^3\nХранилище переработанной руды (общее): 25,000 kg",
 			"version_hash": 0
 		},
 		"SHIP_MADCERF_CIV_INVERSE_DESC": {
@@ -2420,11 +2452,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_1400_DESC": {
-			"string": "Для экстремальных условий эксплуатации, таких как промышленные печи перерабатывающих заводов, требуется решение с экстремальной мощностью, и StatPlasma от Obonto Microengineering — именно то, что нужно. Энтузиасты и инженеры-электрики (хотя различий мало) называют его «шишкой» из-за необычной винтовой камеры преобразования, которая сужается к выходному отверстию для сбора пара. \n\nПримечание: этому устройству может потребоваться небольшой прогрев для достижения полной выходной мощности.",
+			"string": "Для экстремальных условий эксплуатации, таких как промышленные печи перерабатывающих заводов, требуется решение с экстремальной мощностью, и StatPlasma от Obonto Microengineering — именно то, что нужно. Энтузиасты и инженеры-электрики (хотя различий мало) называют его «шишкой» из-за необычной винтовой камеры преобразования, которая сужается к выходному отверстию для сбора пара.\n\nПримечание: этому устройству может потребоваться небольшой прогрев для достижения полной выходной мощности.",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_1400_SPECS": {
-			"string": "Энергопотребление: 200 МВт \nПотребление тепла: 2,5 ГВт \nМощность (номинальная): 1400 МВт \nВремя прогрева: 5 с \nМасса: 12 250 кг \nТип: МПДГ \nПроизводитель: Obonto Microengineering",
+			"string": "Энергопотребление: 200 МВт\nПотребление тепла: 2,5 ГВт\nМощность (номинальная): 1400 МВт\nВремя прогрева: 5 с\nМасса: 12 250 кг\nТип: МПДГ\nПроизводитель: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_2000": {
@@ -2432,11 +2464,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_2000_DESC": {
-			"string": "Этот чудовищный МПДГ буквально не помещается в корпус большинства кораблей, его приходится монтировать снаружи и подключать к нескольким линиям питания. Мощная электростанция для крупных поселений на Марсе и за его пределами. \n\nПримечание: этому устройству требуется длительный прогрев, прежде чем оно достигнет полной мощности. MPI настоятельно рекомендует не удалять никакие маркировки, гравировки или другие отметки с устройства.",
+			"string": "Этот чудовищный МПДГ буквально не помещается в корпус большинства кораблей, его приходится монтировать снаружи и подключать к нескольким линиям питания. Мощная электростанция для крупных поселений на Марсе и за его пределами.\n\nПримечание: этому устройству требуется длительный прогрев, прежде чем оно достигнет полной мощности. MPI настоятельно рекомендует не удалять никакие маркировки, гравировки или другие отметки с устройства.",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_2000_SPECS": {
-			"string": "Энергопотребление: 300 МВт \nПотребление тепла: 4 ГВт \nМощность (номинальная): 2000 МВт \nВремя прогрева: 15 с \nМасса: 16 660 кг \nТип: МПДГ с турбиной-утилизатором \nПроизводитель: Mars Power Industries",
+			"string": "Энергопотребление: 300 МВт\nПотребление тепла: 4 ГВт\nМощность (номинальная): 2000 МВт\nВремя прогрева: 15 с\nМасса: 16 660 кг\nТип: МПДГ с турбиной-утилизатором\nПроизводитель: Mars Power Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_SMES_10K": {
@@ -2444,11 +2476,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_SMES_10K_DESC": {
-			"string": "Решение Obonto Microengineering для резервного питания, несмотря на свою неэлегантность, невероятно эффективно. По сути, OPS-10 представляет собой несколько сверхбольших ультраконденсаторов в стальном корпусе, он может обеспечивать феноменальную выходную мощность при пиковой нагрузке, оставаясь при этом примерно таким же доступным, как и стандартные ультраконденсаторы. \n\nПоскольку OPS-10 не подключен к внутренним системам охлаждения, для поддержания температуры в нём используются медленная зарядка и громоздкий радиатор.",
+			"string": "Решение Obonto Microengineering для резервного питания, несмотря на свою неэлегантность, невероятно эффективно. По сути, OPS-10 представляет собой несколько сверхбольших ультраконденсаторов в стальном корпусе, он может обеспечивать феноменальную выходную мощность при пиковой нагрузке, оставаясь при этом примерно таким же доступным, как и стандартные ультраконденсаторы.\n\nПоскольку OPS-10 не подключен к внутренним системам охлаждения, для поддержания температуры в нём используются медленная зарядка и громоздкий радиатор.",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_SMES_10K_SPECS": {
-			"string": "Емкость: 10 000 МДж \nЭнергопотребление: 50 МВт \nВыходная мощность (пиковая): 10 000 МВт \nМасса: 6 500 кг \nТип: Массив фрактальных ультраконденсаторов на основе графена высокой плотности \nПроизводитель: Obonto Microengineering",
+			"string": "Емкость: 10 000 МДж\nЭнергопотребление: 50 МВт\nВыходная мощность (пиковая): 10 000 МВт\nМасса: 6 500 кг\nТип: Массив фрактальных ультраконденсаторов на основе графена высокой плотности\nПроизводитель: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_100": {
@@ -2460,7 +2492,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_100_SPECS": {
-			"string": "Емкость: 100 МДж \nПиковая мощность: 10 ГВт \nМасса: 400 кг \nПроизводитель: Obonto Micro Engineering",
+			"string": "Емкость: 100 МДж\nПиковая мощность: 10 ГВт\nМасса: 400 кг\nПроизводитель: Obonto Micro Engineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_700": {
@@ -2472,7 +2504,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_700_SPECS": {
-			"string": "Емкость: 700 МДж \nПиковая мощность: 10 ГВт \nМасса: 1800 кг \nПроизводитель: Nakamura Dynamics",
+			"string": "Емкость: 700 МДж\nПиковая мощность: 10 ГВт\nМасса: 1800 кг\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_1400": {
@@ -2484,7 +2516,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_1400_SPECS": {
-			"string": "Емкость: 1400 МДж \nПиковая мощность: 10 ГВт \nМасса: 3200 кг \nПроизводитель: Nakamura Dynamics",
+			"string": "Емкость: 1400 МДж\nПиковая мощность: 10 ГВт\nМасса: 3200 кг\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_RODS_1": {
@@ -2492,11 +2524,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_RODS_1_DESC": {
-			"string": "Этот топливный стержень SO6 производства Rusatom-Antonoff, обычно называемый «солнечным осколком», является стандартным топливом для ранних проектов межпланетных ядерных реакторов (ЯТР). В SO6 используется жидкое ядро ​​на основе тория, заключенное в твердую оболочку. Напряжение и состав обеспечивают чрезвычайно высокие рабочие температуры. \n\nИдеальный подарок для будущего капитана корабля. Свинцовая упаковка различных дизайнов и цветов доступна по запросу.",
+			"string": "Этот топливный стержень SO6 производства Rusatom-Antonoff, обычно называемый «солнечным осколком», является стандартным топливом для ранних проектов межпланетных ядерных реакторов (ЯТР). В SO6 используется жидкое ядро ​​на основе тория, заключенное в твердую оболочку. Напряжение и состав обеспечивают чрезвычайно высокие рабочие температуры.\n\nИдеальный подарок для будущего капитана корабля. Свинцовая упаковка различных дизайнов и цветов доступна по запросу.",
 			"version_hash": 0
 		},
 		"SYSTEM_RODS_1_SPECS": {
-			"string": "Производитель: Rusatom-Antonoff \nРабочая температура: 3,500 K \nТочка отказа: 4,500 K \nМасса: 400 kg \nТеплоотдача: 1 GW",
+			"string": "Производитель: Rusatom-Antonoff\nРабочая температура: 3,500 K\nТочка отказа: 4,500 K\nМасса: 400 kg\nТеплоотдача: 1 GW",
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_20": {
@@ -2508,7 +2540,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_20_SPECS": {
-			"string": "Мощность (номинальная): 20 МВт \nРасход рабочего тела: 20 г/с \nМасса: 100 кг \nПроизводитель: «Rusatom-Antonoff»",
+			"string": "Мощность (номинальная): 20 МВт\nРасход рабочего тела: 20 г/с\nМасса: 100 кг\nПроизводитель: «Rusatom-Antonoff»",
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_160": {
@@ -2520,7 +2552,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_160_SPECS": {
-			"string": "Мощность (номинальная): 160 МВт \nРасход рабочего тела: 160 г/с \nМасса: 600 кг \nПроизводитель: Boltzmann Waermerkraftmaschinen",
+			"string": "Мощность (номинальная): 160 МВт\nРасход рабочего тела: 160 г/с\nМасса: 600 кг\nПроизводитель: Boltzmann Waermerkraftmaschinen",
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_320": {
@@ -2532,7 +2564,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_320_SPECS": {
-			"string": "Мощность (номинальная): 320 МВт \nРасход рабочего тела: 320 г/с \nМасса: 1200 кг \nПроизводитель: Boltzmann Waermerkraftmaschinen",
+			"string": "Мощность (номинальная): 320 МВт\nРасход рабочего тела: 320 г/с\nМасса: 1200 кг\nПроизводитель: Boltzmann Waermerkraftmaschinen",
 			"version_hash": 0
 		},
 		"SHIP_TSUKUYOMI_IOT": {
@@ -2540,11 +2572,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TSUKUYOMI_IOT_DESC": {
-			"string": "Лёгкие фрегаты класса «Tsukuyomi» были спроектированы в 2190 году для военных операций по всей Солнечной системе. Они стали первыми в своём классе и заложили основу для современных тактических фрегатов, а их пятиконтурные реакторы служили мощным источником энергии для двигателей. После снятия с вооружения ядерных ракет с солёной водой многие из них были утилизированы или проданы частным военным подрядчикам и корпорациям. \n\nБлагодаря верфям Sin Space Engineering этот корабль был полностью демилитаризован и отремонтирован для операций в пределах колец. Его реакторы на солёной воде были заменены тремя модульными защитными оболочками для модернизации установленной современной системы ядерных ракетных двегателей (ЯРД), а носовые торпедные аппараты были разнесены для расширения трюма и добавления четырёх отсеков для вспомогательного оборудования.\n\nСтоит отметить, что «Tsukuyomi» по своей конструкции является боевым кораблём, а не грузовым судном. В том же смысле, в каком у фургона больше грузового пространства, чем у танка, поэтому объём его грузового отсека меньше, чем можно было бы ожидать от корабля такого объёма.",
+			"string": "Лёгкие фрегаты класса «Tsukuyomi» были спроектированы в 2190 году для военных операций по всей Солнечной системе. Они стали первыми в своём классе и заложили основу для современных тактических фрегатов, а их пятиконтурные реакторы служили мощным источником энергии для двигателей. После снятия с вооружения ядерных ракет с солёной водой многие из них были утилизированы или проданы частным военным подрядчикам и корпорациям.\n\nБлагодаря верфям Sin Space Engineering этот корабль был полностью демилитаризован и отремонтирован для операций в пределах колец. Его реакторы на солёной воде были заменены тремя модульными защитными оболочками для модернизации установленной современной системы ядерных ракетных двегателей (ЯРД), а носовые торпедные аппараты были разнесены для расширения трюма и добавления четырёх отсеков для вспомогательного оборудования.\n\nСтоит отметить, что «Tsukuyomi» по своей конструкции является боевым кораблём, а не грузовым судном. В том же смысле, в каком у фургона больше грузового пространства, чем у танка, поэтому объём его грузового отсека меньше, чем можно было бы ожидать от корабля такого объёма.",
 			"version_hash": 0
 		},
 		"SHIP_TSUKUYOMI_IOT_SPECS": {
-			"string": "Производство: Sin Space Engineering / Nakamura Dynamics \nВысокопрочные подвесы: 1 \nТорпедные аппараты: 4 \nСтыковочные отсеки: 4 \nБашенные установки: 2 \nЭкипаж: 16 \nСухая масса: 1655 350 кг \nОбъем грузового отсека: 1150 м^3 \nХранилище переработанной руды (на каждый тип): 81 000 кг",
+			"string": "Производство: Sin Space Engineering / Nakamura Dynamics\nВысокопрочные подвесы: 1\nТорпедные аппараты: 4\nСтыковочные отсеки: 4\nБашенные установки: 2\nЭкипаж: 16\nСухая масса: 1655 350 кг\nОбъем грузового отсека: 1150 м^3\nХранилище переработанной руды (на каждый тип): 81 000 кг",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_TSUYUKOMI_IOT-A": {
@@ -2564,11 +2596,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OCP209_DD_DESC": {
-			"string": "214-DD — это версия OCP-209, специально адаптированная для горнодобывающих работ в пределах колец. Конструкция, поддерживающая отсеки для расходных материалов, опусташенна и обшита листами для увеличения объёма для хранения сырья, а дополнительная инфраструктура электропитания позволяет устанавливать стандартное оборудование грузового отсека. \n\nНесмотря на очевидные преимущества, карман затрудняет погрузку-разгрузку руды, а уменьшенное пространство для хранения минералов на борту вынуждает капитанов больше полагаться на вспомогательное оборудование, чем на большинстве других судов.\n\nИз-за модификаций судна автопилот не может получать обратную связь напрямую от экскаватора, а функция помощи в повороте автопилота на этом судне недоступна.",
+			"string": "214-DD — это версия OCP-209, специально адаптированная для горнодобывающих работ в пределах колец. Конструкция, поддерживающая отсеки для расходных материалов, опусташенна и обшита листами для увеличения объёма для хранения сырья, а дополнительная инфраструктура электропитания позволяет устанавливать стандартное оборудование грузового отсека.\n\nНесмотря на очевидные преимущества, карман затрудняет погрузку-разгрузку руды, а уменьшенное пространство для хранения минералов на борту вынуждает капитанов больше полагаться на вспомогательное оборудование, чем на большинстве других судов.\n\nИз-за модификаций судна автопилот не может получать обратную связь напрямую от экскаватора, а функция помощи в повороте автопилота на этом судне недоступна.",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_DD_SPECS": {
-			"string": "Производитель: Obonto Microengineering \nВысокопрочные подвесы: 2 \nМалопрочные подвесы: 2 \nСтыковочные отсеки: 4 \nЭкипаж: 8 \nСухая масса: 190 500 кг\nОбем грузового отсека: 700 м^3\nХранилище переработанной руды (на каждый тип): 36 000 кг",
+			"string": "Производитель: Obonto Microengineering\nВысокопрочные подвесы: 2\nМалопрочные подвесы: 2\nСтыковочные отсеки: 4\nЭкипаж: 8\nСухая масса: 190 500 кг\nОбем грузового отсека: 700 м^3\nХранилище переработанной руды (на каждый тип): 36 000 кг",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SNAP": {
@@ -2576,11 +2608,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SNAP_DESC": {
-			"string": "207-SNAP — это версия OCP-209, в которой реализована конструкция ковша, рассмотренная на этапе разработки прототипа. Его тяжёлые двустворчатые двери лучше подходят для сокрушения рингроидов, чем его аналог, и, к сожалению, хуже для работы с хрупким оборудованием, для которого корабль предназначен. \n\nВвиду уникальной конфигурации, функция помощи при вращении автопилота на этом устройстве недоступна.",
+			"string": "207-SNAP — это версия OCP-209, в которой реализована конструкция ковша, рассмотренная на этапе разработки прототипа. Его тяжёлые двустворчатые двери лучше подходят для сокрушения рингроидов, чем его аналог, и, к сожалению, хуже для работы с хрупким оборудованием, для которого корабль предназначен.\n\nВвиду уникальной конфигурации, функция помощи при вращении автопилота на этом устройстве недоступна.",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SNAP_SPECS": {
-			"string": "Производитель: Obonto Microengineering \nВысокопрочные подвесы: 2 \nМалопрочные подвесы: 2 \nСтыковочные отсеки: 4 \nЭкипаж: 8 \nСухая масса: 184 500 кг\nОбем грузового отсека: 610 м^3 \nХранилище переработанной руды (общее): 50 000 кг",
+			"string": "Производитель: Obonto Microengineering\nВысокопрочные подвесы: 2\nМалопрочные подвесы: 2\nСтыковочные отсеки: 4\nЭкипаж: 8\nСухая масса: 184 500 кг\nОбем грузового отсека: 610 м^3\nХранилище переработанной руды (общее): 50 000 кг",
 			"version_hash": 0
 		},
 		"SHIP_COTHON_LUX": {
@@ -2588,11 +2620,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_COTHON_LUX_DESC": {
-			"string": "Этот неофициальный «модернизированный» вариант Cothon-213 Triplet отличается дополнительным «отсеком для экипажа» (спасательной капсулой), дополнительной парой поступательных двигателей и рядом «премиальных» особенностей, таких как совмещенный салон и кают-компания, обитые дышащей тканью сиденья и функционирующий санузел. Два отсека соединяются друг с другом стыковочными узлами у основания и крепятся к раме стандартными быстроразъемными соединениями для аварийного отсоединения. XL означает «Extra Love» (дополнительная любовь). \n\nSin Space Engineering не предоставляет никаких гарантий, явных или подразумеваемых.",
+			"string": "Этот неофициальный «модернизированный» вариант Cothon-213 Triplet отличается дополнительным «отсеком для экипажа» (спасательной капсулой), дополнительной парой поступательных двигателей и рядом «премиальных» особенностей, таких как совмещенный салон и кают-компания, обитые дышащей тканью сиденья и функционирующий санузел. Два отсека соединяются друг с другом стыковочными узлами у основания и крепятся к раме стандартными быстроразъемными соединениями для аварийного отсоединения. XL означает «Extra Love» (дополнительная любовь).\n\nSin Space Engineering не предоставляет никаких гарантий, явных или подразумеваемых.",
 			"version_hash": 0
 		},
 		"SHIP_COTHON_LUX_SPECS": {
-			"string": "Производитель: Sin Space Engineering / Conlido RVM \nМалопрочные подвесы: 4 \nЭкипаж: 6 \nСухая масса: 77 250 кг \nОбем грузового отсека: 260 м3 \nХранилище переработанной руды (на каждый тип): 25 000 кг",
+			"string": "Производитель: Sin Space Engineering / Conlido RVM\nМалопрочные подвесы: 4\nЭкипаж: 6\nСухая масса: 77 250 кг\nОбем грузового отсека: 260 м3\nХранилище переработанной руды (на каждый тип): 25 000 кг",
 			"version_hash": 0
 		},
 		"SHIP_MADCERF_CIV": {
@@ -2604,7 +2636,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_MADCERF_CIV_SPECS": {
-			"string": "Производитель: Machines Astro-Dynamiques / Obonto Microengineering \nВысокопрочные подвесы: 1 \nМалопрочные подвесы: 2 \nУзлы подвески турелей: 2 \nПодвесы для дронов: 2 \nСтыковочные отсеки: 2 \nЭкипаж: 6 \nСухая масса: 195 000 кг \nОбем грузового отсека: 1200 м^3 \nХранилище переработанной руды (на каждый тип): 45 000 кг",
+			"string": "Производитель: Machines Astro-Dynamiques / Obonto Microengineering\nВысокопрочные подвесы: 1\nМалопрочные подвесы: 2\nУзлы подвески турелей: 2\nПодвесы для дронов: 2\nСтыковочные отсеки: 2\nЭкипаж: 6\nСухая масса: 195 000 кг\nОбем грузового отсека: 1200 м^3\nХранилище переработанной руды (на каждый тип): 45 000 кг",
 			"version_hash": 0
 		},
 		"SHIP_MADCERF_DESC": {
@@ -2616,11 +2648,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OBERON_DESC": {
-			"string": "Оберон MLP-60 — любопытное судно, созданное United Machine Cults. Изначально автономный корабль, запускаемый электромагнитными рельсовыми пушками для орбитальных гонок, он был вытеснен более поздними аппаратами с термоядерным двигателем, но энтузиасты быстро скупили оставшиеся экземпляры, и в конце концов корабль добрался до колец. Шесть поясных радиаторов, по три с каждого борта, охлаждают его высокопроизводительный реактор и частично защищают открытые топливные баки, хотя они вряд ли нужны из-за смехотворного количества поступательных двигателей. \n\nДля обеспечения соответствия судна условиям эксплуатации в пределах колец были проведены многочисленные модификации: магнитные контакты были искусно переоборудованы в два высокопрочных узла подвески, интерфейсная инфраструктура была встроена в небольшой грузовой отсек в носовой части для размещения установок по переработке минерального сырья (едва ли, поскольку на борту для их размещения отведено мало места), а роскошный спасательный модуль HAL-9001 служит комфортабельной кабиной и отсеком для экипажа.",
+			"string": "Оберон MLP-60 — любопытное судно, созданное United Machine Cults. Изначально автономный корабль, запускаемый электромагнитными рельсовыми пушками для орбитальных гонок, он был вытеснен более поздними аппаратами с термоядерным двигателем, но энтузиасты быстро скупили оставшиеся экземпляры, и в конце концов корабль добрался до колец. Шесть поясных радиаторов, по три с каждого борта, охлаждают его высокопроизводительный реактор и частично защищают открытые топливные баки, хотя они вряд ли нужны из-за смехотворного количества поступательных двигателей.\n\nДля обеспечения соответствия судна условиям эксплуатации в пределах колец были проведены многочисленные модификации: магнитные контакты были искусно переоборудованы в два высокопрочных узла подвески, интерфейсная инфраструктура была встроена в небольшой грузовой отсек в носовой части для размещения установок по переработке минерального сырья (едва ли, поскольку на борту для их размещения отведено мало места), а роскошный спасательный модуль HAL-9001 служит комфортабельной кабиной и отсеком для экипажа.",
 			"version_hash": 0
 		},
 		"SHIP_OBERON_SPECS": {
-			"string": "Производитель: United Machine Cults / Изготовлено по индивидуальному заказу \nВысокопрочные подвесы: 2 \nПодвесы для дронов: 1 \nЭкипаж: 4 \nСухая масса: 26 400 кг \nОбем грузового отсека: 50 м3 \nХранилище переработанной руды (общее): 12 000 кг",
+			"string": "Производитель: United Machine Cults / Изготовлено по индивидуальному заказу\nВысокопрочные подвесы: 2\nПодвесы для дронов: 1\nЭкипаж: 4\nСухая масса: 26 400 кг\nОбем грузового отсека: 50 м3\nХранилище переработанной руды (общее): 12 000 кг",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_OBERON": {
@@ -2632,11 +2664,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TRTL_RAM_DESC": {
-			"string": "Вариант модификации KX37 от \"Ringa Aftermarket Modification\", обычно называемый просто \"Ram\", — это модификация, которая приобрела популярность в 2269 году после её распространения пользователем RingChan под ником BLKCandy. В этой модификации ёмкость для хранения минералов несколько снижена ради установки силовых и питающих шин для двух точек подвески дронов в хвостовой части корпуса, стационарные крепления двигателей заменены на карданные, а блистеры RCS переработаны для повышения мобильности. \n\nЕго наиболее заметной особенностью является дробилка типа Prospector, приобретённая непосредственно на рынке вторсырья. Её установка лишь незначительно снижает комфорт экипажа, поскольку она значительно шумит во время работы и немного уменьшает площадь зоны отдыха.",
+			"string": "Вариант модификации KX37 от \"Ringa Aftermarket Modification\", обычно называемый просто \"Ram\", — это модификация, которая приобрела популярность в 2269 году после её распространения пользователем RingChan под ником BLKCandy. В этой модификации ёмкость для хранения минералов несколько снижена ради установки силовых и питающих шин для двух точек подвески дронов в хвостовой части корпуса, стационарные крепления двигателей заменены на карданные, а блистеры RCS переработаны для повышения мобильности.\n\nЕго наиболее заметной особенностью является дробилка типа Prospector, приобретённая непосредственно на рынке вторсырья. Её установка лишь незначительно снижает комфорт экипажа, поскольку она значительно шумит во время работы и немного уменьшает площадь зоны отдыха.",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_RAM_SPECS": {
-			"string": "Производитель: «Rusatom-Antonoff» / Изготовлено по индивидуальному заказу \nВысокопрочные подвесы: 1 \nМалопрочные подвесы: 2 \nПодвесы для дронов: 2 \nЭкипаж: 4 \nСухая масса: 42 920 кг \nОбем грузового отсека: 110 м^3 \nХранилище переработанной руды (общее): 40 000 кг \nЗащита от ЭМИ: 100 МВт",
+			"string": "Производитель: «Rusatom-Antonoff» / Изготовлено по индивидуальному заказу\nВысокопрочные подвесы: 1\nМалопрочные подвесы: 2\nПодвесы для дронов: 2\nЭкипаж: 4\nСухая масса: 42 920 кг\nОбем грузового отсека: 110 м^3\nХранилище переработанной руды (общее): 40 000 кг\nЗащита от ЭМИ: 100 МВт",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_TNTRL_FORT": {
@@ -2648,11 +2680,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_ATLAS_WASP_DESC": {
-			"string": "Автоматизированные тактические разведчики класса «Оса» производства Nakamura Dynamics, выпущенные в середине 2200-х годов, используют [УДАЛЕНО] в качестве источника энергии и [УДАЛЕНО], вырабатывая постоянную [УДАЛЕНО] мегаватт электроэнергии, пока [УДАЛЕНО] корабля [УДАЛЕНО]. Сетка Фарадея изолирует большую часть корабля, защищая его от статических разрядов в плотных космических условиях и обеспечивая удобный вектор рассеивания заряда для [УДАЛЕНО]. \n\nРазве это не весело? Эта версия, эксклюзивно предоставленная вам верфями Sin Space Engineering, полностью рассекречена, выведена из эксплуатации и, вероятно, нелегальна, с рядом приятных преимуществ, таких как высокопроизводительное реактивное колесо, «корпус реактора», из которого вырвали что-то отредактированное (именно так оно и было, когда мы его получили), и, вероятно, функциональный грузовой отсек, увенчанный переоборудованной спасательной капсулой Conlido Classic™ для удовольствия. \n\nГарантия? Чёрт возьми, нет. Летай на этом чёртовом корабле, ринга. А если кто-нибудь спросит, где вы эту штуку взяли, позвоните нам и отправьте свои логи, чтобы получить скидку 25% на следующую покупку.",
+			"string": "Автоматизированные тактические разведчики класса «Оса» производства Nakamura Dynamics, выпущенные в середине 2200-х годов, используют [УДАЛЕНО] в качестве источника энергии и [УДАЛЕНО], вырабатывая постоянную [УДАЛЕНО] мегаватт электроэнергии, пока [УДАЛЕНО] корабля [УДАЛЕНО]. Сетка Фарадея изолирует большую часть корабля, защищая его от статических разрядов в плотных космических условиях и обеспечивая удобный вектор рассеивания заряда для [УДАЛЕНО].\n\nРазве это не весело? Эта версия, эксклюзивно предоставленная вам верфями Sin Space Engineering, полностью рассекречена, выведена из эксплуатации и, вероятно, нелегальна, с рядом приятных преимуществ, таких как высокопроизводительное реактивное колесо, «корпус реактора», из которого вырвали что-то отредактированное (именно так оно и было, когда мы его получили), и, вероятно, функциональный грузовой отсек, увенчанный переоборудованной спасательной капсулой Conlido Classic™ для удовольствия.\n\nГарантия? Чёрт возьми, нет. Летай на этом чёртовом корабле, ринга. А если кто-нибудь спросит, где вы эту штуку взяли, позвоните нам и отправьте свои логи, чтобы получить скидку 25% на следующую покупку.",
 			"version_hash": 0
 		},
 		"SHIP_ATLAS_WASP_SPECS": {
-			"string": "Производитель: Sin Space Engineering / Nakamura Dynamics \nМалопрочные подвесы: 2 \nУгол наклона двигателя: 36 градусов \nЭкипаж: 3 \nСухая масса: 8250 кг \nОбем грузового отсека: 40 м3 \nХранилище переработанной руды (на каждый тип): 500 кг \nЗащита от ЭМИ: 320 МВт",
+			"string": "Производитель: Sin Space Engineering / Nakamura Dynamics\nМалопрочные подвесы: 2\nУгол наклона двигателя: 36 градусов\nЭкипаж: 3\nСухая масса: 8250 кг\nОбем грузового отсека: 40 м3\nХранилище переработанной руды (на каждый тип): 500 кг\nЗащита от ЭМИ: 320 МВт",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_JURYRIG": {
@@ -2672,7 +2704,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_PROSPECTOR_PIGEON_SPECS": {
-			"string": "Производитель: Mitsudaya-Starbus / Conlido RVM \nВысокопрочные подвесы: 1 \nМалопрочные подвесы: 2 \nПодвесы для дронов: 2 \nЭкипаж: 6 \nСухая масса: 42 300 кг \nОбем грузового отсека: 70 м^3 \nХранилище переработанной руды (на каждый тип): 14 000 кг",
+			"string": "Производитель: Mitsudaya-Starbus / Conlido RVM\nВысокопрочные подвесы: 1\nМалопрочные подвесы: 2\nПодвесы для дронов: 2\nЭкипаж: 6\nСухая масса: 42 300 кг\nОбем грузового отсека: 70 м^3\nХранилище переработанной руды (на каждый тип): 14 000 кг",
 			"version_hash": 0
 		},
 		"SHIP_AT225_STUB": {
@@ -2684,7 +2716,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_AT225_STUB_SPECS": {
-			"string": "Производитель: Antonoff-Titan Heavy Industries \nМалопрочные подвесы: 2 \nПодвесы для дронов: 2 \nСтыковочные отсеки: 4 \nЭкипаж: 12 \nСухая масса: 160 000 кг \nОбем грузового отсека: 280 м3 \nХранилище переработанной руды (на каждый тип): 5000 кг",
+			"string": "Производитель: Antonoff-Titan Heavy Industries\nМалопрочные подвесы: 2\nПодвесы для дронов: 2\nСтыковочные отсеки: 4\nЭкипаж: 12\nСухая масса: 160 000 кг\nОбем грузового отсека: 280 м3\nХранилище переработанной руды (на каждый тип): 5000 кг",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_OCP": {
@@ -2692,15 +2724,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TRTL_OCP_DESC": {
-			"string": "«О боже, что это?» — воскликнули они. «Это не прокатит», — сказали они. «Перестаньте нам звонить, иначе мы подадим иск», — хором сказали Антонофф и Обонто. Именно в этом хоре нытья и криков мы создали чудо под названием OK720 TNTRL. \n\nДве запасные половинки отсека из остатков Obonto и рассечённый корпус K37 объединились, чтобы создать этот шедевр, изначально «шутку», опубликованную на форуме RingChan /dreamship/ пользователем snownukitro. Благодаря поистине огромному грузовому отсеку и крепёжным элементам для УПМ и аксессуаров стандарта OCP, четырём узлам подвески оборудования с низким уровнем нагрузки и невероятно малой массе для такого объёма грузового отсека, этот монстр идеально подходит для кольцевой добычи полезных ископаемых — при условии, что он ни во что не будет врезаться. \n\nДействует ограниченная гарантия. Мы не заменим его, если вы застрянете в ограниченном пространстве, но продадим вам сменные панели.",
+			"string": "«О боже, что это?» — воскликнули они. «Это не прокатит», — сказали они. «Перестаньте нам звонить, иначе мы подадим иск», — хором сказали Антонофф и Обонто. Именно в этом хоре нытья и криков мы создали чудо под названием OK720 TNTRL.\n\nДве запасные половинки отсека из остатков Obonto и рассечённый корпус K37 объединились, чтобы создать этот шедевр, изначально «шутку», опубликованную на форуме RingChan /dreamship/ пользователем snownukitro. Благодаря поистине огромному грузовому отсеку и крепёжным элементам для УПМ и аксессуаров стандарта OCP, четырём узлам подвески оборудования с низким уровнем нагрузки и невероятно малой массе для такого объёма грузового отсека, этот монстр идеально подходит для кольцевой добычи полезных ископаемых — при условии, что он ни во что не будет врезаться.\n\nДействует ограниченная гарантия. Мы не заменим его, если вы застрянете в ограниченном пространстве, но продадим вам сменные панели.",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_OCP_SPECS": {
-			"string": "Производитель: Rusatom-Antonoff / Obonto Microengineering / Sin Space Engineering \nМалопрочные подвесы: 4 \nЭкипаж: 4 \nСухая масса: 86 600 кг \nОбем грузового отсека: 720 м³ \nХранилище переработанной руды (на каждый тип): 5000 кг",
+			"string": "Производитель: Rusatom-Antonoff / Obonto Microengineering / Sin Space Engineering\nМалопрочные подвесы: 4\nЭкипаж: 4\nСухая масса: 86 600 кг\nОбем грузового отсека: 720 м³\nХранилище переработанной руды (на каждый тип): 5000 кг",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SPECS": {
-			"string": "Производитель: Obonto Microengineering \nВысокопрочные подвесы: 2 \nМалопрочные подвесы: 2 \\Стыковочных отсеки: 4 \nЭкипаж: 8 \nСухая масса: 184 500 кг \nОбем грузового отсека: 610 м³ \nХранилище переработанной руды (общее): 50 000 кг",
+			"string": "Производитель: Obonto Microengineering\nВысокопрочные подвесы: 2\nМалопрочные подвесы: 2 \\Стыковочных отсеки: 4\nЭкипаж: 8\nСухая масса: 184 500 кг\nОбем грузового отсека: 610 м³\nХранилище переработанной руды (общее): 50 000 кг",
 			"version_hash": 0
 		},
 		"SLOT_TURRET_LEFT": {
@@ -2720,7 +2752,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"IOE_MOD_DESCRIPTION": {
-			"string": "Этот порт мода Industries of Enceladus направлен на обеспечение полной совместимости с контентом IoE и другими модами на оборудование. \n\nСовместимость с сохранениями, созданными с использованием оригинального IoE, пока не поддерживается.",
+			"string": "Этот порт мода Industries of Enceladus направлен на обеспечение полной совместимости с контентом IoE и другими модами на оборудование.\n\nСовместимость с сохранениями, созданными с использованием оригинального IoE, пока не поддерживается.",
 			"version_hash": 0
 		},
 		"IOE_MOD_BRIEF": {
@@ -2740,7 +2772,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_FUEL_1000000_SPECS": {
-			"string": "Вместимость: 1 000 000 кг \nТип рабочего тела: Для тепловых ракет",
+			"string": "Вместимость: 1 000 000 кг\nТип рабочего тела: Для тепловых ракет",
 			"version_hash": 0
 		},
 		"SYSTEM_FUEL_2000000": {
@@ -2752,7 +2784,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_FUEL_2000000_SPECS": {
-			"string": "Вместимость: 2 000 000 кг \nТип рабочего тела: Для тепловых ракет",
+			"string": "Вместимость: 2 000 000 кг\nТип рабочего тела: Для тепловых ракет",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PIN150": {
@@ -2760,11 +2792,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PIN150_DESC": {
-			"string": "Двигатель Rasamama Material Solutions Pin-C50 — это уникальная твердотельная система, использующая импульсную индукцию для ускорения и направления водородной плазмы без необходимости использования каких-либо механических компонентов, что значительно снижает риск повреждений, характерный для традиционных двигателей. Однако они испытывают повышенные нагрузки при ускорении и выходят из строя при значительно меньших ускорениях, чем обычные двигатели. \n\nНесмотря на невероятную износостойкость, установка мощных плазменных трубопроводов и поддерживающей энергетической инфраструктуры, а также непосредственное встраивание двигателей в корпус судна требуют привлечения специалистов, что может быть нелегко.",
+			"string": "Двигатель Rasamama Material Solutions Pin-C50 — это уникальная твердотельная система, использующая импульсную индукцию для ускорения и направления водородной плазмы без необходимости использования каких-либо механических компонентов, что значительно снижает риск повреждений, характерный для традиционных двигателей. Однако они испытывают повышенные нагрузки при ускорении и выходят из строя при значительно меньших ускорениях, чем обычные двигатели.\n\nНесмотря на невероятную износостойкость, установка мощных плазменных трубопроводов и поддерживающей энергетической инфраструктуры, а также непосредственное встраивание двигателей в корпус судна требуют привлечения специалистов, что может быть нелегко.",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PIN150_SPECS": {
-			"string": "Тяга: 150 кН \nСкорость истечения: 90 км/с \nРасход рабочего тела: 1,6 кг/с \nЭнергопотребление: 90 МВт \nПотребление тепла: 6,8 ГВт \nРежим работы: Виртуально изменяемая тяга \nУгол поворота: 36 градусов \nРабочее тело: Водородная плазма \nМасса: 185 кг (на каждый двигатель) \nПроизводитель: Rasamama Material Solutions",
+			"string": "Тяга: 150 кН\nСкорость истечения: 90 км/с\nРасход рабочего тела: 1,6 кг/с\nЭнергопотребление: 90 МВт\nПотребление тепла: 6,8 ГВт\nРежим работы: Виртуально изменяемая тяга\nУгол поворота: 36 градусов\nРабочее тело: Водородная плазма\nМасса: 185 кг (на каждый двигатель)\nПроизводитель: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_BLAST": {
@@ -2776,7 +2808,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_BLAST_SPECS": {
-			"string": "Тяга: 450 кН \nСкорость истечения: 22 км/с \nРасход рабочего тела: 20,5 кг/с \nЭнергопотребление: 72 МВт \nПотребление тепла: 5,0 ГВт \nРежим работы: Изменяемая тяга \nТопливо: Кислородо-водородная плазма \nМасса: 145 кг (на каждый двигатель) \nПроизводитель: Electro Ride Systems",
+			"string": "Тяга: 450 кН\nСкорость истечения: 22 км/с\nРасход рабочего тела: 20,5 кг/с\nЭнергопотребление: 72 МВт\nПотребление тепла: 5,0 ГВт\nРежим работы: Изменяемая тяга\nТопливо: Кислородо-водородная плазма\nМасса: 145 кг (на каждый двигатель)\nПроизводитель: Electro Ride Systems",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PNTRM": {
@@ -2784,11 +2816,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PNTRM_DESC": {
-			"string": "Выдающийся успех двигателя PNTR показал Nakamura Dynamics, что давнюю проблему хрупких шарнирных креплений можно полностью обойти с помощью твердотельной технологии управления вектором тяги, и компания быстро приступила к эффективному уменьшению масштаба системы для использования в двигателях RCS. \n\nНесмотря на низкую скорость истечения, характерную для чистого ядерного ракетного двигателя (NTR), импульсный ядерный тепловой ракетный двигатель (Micro) компенсирует это самым большим эффективным диапазоном отклонения вектора тяги среди всех представленных на рынке двигателей. Низкие эксплуатационные расходы и быстрый прогрев делают его идеальным для более тяжёлых кораблей с ограниченной компоновкой двигателей с ЭПР.",
+			"string": "Выдающийся успех двигателя PNTR показал Nakamura Dynamics, что давнюю проблему хрупких шарнирных креплений можно полностью обойти с помощью твердотельной технологии управления вектором тяги, и компания быстро приступила к эффективному уменьшению масштаба системы для использования в двигателях RCS.\n\nНесмотря на низкую скорость истечения, характерную для чистого ядерного ракетного двигателя (NTR), импульсный ядерный тепловой ракетный двигатель (Micro) компенсирует это самым большим эффективным диапазоном отклонения вектора тяги среди всех представленных на рынке двигателей. Низкие эксплуатационные расходы и быстрый прогрев делают его идеальным для более тяжёлых кораблей с ограниченной компоновкой двигателей с ЭПР.",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PNTRM_SPECS": {
-			"string": "Тяга: 450 кН \nСкорость истечения: 5 км/с \nРасход рабочего тела: 90,0 кг/с \nЭнергопотребление: 40 МВт \nПотребление тепла: 1,8 ГВт \nРежим работы: Импульсная тяга \nУгол поворота: 60 градусов \nТопливо: Кислородо-водородная плазма \nМасса: 25 кг (на каждый двигатель) \nПроизводитель: Nakamura Dynamics",
+			"string": "Тяга: 450 кН\nСкорость истечения: 5 км/с\nРасход рабочего тела: 90,0 кг/с\nЭнергопотребление: 40 МВт\nПотребление тепла: 1,8 ГВт\nРежим работы: Импульсная тяга\nУгол поворота: 60 градусов\nТопливо: Кислородо-водородная плазма\nМасса: 25 кг (на каждый двигатель)\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY": {
@@ -2796,11 +2828,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_DESC": {
-			"string": "В ходе совместной работы над проектом KTA24 Rusatom-Antonoff быстро выявил недостатки AR-1500 Triskellion-Armstrong. Это медленное и хрупкое устройство, использование которого в качестве инструмента для добычи руды быстро приводит к износу его прецизионных сервоприводов и тщательно спроектированного стыковочного адаптера. ORD — это ответ на эти недостатки. \n\nХотя этот аппарат особенно тяжёлый и энергоёмкий из-за громоздкой опорной конструкции, его износостойкие двигатели и подшипники представляют собой жизнеспособную и надёжную альтернативу аналогу.",
+			"string": "В ходе совместной работы над проектом KTA24 Rusatom-Antonoff быстро выявил недостатки AR-1500 Triskellion-Armstrong. Это медленное и хрупкое устройство, использование которого в качестве инструмента для добычи руды быстро приводит к износу его прецизионных сервоприводов и тщательно спроектированного стыковочного адаптера. ORD — это ответ на эти недостатки.\n\nХотя этот аппарат особенно тяжёлый и энергоёмкий из-за громоздкой опорной конструкции, его износостойкие двигатели и подшипники представляют собой жизнеспособную и надёжную альтернативу аналогу.",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_SPECS": {
-			"string": "Нагрузка на манипулятор: 3200 кН \nДальность захвата: 40 м \nЭнергопотребление (пиковая): 220 МВт \nМесто установки: Только высокопрочный подвес \nМасса: 14 000 кг \nПроизводитель: «Rusatom-Antonoff»",
+			"string": "Нагрузка на манипулятор: 3200 кН\nДальность захвата: 40 м\nЭнергопотребление (пиковая): 220 МВт\nМесто установки: Только высокопрочный подвес\nМасса: 14 000 кг\nПроизводитель: «Rusatom-Antonoff»",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT": {
@@ -2808,11 +2840,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_DESC": {
-			"string": "Манипулятор образца Runasimi KRB-500 изначально разрабатывался для судов малобюджетных исследовательских организаций, но недавно нашёл новую нишу в горнодобывающей отрасли как удобная альтернатива системам нанодронов. \n\nПриводы манипулятора используют гидромуфты с тормозными дисками для имитации точности шаговых или серводвигателей. Это инновационное решение минимизирует расходы на обслуживание и общую массу. Кроме того, его захват можно намагнитить для фиксации на внешнем корпусе небольших ферромагнитных объектов, таких как корпуса дронов, но его удерживающей силы может быть недостаточно для более крупных судов. \n\nПримечание: пакеты для анализа и экспериментов приобретаются отдельно.",
+			"string": "Манипулятор образца Runasimi KRB-500 изначально разрабатывался для судов малобюджетных исследовательских организаций, но недавно нашёл новую нишу в горнодобывающей отрасли как удобная альтернатива системам нанодронов.\n\nПриводы манипулятора используют гидромуфты с тормозными дисками для имитации точности шаговых или серводвигателей. Это инновационное решение минимизирует расходы на обслуживание и общую массу. Кроме того, его захват можно намагнитить для фиксации на внешнем корпусе небольших ферромагнитных объектов, таких как корпуса дронов, но его удерживающей силы может быть недостаточно для более крупных судов.\n\nПримечание: пакеты для анализа и экспериментов приобретаются отдельно.",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_SPECS": {
-			"string": "Нагрузка на манипулятор: 500 кН \nДальность захвата: 35 м \nЭнергопотребление (пиковая): 60 МВт \nМасса: 2050 кг \nПроизводитель: Runasimi Inc.",
+			"string": "Нагрузка на манипулятор: 500 кН\nДальность захвата: 35 м\nЭнергопотребление (пиковая): 60 МВт\nМасса: 2050 кг\nПроизводитель: Runasimi Inc.",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_LONG": {
@@ -2832,11 +2864,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_NANI_DESC": {
-			"string": "Этот до смешного непрактичный и совершенно отвратительный основной двигатель — закономерный итог множества ночей, проведённых за пьянством и размышлениями о смысле жизни. Придя к выводу, что смысла нет, команда Sin Space Engineering собралась с мыслями и создала эту штуку. \n\nДисклеймер: Omaewamou-Shindeiru считает это действительно забавным и полностью одобряет использование NANI в качестве основного двигателя. Может привести к аннулированию гарантии на судно. Использование в качестве основного фонаря на некоторых судах может повредить реактор. Веселитесь!",
+			"string": "Этот до смешного непрактичный и совершенно отвратительный основной двигатель — закономерный итог множества ночей, проведённых за пьянством и размышлениями о смысле жизни. Придя к выводу, что смысла нет, команда Sin Space Engineering собралась с мыслями и создала эту штуку.\n\nДисклеймер: Omaewamou-Shindeiru считает это действительно забавным и полностью одобряет использование NANI в качестве основного двигателя. Может привести к аннулированию гарантии на судно. Использование в качестве основного фонаря на некоторых судах может повредить реактор. Веселитесь!",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_NANI_SPECS": {
-			"string": "Тяга: 3450 кН \nСкорость истечения: 132 км/с \nРасход рабочего тела: 0,5 кг/с \nЭнергопотребление: 200 МВт \nПотребление тепла: 2 ГВт \nРабочее тело: Сверхкритическая жидкая урановая соль \nВремя горения: 1 минута (прибл.) \nМасса: 10 000 кг \nПроизводитель: Sin Space Engineering / Omaewamou-Shindeiru",
+			"string": "Тяга: 3450 кН\nСкорость истечения: 132 км/с\nРасход рабочего тела: 0,5 кг/с\nЭнергопотребление: 200 МВт\nПотребление тепла: 2 ГВт\nРабочее тело: Сверхкритическая жидкая урановая соль\nВремя горения: 1 минута (прибл.)\nМасса: 10 000 кг\nПроизводитель: Sin Space Engineering / Omaewamou-Shindeiru",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI": {
@@ -2844,11 +2876,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI_DESC": {
-			"string": "NTR600-II, также известный как «Джемини», представляет собой двухцилиндровый магнитоплазмодинамический двигатель, способный обеспечивать достойную тягу при высокой эффективности и надёжности. Двойная схема выхлопа в сочетании с базовой системой управления вектором тяги также обеспечивает дополнительный векторный потенциал, повышая потенциальную эффективность горелки. \n\nВнимание: обслуживание данного устройства должно выполняться только инженерами Mitsudaya-Starbus или лицензированными субподрядчиками. Страховые программы пока недоступны во внешней Солнечной системе.",
+			"string": "NTR600-II, также известный как «Джемини», представляет собой двухцилиндровый магнитоплазмодинамический двигатель, способный обеспечивать достойную тягу при высокой эффективности и надёжности. Двойная схема выхлопа в сочетании с базовой системой управления вектором тяги также обеспечивает дополнительный векторный потенциал, повышая потенциальную эффективность горелки.\n\nВнимание: обслуживание данного устройства должно выполняться только инженерами Mitsudaya-Starbus или лицензированными субподрядчиками. Страховые программы пока недоступны во внешней Солнечной системе.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI_SPECS": {
-			"string": "Тяга: 1200 кН \nСкорость истечения: 28 км/с \nРасход рабочего тела: 52 кг/с \nЭнергопотребление: 250 МВт \nПотребление тепла: 16,8 ГВт \nУгол поворота: 60 град \nСкорость поворота: 20 град/с \nРежим работы: Изменяемая тяга \nРабочее тело: Водородная плазма \nМасса: 4350 кг \nПроизводитель: Mitsudaya-Starbus",
+			"string": "Тяга: 1200 кН\nСкорость истечения: 28 км/с\nРасход рабочего тела: 52 кг/с\nЭнергопотребление: 250 МВт\nПотребление тепла: 16,8 ГВт\nУгол поворота: 60 град\nСкорость поворота: 20 град/с\nРежим работы: Изменяемая тяга\nРабочее тело: Водородная плазма\nМасса: 4350 кг\nПроизводитель: Mitsudaya-Starbus",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ": {
@@ -2856,11 +2888,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ_DESC": {
-			"string": "В существование этого «дввигателя» нет смысла сомневаться. Rusatom-Antonoff стремился конкурировать с другими многоконтурными установками, внедряя собственные, но разработка шла медленно, и к концу XXII века было испытано множество прототипов, которые потерпели неудачу, так и не найдя приемлемых решений. \n\nМифы о процессе его создания разнятся, но в целом предполагают, что ведущему конструктору проекта во сне явился призрак легендарного советского ракетчика Валентина Глушко. Он произнес одно слово: «Союз» и исчез, оставив у ног конструктора двигатель К44 с системой рулевого управления. \n\nПроизводство этих комбинированных установок продолжается и по сей день, и отчасти именно поэтому двигатель К44 до сих пор так популярен.",
+			"string": "В существование этого «дввигателя» нет смысла сомневаться. Rusatom-Antonoff стремился конкурировать с другими многоконтурными установками, внедряя собственные, но разработка шла медленно, и к концу XXII века было испытано множество прототипов, которые потерпели неудачу, так и не найдя приемлемых решений.\n\nМифы о процессе его создания разнятся, но в целом предполагают, что ведущему конструктору проекта во сне явился призрак легендарного советского ракетчика Валентина Глушко. Он произнес одно слово: «Союз» и исчез, оставив у ног конструктора двигатель К44 с системой рулевого управления.\n\nПроизводство этих комбинированных установок продолжается и по сей день, и отчасти именно поэтому двигатель К44 до сих пор так популярен.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ_SPECS": {
-			"string": "Тяга: 1600 кН \nСкорость истечения: 15 км/с \nРасход рабочего тела: 106,4 кг/с \nЭнергопотребление: 60 МВт \nПотребление тепла: 12,0 ГВт \nРежим работы: Импульсная тяга \nРабочее тело: Кислородно-водородная плазма \nМасса: 650 кг \nПроизводитель: Rusatom-Antonoff",
+			"string": "Тяга: 1600 кН\nСкорость истечения: 15 км/с\nРасход рабочего тела: 106,4 кг/с\nЭнергопотребление: 60 МВт\nПотребление тепла: 12,0 ГВт\nРежим работы: Импульсная тяга\nРабочее тело: Кислородно-водородная плазма\nМасса: 650 кг\nПроизводитель: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER": {
@@ -2872,7 +2904,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER_SPECS": {
-			"string": "Тяга: 1600 кН \nСкорость истечения: 12 км/с \nРасход рабочего тела: 133,2 кг/с \nЭнергопотребление: 100 МВт \nПотребление тепла: 14,4 ГВт \nУгол поворота: 25 градусов \nСкорость поворота: 360 градусов/с \nРежим работы: Импульсная тяга, в карданном подвесе \nРабочее тело: Кислородно-водородная плазма \nМасса: 950 кг \nПроизводитель: Изготовлено по индивидуальному заказу / Rusatom-Antonoff",
+			"string": "Тяга: 1600 кН\nСкорость истечения: 12 км/с\nРасход рабочего тела: 133,2 кг/с\nЭнергопотребление: 100 МВт\nПотребление тепла: 14,4 ГВт\nУгол поворота: 25 градусов\nСкорость поворота: 360 градусов/с\nРежим работы: Импульсная тяга, в карданном подвесе\nРабочее тело: Кислородно-водородная плазма\nМасса: 950 кг\nПроизводитель: Изготовлено по индивидуальному заказу / Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200": {
@@ -2880,11 +2912,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200_DESC": {
-			"string": "В двигателе Pin-M200 компании Rasamama Material Solutions реализована та же технология импульсной индукции, которая используется в твердотельных двигателях серии Pin-150 с системой RCS, но в большем масштабе. Масштабирование технологии, конечно, делает двигатель более хрупким, однако его надежность по-прежнему находится в пределах данных конкурентов. \n\nВысокая тепловая мощность расширенной технологии потребовала номинальной мощности сжигания значительно более 60 ГВт непосредственно от реактора. Учитывая, что он превосходит даже гоночные реакторы, было решено включить в систему микротермоядерный реактор для энергоснабжения. В отличие от аналогичных термоядерных горелок, этот реактор используется исключительно для выработки тепла, а не для создания тяги. Ограниченный запас термоядерного топлива ограничивает время сжигания примерно полутора часами.",
+			"string": "В двигателе Pin-M200 компании Rasamama Material Solutions реализована та же технология импульсной индукции, которая используется в твердотельных двигателях серии Pin-150 с системой RCS, но в большем масштабе. Масштабирование технологии, конечно, делает двигатель более хрупким, однако его надежность по-прежнему находится в пределах данных конкурентов.\n\nВысокая тепловая мощность расширенной технологии потребовала номинальной мощности сжигания значительно более 60 ГВт непосредственно от реактора. Учитывая, что он превосходит даже гоночные реакторы, было решено включить в систему микротермоядерный реактор для энергоснабжения. В отличие от аналогичных термоядерных горелок, этот реактор используется исключительно для выработки тепла, а не для создания тяги. Ограниченный запас термоядерного топлива ограничивает время сжигания примерно полутора часами.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200_SPECS": {
-			"string": "Тяга: 1200 кН \nСкорость истечения: 105 км/с \nРасход рабочего тела: 11,4 кг/с \nЭнергопотребление: 550 МВт \nУгол поворота: 40 градусов \nРежим работы: Изменяемая тяга \nРабочее тело: Водородная плазма / урановая соль \nВремя горения: 90 минут (прибл.) \nМасса: 11 350 кг \nПроизводитель: Rasamama Material Solutions",
+			"string": "Тяга: 1200 кН\nСкорость истечения: 105 км/с\nРасход рабочего тела: 11,4 кг/с\nЭнергопотребление: 550 МВт\nУгол поворота: 40 градусов\nРежим работы: Изменяемая тяга\nРабочее тело: Водородная плазма / урановая соль\nВремя горения: 90 минут (прибл.)\nМасса: 11 350 кг\nПроизводитель: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK": {
@@ -2892,11 +2924,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK_DESC": {
-			"string": "Двигатель направленного термоядерного синтеза от Nakamura Dynamics — один из самых мощных и самых ПЕРВЫХ термоядерных двигателей, представленных на рынке. Популяризация этого двигателя произошла благодаря скандально известной рекламе 2214 года, подкрепленной песней Vengaboys «Бум, бум, бум, бум». NDDFD использует мощные электромагниты для дробления нагретых ферромагнитных оболочек, содержащих дейтерий и тритий под давлением, а затем направляет образовавшуюся детонацию через сопло, напоминающее клетку. \n\nВ отличие от конкурента, NDDFD требует огромного и непрерывного источника энергии для поддержания движения, а его относительно крупные гранулы и специализированное оборудование подачи существенно ограничивают его запас топлива на малых судах.",
+			"string": "Двигатель направленного термоядерного синтеза от Nakamura Dynamics — один из самых мощных и самых ПЕРВЫХ термоядерных двигателей, представленных на рынке. Популяризация этого двигателя произошла благодаря скандально известной рекламе 2214 года, подкрепленной песней Vengaboys «Бум, бум, бум, бум». NDDFD использует мощные электромагниты для дробления нагретых ферромагнитных оболочек, содержащих дейтерий и тритий под давлением, а затем направляет образовавшуюся детонацию через сопло, напоминающее клетку.\n\nВ отличие от конкурента, NDDFD требует огромного и непрерывного источника энергии для поддержания движения, а его относительно крупные гранулы и специализированное оборудование подачи существенно ограничивают его запас топлива на малых судах.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK_SPECS": {
-			"string": "Тяга: 1800 кН \nСкорость истечения: 1850 км/с \nРасход рабочего тела: 1 кг/с \nЭнергопотребление: 445 МВт \nРежим работы: Импульсная тяга \nРабочее тело: Водородная плазма \nТермоядерное топливо: D-T \nВремя горения: 30 минут (прибл.) \nМасса: 4650 кг \nПроизводитель: Nakamura Dynamics",
+			"string": "Тяга: 1800 кН\nСкорость истечения: 1850 км/с\nРасход рабочего тела: 1 кг/с\nЭнергопотребление: 445 МВт\nРежим работы: Импульсная тяга\nРабочее тело: Водородная плазма\nТермоядерное топливо: D-T\nВремя горения: 30 минут (прибл.)\nМасса: 4650 кг\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN": {
@@ -2908,7 +2940,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN_SPECS": {
-			"string": "Тяга: 6900 кН \nСкорость истечения: 66 км/с \nРасход рабочего тела: 104,5 кг/с \nЭнергопотребление: 50 МВт \nРежим работы: Изменяемая тяга \nРабочее тело: Кислородно-водородная плазма \nМасса: 10 000 кг \nПроизводитель: Nakamura Dynamics",
+			"string": "Тяга: 6900 кН\nСкорость истечения: 66 км/с\nРасход рабочего тела: 104,5 кг/с\nЭнергопотребление: 50 МВт\nРежим работы: Изменяемая тяга\nРабочее тело: Кислородно-водородная плазма\nМасса: 10 000 кг\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PMS": {
@@ -2920,7 +2952,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PMS_SPECS": {
-			"string": "Тяга: 3000 кН \nСкорость истечения: 3 км/с \nРасход рабочего тела: 1000 кг/с \nЭнергопотребление: 20 МВт \nПотребление тепла: 4,5 ГВт \nРежим работы: Изменяемая тяга \nРабочее тело: Кислородно-водородная плазма \nМасса: 250 кг \nПроизводитель: Nakamura Dynamics",
+			"string": "Тяга: 3000 кН\nСкорость истечения: 3 км/с\nРасход рабочего тела: 1000 кг/с\nЭнергопотребление: 20 МВт\nПотребление тепла: 4,5 ГВт\nРежим работы: Изменяемая тяга\nРабочее тело: Кислородно-водородная плазма\nМасса: 250 кг\nПроизводитель: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"IOER_TRANSIT_TIP_1": {
@@ -2988,7 +3020,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_SPECS": {
-			"string": "Эффективная дистанция: 800 м \nЭнергопотребление: 120 МВт \nВыходная мощность: 90 МВт \nДлина волны: 1 см \nМасса: 400 кг \nПроизводитель: Rusatom-Antonoff",
+			"string": "Эффективная дистанция: 800 м\nЭнергопотребление: 120 МВт\nВыходная мощность: 90 МВт\nДлина волны: 1 см\nМасса: 400 кг\nПроизводитель: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT": {
@@ -2996,11 +3028,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT_DESC": {
-			"string": "Эта версия НМВ пушки Rusatom-Antonoff установлена ​​на корпусе турели NDPT Nakamura Dynamics. Она обладает аналогичными характеристиками управляемости и настраиваемыми параметрами конфигурации, как и линейка рельсовых пушек 42xx для точечной обороны, хотя её карданный привод пришлось понизить для надлежащего управления тяжёлой кабельной системой питания. \n\nНМВ турель может автоматически захватывать и сопровождать цели, но, в отличие от рельсотрона, не требует ручного управления для стрельбы.",
+			"string": "Эта версия НМВ пушки Rusatom-Antonoff установлена ​​на корпусе турели NDPT Nakamura Dynamics. Она обладает аналогичными характеристиками управляемости и настраиваемыми параметрами конфигурации, как и линейка рельсовых пушек 42xx для точечной обороны, хотя её карданный привод пришлось понизить для надлежащего управления тяжёлой кабельной системой питания.\n\nНМВ турель может автоматически захватывать и сопровождать цели, но, в отличие от рельсотрона, не требует ручного управления для стрельбы.",
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT_SPECS": {
-			"string": "Эффективная дальность: 2000 м \n ИИ наведения: Класс 1 \nЭнергопотребление: 120 МВт \nВыходная мощность: 90 МВт \nДлина волны: 1 см \nМасса: 3000 кг \nПроизводитель: Rusatom",
+			"string": "Эффективная дальность: 2000 м\n ИИ наведения: Класс 1\nЭнергопотребление: 120 МВт\nВыходная мощность: 90 МВт\nДлина волны: 1 см\nМасса: 3000 кг\nПроизводитель: Rusatom",
 			"version_hash": 0
 		},
 		"SYSTEM_PDTL": {
@@ -3012,11 +3044,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_PDTL_DESC": {
-			"string": "Небольшой лазер, закреплённый на основании башни, обеспечивает широкий охват с точки крепления. Низкая мощность лазера приводит к увеличению нагрузки на разрушение камней, однако снижает наносимый целям урон. Он стреляет автоматически, поэтому пользователям рекомендуется контролировать работу систем опознавания «свой-чужой» (IFF) для предотвращения нежелательных столкновений. \n\nАППАРАТНОЕ ОБЕСПЕЧЕНИЕ ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ», БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ, ЯВНЫХ ИЛИ ПОДРАЗУМЕВАЕМЫХ. ПОЛЬЗОВАТЕЛЬ НЕСЁТ ВСЮ ОТВЕТСТВЕННОСТЬ ПРИ ИСПОЛЬЗОВАНИИ ДАННОГО ОБОРУДОВАНИЯ.",
+			"string": "Небольшой лазер, закреплённый на основании башни, обеспечивает широкий охват с точки крепления. Низкая мощность лазера приводит к увеличению нагрузки на разрушение камней, однако снижает наносимый целям урон. Он стреляет автоматически, поэтому пользователям рекомендуется контролировать работу систем опознавания «свой-чужой» (IFF) для предотвращения нежелательных столкновений.\n\nАППАРАТНОЕ ОБЕСПЕЧЕНИЕ ПРЕДОСТАВЛЯЕТСЯ «КАК ЕСТЬ», БЕЗ КАКИХ-ЛИБО ГАРАНТИЙ, ЯВНЫХ ИЛИ ПОДРАЗУМЕВАЕМЫХ. ПОЛЬЗОВАТЕЛЬ НЕСЁТ ВСЮ ОТВЕТСТВЕННОСТЬ ПРИ ИСПОЛЬЗОВАНИИ ДАННОГО ОБОРУДОВАНИЯ.",
 			"version_hash": 0
 		},
 		"SYSTEM_PDTL_SPECS": {
-			"string": "Эффективная дальность: 1000 м \nИИ наведения: Класс 1 \nЭнергопотребление (пиковая): 80 МВт \nМасса: 1500 кг \nПроизводитель: Nakamura Dynamics, Coherent Light",
+			"string": "Эффективная дальность: 1000 м\nИИ наведения: Класс 1\nЭнергопотребление (пиковая): 80 МВт\nМасса: 1500 кг\nПроизводитель: Nakamura Dynamics, Coherent Light",
 			"version_hash": 0
 		},
 		"POI_WRECKAGE_UNKNOWN": {
@@ -3086,15 +3118,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_FAB_DESC": {
-			"string": "Виготовлений на замовлення і повністю неліцензійний монстр від Sin Space Engineering, який став популярним серед шахтарів у 2260-х роках. Блок фабрикатора Voyager RSLS був вирваний і розміщений вище у вантажному відсіку, разом з невеликим об'ємом сховища мінералів, який замінив його спеціалізовані бункери для подачі. \n\nЧерез заміну шини живлення на розподільник нижчого класу слід очікувати помірних втрат енергоефективності порівняно зі стандартним блоком. \n\nЗастереження: Nakamura Dynamics не надає гарантії на цей пристрій і не визнає його частиною свого асортименту продукції, прямо чи опосередковано. Використання модифікованого обладнання може призвести до пошкоджень і становити несподівану небезпеку.",
+			"string": "Виготовлений на замовлення і повністю неліцензійний монстр від Sin Space Engineering, який став популярним серед шахтарів у 2260-х роках. Блок фабрикатора Voyager RSLS був вирваний і розміщений вище у вантажному відсіку, разом з невеликим об'ємом сховища мінералів, який замінив його спеціалізовані бункери для подачі.\n\nЧерез заміну шини живлення на розподільник нижчого класу слід очікувати помірних втрат енергоефективності порівняно зі стандартним блоком.\n\nЗастереження: Nakamura Dynamics не надає гарантії на цей пристрій і не визнає його частиною свого асортименту продукції, прямо чи опосередковано. Використання модифікованого обладнання може призвести до пошкоджень і становити несподівану небезпеку.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_FAB_SPECS": {
-			"string": "Енергоспоживання фабрикатора: 120 MW \nРецепти фабрикатора: Деталі дронів, Боєприпаси \nМісткість переробленого вантажу: 2 000 кг / мінерал (всього 12 000 кг) \nМісткість робочої маси: 6,000 кг \nКоефіцієнт швидкості обробки УПМ: 155% швидкості УПМ \nДодаткові витрати енергії УПМ на шматок: ~55% \nМаса: 5,000 кг \nВиробник: Sin Space Engineering / Nakamura-Obonto",
+			"string": "Енергоспоживання фабрикатора: 120 MW\nРецепти фабрикатора: Деталі дронів, Боєприпаси\nМісткість переробленого вантажу: 2 000 кг / мінерал (всього 12 000 кг)\nМісткість робочої маси: 6,000 кг\nКоефіцієнт швидкості обробки УПМ: 155% швидкості УПМ\nДодаткові витрати енергії УПМ на шматок: ~55%\nМаса: 5,000 кг\nВиробник: Sin Space Engineering / Nakamura-Obonto",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_FAB_MANUAL": {
-			"string": "Для правильного використання потрібна Установка Переробки Мінералів. \nПасивно збільшує об'єм переробленого вантажу на борту. \nПерероблена руда зберігається в окремих контейнерах, місткість яких обмежена типом мінералу. \nВиробляє кінетичні боєприпаси із співвідношення заліза та ванадію 9:1. \nВиробляє компоненти нанодронів із співвідношення заліза та платини 4:1. \nЗаймає місце у вантажному відсіку.",
+			"string": "Для правильного використання потрібна Установка Переробки Мінералів.\nПасивно збільшує об'єм переробленого вантажу на борту.\nПерероблена руда зберігається в окремих контейнерах, місткість яких обмежена типом мінералу.\nВиробляє кінетичні боєприпаси із співвідношення заліза та ванадію 9:1.\nВиробляє компоненти нанодронів із співвідношення заліза та платини 4:1.\nЗаймає місце у вантажному відсіку.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB": {
@@ -3102,11 +3134,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_DESC": {
-			"string": "Портативна виробнича лінія Rasamama Material Solutions - це справжнє диво автоматизації, що включає в себе два штучних інтелектів класу 1 (ARTEMIS і APOLLO), які контролюють роботу один одного в режимі суперництва. Її вражаюча швидкість виробництва повністю завдячує постійній ситуаційній оптимізації, а її великі вихідні бункери можуть бути підключені до внутрішніх магазинів суден як допоміжні одиниці зберігання витратних матеріалів. \n\nЗастереження: Технічні характеристики штучного інтелекту відповідають класу 1 відповідно до Лос-Анджелеської конвенції 2184 року. Ані ARTEMIS, ані APOLLO не призначені для того, щоб бути здатними до мислення або спілкування. Негайно повідомляйте про будь-яку ненормальну поведінку в ATLAS.",
+			"string": "Портативна виробнича лінія Rasamama Material Solutions - це справжнє диво автоматизації, що включає в себе два штучних інтелектів класу 1 (ARTEMIS і APOLLO), які контролюють роботу один одного в режимі суперництва. Її вражаюча швидкість виробництва повністю завдячує постійній ситуаційній оптимізації, а її великі вихідні бункери можуть бути підключені до внутрішніх магазинів суден як допоміжні одиниці зберігання витратних матеріалів.\n\nЗастереження: Технічні характеристики штучного інтелекту відповідають класу 1 відповідно до Лос-Анджелеської конвенції 2184 року. Ані ARTEMIS, ані APOLLO не призначені для того, щоб бути здатними до мислення або спілкування. Негайно повідомляйте про будь-яку ненормальну поведінку в ATLAS.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_SPECS": {
-			"string": "Енергоспоживання фабрикатора: 210 MW \nРецепти фабрикатора: Деталі дронів, Боєприпаси \nМісткість боєприпасів: 5,000 кг \nМісткість компонентів дронів: 5,000 кг \nМаса: 10,500 кг \nВиробник: Rasamama Material Solutions",
+			"string": "Енергоспоживання фабрикатора: 210 MW\nРецепти фабрикатора: Деталі дронів, Боєприпаси\nМісткість боєприпасів: 5,000 кг\nМісткість компонентів дронів: 5,000 кг\nМаса: 10,500 кг\nВиробник: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_FURN": {
@@ -3118,7 +3150,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_FURN_SPECS": {
-			"string": "Потужність переробки: 25 кг/c \nЕнергоспоживання: 25 MW / шматок \nЕфективність переробки мінералів: 60% \nЕфективність переробки рабочої маси: 40% \nМаса: 3,000 кг \nВиробник: Rusatom-Antonoff",
+			"string": "Потужність переробки: 25 кг/c\nЕнергоспоживання: 25 MW / шматок\nЕфективність переробки мінералів: 60%\nЕфективність переробки рабочої маси: 40%\nМаса: 3,000 кг\nВиробник: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_BULK": {
@@ -3130,7 +3162,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MPU_BULK_SPECS": {
-			"string": "Місткість переробленого вантажу: 10,000 кг / мінерал (всього 60,000 кг ) \nПотужність переробки: 40 кг/c \nЕнергоспоживання: 100 MW / шматок \nЕфективність переробки мінералів: 70% \nЕфективність переробки рабочої маси: 20% \nМаса: 8,000 кг \nВиробник: Titan Heavy Industries",
+			"string": "Місткість переробленого вантажу: 10,000 кг / мінерал (всього 60,000 кг )\nПотужність переробки: 40 кг/c\nЕнергоспоживання: 100 MW / шматок\nЕфективність переробки мінералів: 70%\nЕфективність переробки рабочої маси: 20%\nМаса: 8,000 кг\nВиробник: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30": {
@@ -3138,11 +3170,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30_DESC": {
-			"string": "Rasamama Material Solutions RP-25 - це низькопрофільний попередній переробник руди, призначений виключно для розтоплення льоду з мінеральних шматків у вантажному відсіку судна і не більше того. Установка підключається до лінії скида турбіни реактора для отримання теплової енергії і потребує дуже мало електричної енергії для роботи. \n\nВідновлення рабочої маси відбувається шляхом проходження технологічних вихлопів через конденсаторно-радіаторну панель, змонтовану на корпусі судна. Rasamama MS рекомендує проводити щомісячні тести на прохідність з подальшою продувкою гарячим газом для запобігання утворенню відкладень.",
+			"string": "Rasamama Material Solutions RP-25 - це низькопрофільний попередній переробник руди, призначений виключно для розтоплення льоду з мінеральних шматків у вантажному відсіку судна і не більше того. Установка підключається до лінії скида турбіни реактора для отримання теплової енергії і потребує дуже мало електричної енергії для роботи.\n\nВідновлення рабочої маси відбувається шляхом проходження технологічних вихлопів через конденсаторно-радіаторну панель, змонтовану на корпусі судна. Rasamama MS рекомендує проводити щомісячні тести на прохідність з подальшою продувкою гарячим газом для запобігання утворенню відкладень.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30_SPECS": {
-			"string": "Швидкість плавлення льоду: 20 кг/c \nЕфективність переробки робочої маси: 45% \nЕнергоспоживання : 1,250 KW / шматок \nБонус ефективності переробки мінералів УПМ: x100% (без змін) \nЗміна швидкості переробки УПМ: -10 кг/с \nЗміна енергоспоживання УПМ: мінімальне зниження \nМаса: 750 кг \nВиробник: Rasamama Material Solutions",
+			"string": "Швидкість плавлення льоду: 20 кг/c\nЕфективність переробки робочої маси: 45%\nЕнергоспоживання : 1,250 KW / шматок\nБонус ефективності переробки мінералів УПМ: x100% (без змін)\nЗміна швидкості переробки УПМ: -10 кг/с\nЗміна енергоспоживання УПМ: мінімальне зниження\nМаса: 750 кг\nВиробник: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10": {
@@ -3150,11 +3182,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_DESC": {
-			"string": "Попередній переробник руди Big MT від Nakamura Dynamics використовує фундаментальні принципи своєї роботи на користь переробки шматків руди. Вільна пара у вантажному відсіку перегрівається масивним тороїдальним радіатором, швидко сублімуючи лід і попередньо нагріваючи отримані металеві частинки для більш ефективної обробки. \n\nХоча частина технологічної пари може бути використана як паливо, компактний конденсатор установки часто перевантажений через великий об'єм і високі температури. \n\nЗастереження: жоден Лоботоміт не постраждав при розробці цієї установки.",
+			"string": "Попередній переробник руди Big MT від Nakamura Dynamics використовує фундаментальні принципи своєї роботи на користь переробки шматків руди. Вільна пара у вантажному відсіку перегрівається масивним тороїдальним радіатором, швидко сублімуючи лід і попередньо нагріваючи отримані металеві частинки для більш ефективної обробки.\n\nХоча частина технологічної пари може бути використана як паливо, компактний конденсатор установки часто перевантажений через великий об'єм і високі температури.\n\nЗастереження: жоден Лоботоміт не постраждав при розробці цієї установки.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_SPECS": {
-			"string": "Швидкість плавлення льоду: 25 кг/c \nЕфективність переробки рабочої маси: 10% \nЕнергоспоживання : 125 KW / шматок \nБонус ефективності переробки мінералів УПМ: x115% \nШвидкість переробки УПМ: 90% від номінальної \nЕнергоспоживання УПМ: зниження на 10% \nМаса: 2,000 кг \nВиробник: Nakamura Dynamics",
+			"string": "Швидкість плавлення льоду: 25 кг/c\nЕфективність переробки рабочої маси: 10%\nЕнергоспоживання : 125 KW / шматок\nБонус ефективності переробки мінералів УПМ: x115%\nШвидкість переробки УПМ: 90% від номінальної\nЕнергоспоживання УПМ: зниження на 10%\nМаса: 2,000 кг\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20": {
@@ -3162,11 +3194,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_DESC": {
-			"string": "Одне з найкращих рішень для попередньої переробки руди на ринку, MPP-N1 забезпечує чудове підвищення ефективності та відновлення рабочої маси, за допомогою магнітогідродинамічної системи. \n\nУстановка використовує вихлопні гази реакторної установки як джерело тепла, випромінюючи його у трюм через купол у центрі. Електромагнітні котушки, що оточують купол, контролюють температуру за допомогою індуктивного нагріву. \n\nТехнологічна пара і мікроелементи уловлюються конденсатором з перегородкою. Для забезпечення максимальної ефективності рекомендується заміна конденсатора після 320 годин експлуатації.",
+			"string": "Одне з найкращих рішень для попередньої переробки руди на ринку, MPP-N1 забезпечує чудове підвищення ефективності та відновлення рабочої маси, за допомогою магнітогідродинамічної системи.\n\nУстановка використовує вихлопні гази реакторної установки як джерело тепла, випромінюючи його у трюм через купол у центрі. Електромагнітні котушки, що оточують купол, контролюють температуру за допомогою індуктивного нагріву.\n\nТехнологічна пара і мікроелементи уловлюються конденсатором з перегородкою. Для забезпечення максимальної ефективності рекомендується заміна конденсатора після 320 годин експлуатації.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_SPECS": {
-			"string": "Швидкість плавлення льоду: 40 кг/c \nЕфективність переробки рабочої маси: 20% \nЕнергоспоживання : 375 KW / шматок \nБонус ефективності переробки мінералів УПМ: x130% \nШвидкість переробки УПМ: 80% від номінальної \nЕнергоспоживання УПМ: зниження на 20% \nМаса: 6,500 кг \nВиробник: Rusatom-Antonoff",
+			"string": "Швидкість плавлення льоду: 40 кг/c\nЕфективність переробки рабочої маси: 20%\nЕнергоспоживання : 375 KW / шматок\nБонус ефективності переробки мінералів УПМ: x130%\nШвидкість переробки УПМ: 80% від номінальної\nЕнергоспоживання УПМ: зниження на 20%\nМаса: 6,500 кг\nВиробник: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_P15": {
@@ -3174,11 +3206,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_P15_DESC": {
-			"string": "RCC був випущений на ранніх етапах розвитку технологій модифікації трюмів, і, на відміну від більшості компаній того часу, фокусувався на здатності пропускати руду через процесор, а не на ефективності її виходу. Використовуючи постійне, але тонке напилення магнію, що запалюється лазерами процесора, вода випаровується штучним шляхом, скорочуючи час проходження шматка через процесор. Додаткове тепло від запалювання сприяє подальшому плавленню, проте екстремальна кількість домішок, що утворюються під час процесу, робить його непридатним для відновлення робочої маси. \n\nЗаправка порошковим магнієм доступна безкоштовно на Енцеладі Прайм.",
+			"string": "RCC був випущений на ранніх етапах розвитку технологій модифікації трюмів, і, на відміну від більшості компаній того часу, фокусувався на здатності пропускати руду через процесор, а не на ефективності її виходу. Використовуючи постійне, але тонке напилення магнію, що запалюється лазерами процесора, вода випаровується штучним шляхом, скорочуючи час проходження шматка через процесор. Додаткове тепло від запалювання сприяє подальшому плавленню, проте екстремальна кількість домішок, що утворюються під час процесу, робить його непридатним для відновлення робочої маси.\n\nЗаправка порошковим магнієм доступна безкоштовно на Енцеладі Прайм.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_P15_SPECS": {
-			"string": "Коефіцієнт швидкості обробки УПМ: 100% швидкості УПМ \nМодифікатор швидкості вторинної обробки УПМ: 15 кг/с \nДодаткові витрати енергії УПМ на шматок: мінімальні \nВитрати енергії навколишнього середовища на шматок: 150 кВт \nШвидкість плавлення навколишнього льоду: 5 кг/с \nМаса: 1,220 кг \nВиробник: Rusatom",
+			"string": "Коефіцієнт швидкості обробки УПМ: 100% швидкості УПМ\nМодифікатор швидкості вторинної обробки УПМ: 15 кг/с\nДодаткові витрати енергії УПМ на шматок: мінімальні\nВитрати енергії навколишнього середовища на шматок: 150 кВт\nШвидкість плавлення навколишнього льоду: 5 кг/с\nМаса: 1,220 кг\nВиробник: Rusatom",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M35": {
@@ -3186,11 +3218,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M35_DESC": {
-			"string": "Цей спеціалізований блок обробки використовує структуроване плавлення шматків руди, що потрапляють у трюм, для створення більш крихкої структури льоду. Цей блок також поставляється з вторинним модулем ефективності, який кріпиться на сам блок УПМ для підвищення швидкості переробки та рівня відновлення мінералів. \n\nЦей блок часто критикують компанії, що використовують його тривалий час, оскільки пропрієтарні компоненти схильні до швидкого руйнування вже через кілька місяців використання.",
+			"string": "Цей спеціалізований блок обробки використовує структуроване плавлення шматків руди, що потрапляють у трюм, для створення більш крихкої структури льоду. Цей блок також поставляється з вторинним модулем ефективності, який кріпиться на сам блок УПМ для підвищення швидкості переробки та рівня відновлення мінералів.\n\nЦей блок часто критикують компанії, що використовують його тривалий час, оскільки пропрієтарні компоненти схильні до швидкого руйнування вже через кілька місяців використання.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M35_SPECS": {
-			"string": "Коефіцієнт швидкості обробки УПМ: 135% швидкості УПМ \nМодифікатор швидкості вторинної обробки УПМ: 10 кг/с \nДодаткові витрати енергії УПМ на шматок: ~38% \nШвидкість плавлення льоду: 30 кг/с \nЕфективність переробки робочої маси: 10% \nЕнергоспоживання препроцесора: 550 кВт / шматок \nБонус ефективності переробки мінералів УПМ: x110% \nМаса: 4,780 кг \nВиробник: Machines Astro-Dynamiques",
+			"string": "Коефіцієнт швидкості обробки УПМ: 135% швидкості УПМ\nМодифікатор швидкості вторинної обробки УПМ: 10 кг/с\nДодаткові витрати енергії УПМ на шматок: ~38%\nШвидкість плавлення льоду: 30 кг/с\nЕфективність переробки робочої маси: 10%\nЕнергоспоживання препроцесора: 550 кВт / шматок\nБонус ефективності переробки мінералів УПМ: x110%\nМаса: 4,780 кг\nВиробник: Machines Astro-Dynamiques",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M85": {
@@ -3198,19 +3230,19 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M85_DESC": {
-			"string": "Frakker від Mitsudaya-Starbus використовує комбінацію високопродуктивних котушок та чіпів розпізнавання образів для оптимізації плавлення та пробивання льоду. Використання ШІ для розпізнавання образів бере початок із методів геологічної розвідки початку 21-го століття, що активно цікавилися алгоритмами LLM для спостереження та визначення оптимального методу розколювання руди без втрати мінералів. Як наслідок, використання цього блоку супроводжується значними витратами енергії, оскільки відстеження кожного шматка руди створює додаткове енергоспоживання протягом усього часу перебування в зоні сканування. \n\nТепло, що генерується цим блоком, також викликає незначне плавлення шматків руди, проте система для відновлення робочої маси не передбачена.",
+			"string": "Frakker від Mitsudaya-Starbus використовує комбінацію високопродуктивних котушок та чіпів розпізнавання образів для оптимізації плавлення та пробивання льоду. Використання ШІ для розпізнавання образів бере початок із методів геологічної розвідки початку 21-го століття, що активно цікавилися алгоритмами LLM для спостереження та визначення оптимального методу розколювання руди без втрати мінералів. Як наслідок, використання цього блоку супроводжується значними витратами енергії, оскільки відстеження кожного шматка руди створює додаткове енергоспоживання протягом усього часу перебування в зоні сканування.\n\nТепло, що генерується цим блоком, також викликає незначне плавлення шматків руди, проте система для відновлення робочої маси не передбачена.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_PREPROC_M85_SPECS": {
-			"string": "Коефіцієнт швидкості обробки УПМ: 185% швидкості УПМ \nМодифікатор швидкості вторинної обробки УПМ: 0 кг/с \nДодаткові витрати енергії УПМ на шматок: ~85% \nКеруючий ШІ: Клас 1 \nВитрати енергії навколишнього середовища на шматок: 2,500 кВт \nШвидкість плавлення навколишнього льоду: 12 кг/с \nМаса: 12,550 кг \nВиробник: Mitsudaya-Starbus",
+			"string": "Коефіцієнт швидкості обробки УПМ: 185% швидкості УПМ\nМодифікатор швидкості вторинної обробки УПМ: 0 кг/с\nДодаткові витрати енергії УПМ на шматок: ~85%\nКеруючий ШІ: Клас 1\nВитрати енергії навколишнього середовища на шматок: 2,500 кВт\nШвидкість плавлення навколишнього льоду: 12 кг/с\nМаса: 12,550 кг\nВиробник: Mitsudaya-Starbus",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_MANUAL": {
-			"string": "Зменшує масу льоду в шматках на великій площі. \nПоповнює запаси рабочої маси. \nКратно підвищує ефективність УПМ. \nКратно знижує швидкість обробки УПМ. \nОбробляє кілька шматків руди одночасно. \nВимоги до потужності та швидкість обробки вказані для одного шматка. \nЗмінює швидкість обробки та енергоспоживання УПМ на шматок. \nНе видобуває мінерали та не руйнує шматки.",
+			"string": "Зменшує масу льоду в шматках на великій площі.\nПоповнює запаси рабочої маси.\nКратно підвищує ефективність УПМ.\nКратно знижує швидкість обробки УПМ.\nОбробляє кілька шматків руди одночасно.\nВимоги до потужності та швидкість обробки вказані для одного шматка.\nЗмінює швидкість обробки та енергоспоживання УПМ на шматок.\nНе видобуває мінерали та не руйнує шматки.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_NOMINERAL_MANUAL": {
-			"string": "Зменшує масу льоду в шматках на великій площі. \nПоповнює запаси рабочої маси. \nОбробляє кілька шматків руди одночасно. \nВимоги до потужності та швидкість обробки вказані для одного шматка. \nНе видобуває мінерали та не руйнує шматки.",
+			"string": "Зменшує масу льоду в шматках на великій площі.\nПоповнює запаси рабочої маси.\nОбробляє кілька шматків руди одночасно.\nВимоги до потужності та швидкість обробки вказані для одного шматка.\nНе видобуває мінерали та не руйнує шматки.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K": {
@@ -3218,15 +3250,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K_DESC": {
-			"string": "Внутрішня стелажна система Conlido RVM, випробувана шахтарями в астероїдному поясі протягом початку 22 століття, - це відносно проста концепція зі складним виконанням. Цей модульний комплект для модернізації дозволяє приєднувати існуючі блоки до ліній обробки матеріалів на більшості великих суден, доступних на ринку у кільці. \n\nДодаткові мікро-відсіки для витратних матеріалів спочатку були модифікаціями від сторонніх виробників, проте їхня шалена популярність змусила Conlindo не надто непомітно включити їх у базову модель.",
+			"string": "Внутрішня стелажна система Conlido RVM, випробувана шахтарями в астероїдному поясі протягом початку 22 століття, - це відносно проста концепція зі складним виконанням. Цей модульний комплект для модернізації дозволяє приєднувати існуючі блоки до ліній обробки матеріалів на більшості великих суден, доступних на ринку у кільці.\n\nДодаткові мікро-відсіки для витратних матеріалів спочатку були модифікаціями від сторонніх виробників, проте їхня шалена популярність змусила Conlindo не надто непомітно включити їх у базову модель.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K_SPECS": {
-			"string": "Місткість переробленого вантажу: 4,000 кг / мінерал (всього 24,000 кг) \nМісткість боєприпасів: 3,000 кг \nМісткість компонентів дронів: 3,000 кг \nМісткість робочої маси: 5,000 кг \nМаса: 3,000 кг \nВиробник: Conlido RVM",
+			"string": "Місткість переробленого вантажу: 4,000 кг / мінерал (всього 24,000 кг)\nМісткість боєприпасів: 3,000 кг\nМісткість компонентів дронів: 3,000 кг\nМісткість робочої маси: 5,000 кг\nМаса: 3,000 кг\nВиробник: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_MANUAL": {
-			"string": "Для правильного використання потрібна Установка Переробки Мінералів. \nПасивно збільшує об'єм переробленого вантажу на борту. \nПерероблена руда зберігається в окремих контейнерах, місткість яких обмежена типом мінералу.\nНе потребує енергії або тепла реактора.",
+			"string": "Для правильного використання потрібна Установка Переробки Мінералів.\nПасивно збільшує об'єм переробленого вантажу на борту.\nПерероблена руда зберігається в окремих контейнерах, місткість яких обмежена типом мінералу.\nНе потребує енергії або тепла реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K": {
@@ -3234,15 +3266,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K_DESC": {
-			"string": "Внутрішнє рішення для зберігання від Titan Heavy Industries є настільки ж експериментальним, наскільки й новим. Використовуючи тепло реактора від радіаторів судна, оброблені матеріали можуть зберігатися у рідкому стані на невизначений час, збільшуючи ефективність зберігання до 20%. \n\nДеякі шахтарі почали використовувати цей блок як елементарний попередній процесор руди, оскільки відносно тонка ізоляція виділяє тепло в простір між баками. THI не схвалює і не рекомендує використання цього модуля таким чином.",
+			"string": "Внутрішнє рішення для зберігання від Titan Heavy Industries є настільки ж експериментальним, наскільки й новим. Використовуючи тепло реактора від радіаторів судна, оброблені матеріали можуть зберігатися у рідкому стані на невизначений час, збільшуючи ефективність зберігання до 20%.\n\nДеякі шахтарі почали використовувати цей блок як елементарний попередній процесор руди, оскільки відносно тонка ізоляція виділяє тепло в простір між баками. THI не схвалює і не рекомендує використання цього модуля таким чином.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K_SPECS": {
-			"string": "Місткість переробленого вантажу: 8,000кг / мінерал (всього 48,000 кг) \nШвидкість плавлення льоду: 5 кг/c \nЕнергоспоживання: 250 KW / шматок (теплові втрати) \nЕфективність переробки робочої маси: 10% \nШвидкість переробки УПМ: 110% від номінальної \nЕнергоспоживання УПМ: підвищення на 10% \nМаса: 8,000 кг \nВиробник: Titan Heavy Industries",
+			"string": "Місткість переробленого вантажу: 8,000кг / мінерал (всього 48,000 кг)\nШвидкість плавлення льоду: 5 кг/c\nЕнергоспоживання: 250 KW / шматок (теплові втрати)\nЕфективність переробки робочої маси: 10%\nШвидкість переробки УПМ: 110% від номінальної\nЕнергоспоживання УПМ: підвищення на 10%\nМаса: 8,000 кг\nВиробник: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_MANUAL": {
-			"string": "Для правильного використання потрібна Установка Переробки Мінералів. \nПасивно збільшує об'єм переробленого вантажу на борту. \nПерероблена руда зберігається в окремих контейнерах, місткість яких обмежена типом мінералу. \nЗменшує масу льоду в шматках на малій площі. \nЗаймає місце у вантажному відсіку.",
+			"string": "Для правильного використання потрібна Установка Переробки Мінералів.\nПасивно збільшує об'єм переробленого вантажу на борту.\nПерероблена руда зберігається в окремих контейнерах, місткість яких обмежена типом мінералу.\nЗменшує масу льоду в шматках на малій площі.\nЗаймає місце у вантажному відсіку.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_12K": {
@@ -3262,7 +3294,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AMMO_200_SPECS": {
-			"string": "Місткість: 200 кг \nШвидкість подачі: 100 кг/с \nВиробник: Rasamama Material Solutions",
+			"string": "Місткість: 200 кг\nШвидкість подачі: 100 кг/с\nВиробник: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SLOT_CREW_MOD": {
@@ -3278,11 +3310,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK_DESC": {
-			"string": "Найпростіший і найдешевший комплект для розширення житла екіпажу, який можна купити за гроші, включає в себе одне настінне ліжко змішаної гравітації з основою з піни з ефектом пам'яті, базовими текстильними чохлами та пожежобезпечною ізоляцією. Вони напрочуд зручні, але відсутність приватної каюти, безсумнівно, стане предметом суперечок між членами екіпажу.  \n\nУправління станції нагадує капітанам, що правила вимагають мати принаймні втричі більше запасів, ніж заплановано, для кожного члена екіпажу на час екскурсій у кільця. Недотримання цього може призвести до штрафів від відповідних регулюючих органів.",
+			"string": "Найпростіший і найдешевший комплект для розширення житла екіпажу, який можна купити за гроші, включає в себе одне настінне ліжко змішаної гравітації з основою з піни з ефектом пам'яті, базовими текстильними чохлами та пожежобезпечною ізоляцією. Вони напрочуд зручні, але відсутність приватної каюти, безсумнівно, стане предметом суперечок між членами екіпажу. \n\nУправління станції нагадує капітанам, що правила вимагають мати принаймні втричі більше запасів, ніж заплановано, для кожного члена екіпажу на час екскурсій у кільця. Недотримання цього може призвести до штрафів від відповідних регулюючих органів.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK_SPECS": {
-			"string": "Місткість екіпажу: +1 \nЩоденне зниження морального духу екіпажу: +30% (дуже погано) \nМаса: 250 кг \nМаса на місце екіпажу: 15 кг \nВиробник: Conlido RVM",
+			"string": "Місткість екіпажу: +1\nЩоденне зниження морального духу екіпажу: +30% (дуже погано)\nМаса: 250 кг\nМаса на місце екіпажу: 15 кг\nВиробник: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK2": {
@@ -3290,11 +3322,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK2_DESC": {
-			"string": "Ще один, в тій самій коробці! X2 - це, по суті, два блоки X1, що поставляються в набагато ефективнішій конфігурації, але на цьому його переваги закінчуються.  \n\nБільшість потенційних наймачів відвернулися б, побачивши одну таку установку на судні, не кажучи вже про дві. Незважаючи на це, вони, безумовно, є варіантом для збільшення місткості екіпажу, і часто використовуються на невеликих міжмісячних транзитних суднах, де об'єм і зручність важливіші, ніж комфорт пасажирів.",
+			"string": "Ще один, в тій самій коробці! X2 - це, по суті, два блоки X1, що поставляються в набагато ефективнішій конфігурації, але на цьому його переваги закінчуються. \n\nБільшість потенційних наймачів відвернулися б, побачивши одну таку установку на судні, не кажучи вже про дві. Незважаючи на це, вони, безумовно, є варіантом для збільшення місткості екіпажу, і часто використовуються на невеликих міжмісячних транзитних суднах, де об'єм і зручність важливіші, ніж комфорт пасажирів.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_BUNK2_SPECS": {
-			"string": "Місткість екіпажу: +2 \nЩоденне зниження морального духу екіпажу: +40% (дуже погано) \nМаса: 500 кг \nМаса на місце екіпажу: 35 кг \nВиробник: Conlido RVM",
+			"string": "Місткість екіпажу: +2\nЩоденне зниження морального духу екіпажу: +40% (дуже погано)\nМаса: 500 кг\nМаса на місце екіпажу: 35 кг\nВиробник: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_CAPSULE": {
@@ -3302,15 +3334,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_CAPSULE_DESC": {
-			"string": "Варіант Runasimi на ринку житла для екіпажу став своєрідною основою в сегменті недорогого гостинного обладнання. Він складається з легкого, герметичного блоку з двома внутрішніми капсульними ліжками, базовим вбудованим туалетом та місцем для зберігання речей екіпажу та провізії. Внутрішній резервуар з киснем та стійки для скафандрів забезпечують захист екіпажу від негайного виведення з ладу у випадку розгерметизації корпусу під час відпочинку. \n\nСкафандри продаються окремо. Регулярно перевіряйте тиск у резервуарі та проводьте перевірку герметичності, як зазначено в інструкції, щонайменше раз на тиждень. Runasimi Inc. не несе відповідальності за пошкодження, спричинені неналежним обслуговуванням обладнання.",
+			"string": "Варіант Runasimi на ринку житла для екіпажу став своєрідною основою в сегменті недорогого гостинного обладнання. Він складається з легкого, герметичного блоку з двома внутрішніми капсульними ліжками, базовим вбудованим туалетом та місцем для зберігання речей екіпажу та провізії. Внутрішній резервуар з киснем та стійки для скафандрів забезпечують захист екіпажу від негайного виведення з ладу у випадку розгерметизації корпусу під час відпочинку.\n\nСкафандри продаються окремо. Регулярно перевіряйте тиск у резервуарі та проводьте перевірку герметичності, як зазначено в інструкції, щонайменше раз на тиждень. Runasimi Inc. не несе відповідальності за пошкодження, спричинені неналежним обслуговуванням обладнання.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_CAPSULE_SPECS": {
-			"string": "Місткість екіпажу: +2 \nЩоденне зниження морального духу екіпажу: +25% (погано) \nМаса: 1,000 кг \nМаса на місце екіпажу: 60 кг \nВиробник: Runasimi Inc.",
+			"string": "Місткість екіпажу: +2\nЩоденне зниження морального духу екіпажу: +25% (погано)\nМаса: 1,000 кг\nМаса на місце екіпажу: 60 кг\nВиробник: Runasimi Inc.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_ADD_MANUAL": {
-			"string": "Збільшує або зменшує загальну місткість екіпажу. \nЗбільшує або зменшує щоденне зниження морального духу екіпажу під час експлуатації. \nНезадоволений екіпаж може призвести до гірших результатів експлуатації. \nНе вимагає енергії чи тепла реактора.",
+			"string": "Збільшує або зменшує загальну місткість екіпажу.\nЗбільшує або зменшує щоденне зниження морального духу екіпажу під час експлуатації.\nНезадоволений екіпаж може призвести до гірших результатів експлуатації.\nНе вимагає енергії чи тепла реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_HOME": {
@@ -3318,11 +3350,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_HOME_DESC": {
-			"string": "Conlido's mgHome - це простий модульний набір, орієнтований на сімейні судна і легкі транспорти. Він включає спільну багатоканальну розважальну систему для кают екіпажу, розділений холодильник і вдосконалений блок приготування їжі для камбуза, а також кілька налаштувань для санвузла, таких як душова головка з декількома режимами і туалетна подушка з ефектом пам'яті. \n\nПримітка: розпилювач душової головки не підходить для використання в умовах невагомості. Для кращих результатів не мийте поверхні або подушки засобами для чищення на основі відбілювача.",
+			"string": "Conlido's mgHome - це простий модульний набір, орієнтований на сімейні судна і легкі транспорти. Він включає спільну багатоканальну розважальну систему для кают екіпажу, розділений холодильник і вдосконалений блок приготування їжі для камбуза, а також кілька налаштувань для санвузла, таких як душова головка з декількома режимами і туалетна подушка з ефектом пам'яті.\n\nПримітка: розпилювач душової головки не підходить для використання в умовах невагомості. Для кращих результатів не мийте поверхні або подушки засобами для чищення на основі відбілювача.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_HOME_SPECS": {
-			"string": "Щоденне зниження морального духу екіпажу: -10% (добре) \nМаса: 200 кг \nМаса на місце екіпажу: 75 кг \nВиробник: Conlido RVM",
+			"string": "Щоденне зниження морального духу екіпажу: -10% (добре)\nМаса: 200 кг\nМаса на місце екіпажу: 75 кг\nВиробник: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_KMX": {
@@ -3330,11 +3362,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_KMX_DESC": {
-			"string": "Antonoff KMX рекламується як система комфорту для тривалих польотів, призначена для екіпажів міжмісячних вантажних суден та пасажирських кораблів. \n\nЗ повною системою рециркуляції води, низкою вдосконалень камбузу, туалету та зони відпочинку (і модифікацією для їх встановлення на більшості поширених моделях суден, якщо вони відсутні), а також дихаючою оббивкою для більшості стандартних сидінь, екіпажі зазвичай вважають польоти з модернізацією KMX кращими, ніж без неї.",
+			"string": "Antonoff KMX рекламується як система комфорту для тривалих польотів, призначена для екіпажів міжмісячних вантажних суден та пасажирських кораблів.\n\nЗ повною системою рециркуляції води, низкою вдосконалень камбузу, туалету та зони відпочинку (і модифікацією для їх встановлення на більшості поширених моделях суден, якщо вони відсутні), а також дихаючою оббивкою для більшості стандартних сидінь, екіпажі зазвичай вважають польоти з модернізацією KMX кращими, ніж без неї.",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_KMX_SPECS": {
-			"string": "Місткість екіпажу: -1 \nЩоденне зниження морального духу екіпажу: -20% (добре) \nМаса: 500 кг \nМаса на місце екіпажу: 150 кг \nВиробник: Antonoff",
+			"string": "Місткість екіпажу: -1\nЩоденне зниження морального духу екіпажу: -20% (добре)\nМаса: 500 кг\nМаса на місце екіпажу: 150 кг\nВиробник: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_OCM": {
@@ -3346,11 +3378,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_OCM_SPECS": {
-			"string": "Місткість екіпажу: -2 \nЩоденне зниження морального духу екіпажу: -50% (відмінно) \nМаса: 700 кг \nМаса на місце екіпажу: 200 кг \nВиробник: Obonto Microengineering",
+			"string": "Місткість екіпажу: -2\nЩоденне зниження морального духу екіпажу: -50% (відмінно)\nМаса: 700 кг\nМаса на місце екіпажу: 200 кг\nВиробник: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CREW_MOD_MANUAL": {
-			"string": "Збільшує або зменшує щоденне зниження морального духу екіпажу під час експлуатації. \nНезадоволений екіпаж може призвести до гірших результатів експлуатації. \nНе вимагає енергії чи тепла реактора.",
+			"string": "Збільшує або зменшує щоденне зниження морального духу екіпажу під час експлуатації.\nНезадоволений екіпаж може призвести до гірших результатів експлуатації.\nНе вимагає енергії чи тепла реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVTUG": {
@@ -3362,7 +3394,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVTUG_SPECS": {
-			"string": "Енергоспоживання : 120 MW \nЕфективна дистанція: 800 м (пряма видимість) \nШвидкість запуску дронів: 100 дронів/c \nПочаткова маса дрона: 0.1 кг \nТяга: 1 kN (на дрона) \nМаса: 8,000 кг \nВиробник: Obonto Micro Engineering / Titan Heavy Industries",
+			"string": "Енергоспоживання : 120 MW\nЕфективна дистанція: 800 м (пряма видимість)\nШвидкість запуску дронів: 100 дронів/c\nПочаткова маса дрона: 0.1 кг\nТяга: 1 kN (на дрона)\nМаса: 8,000 кг\nВиробник: Obonto Micro Engineering / Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVHAUL": {
@@ -3374,7 +3406,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_DND_HARVHAUL_SPECS": {
-			"string": "Енергоспоживання : 120 MW \nЕфективна дистанція: 800 м (пряма видимість) \nШвидкість запуску дронів: 100 дронів/c \nПочаткова маса дрона: 0.1 кг \nТяга: 1 kN (на дрона) \nМаса: 8,000 кг \nВиробник: Titan Heavy Industries",
+			"string": "Енергоспоживання : 120 MW\nЕфективна дистанція: 800 м (пряма видимість)\nШвидкість запуску дронів: 100 дронів/c\nПочаткова маса дрона: 0.1 кг\nТяга: 1 kN (на дрона)\nМаса: 8,000 кг\nВиробник: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_EXODYN": {
@@ -3382,11 +3414,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_EXODYN_DESC": {
-			"string": "Експериментальний динамічний варіант вантажного контейнера THI, випущений у продаж в середині 2200-х років. Для функціонування бункеру необхідна Установка Переробки Мінералів. Придбання обладнання для експлуатації контейнеру супроводжується договором оренди, який покриває постачання нових автономних модулів протягом усього терміну дії ліцензії власника\n\nDyna-Cargo є товарним знаком Titan Heavy Industries. Усі права захищені. Адміністрація станції попереджає, що використання певних конфігурацій маневрових двигунів може призвести до перегріву мікрореактора вантажного контейнера. Всю відповідальність беруть на себе власники вантажного контейнера. ",
+			"string": "Експериментальний динамічний варіант вантажного контейнера THI, випущений у продаж в середині 2200-х років. Для функціонування бункеру необхідна Установка Переробки Мінералів. Придбання обладнання для експлуатації контейнеру супроводжується договором оренди, який покриває постачання нових автономних модулів протягом усього терміну дії ліцензії власника\n\nDyna-Cargo є товарним знаком Titan Heavy Industries. Усі права захищені. Адміністрація станції попереджає, що використання певних конфігурацій маневрових двигунів може призвести до перегріву мікрореактора вантажного контейнера. Всю відповідальність беруть на себе власники вантажного контейнера.",
 			"version_hash": 0
 		},
 		"SYSTEM_EXODYN_SPECS": {
-			"string": "Вантажність: 72,000 кг (сукупна) \nЕнергоспоживання (номінальне): 20 MW \nМаса контейнеру: 500 кг \nВиробник: Titan Heavy Industries",
+			"string": "Вантажність: 72,000 кг (сукупна)\nЕнергоспоживання (номінальне): 20 MW\nМаса контейнеру: 500 кг\nВиробник: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SLOT_CARGOBAY_MOD": {
@@ -3402,7 +3434,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_2K_SPECS": {
-			"string": "Місткість переробленого вантажу: 2,000 кг / мінерал (12,000 кг total) \nСумісність: Розділений і Динамічний \nМаса: 1,620 кг \nВиробник: Sin Space Engineering",
+			"string": "Місткість переробленого вантажу: 2,000 кг / мінерал (12,000 кг total)\nСумісність: Розділений і Динамічний\nМаса: 1,620 кг\nВиробник: Sin Space Engineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_4K": {
@@ -3414,7 +3446,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_4K_SPECS": {
-			"string": "Місткість переробленого вантажу: 4,000 кг / мінерал (24,000 кг total) \nСумісність: Розділений і Динамічний \nМаса: 3,340 кг \nВиробник: N/A",
+			"string": "Місткість переробленого вантажу: 4,000 кг / мінерал (24,000 кг total)\nСумісність: Розділений і Динамічний\nМаса: 3,340 кг\nВиробник: N/A",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_6K": {
@@ -3422,15 +3454,15 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_6K_DESC": {
-			"string": "Набір вбудованих в корпус мінеральних контейнерів, що реалізують запатентовану технологію Never-Void для забезпечення повного використання усього доступного простору. Ідуть з додатком до гарантії. Цей продукт був протестований РЕАЛЬНИМИ шахтарями, які виконують РЕАЛЬНУ роботу в РЕАЛЬНИХ КОСМІЧНИХ УМОВАХ! \n\nПримітка: судна з установками, встановленими пізніше 2237 року, не можуть претендувати на компенсацію за виробничу травму, пов'язану з експлуатацією / обслуговуванням / установкою / зняттям / використанням або візуальним / слуховим / смаковим / нюховим / фізичним / розумовим контактом з бункерами Conlido freightReady Hoppers. Ознайомтеся з належними експлуатаційними процедурами для себе та колег, перш ніж виконувати обов'язки, пов'язані з використанням бункерів Conlido freightReady Hoppers.",
+			"string": "Набір вбудованих в корпус мінеральних контейнерів, що реалізують запатентовану технологію Never-Void для забезпечення повного використання усього доступного простору. Ідуть з додатком до гарантії. Цей продукт був протестований РЕАЛЬНИМИ шахтарями, які виконують РЕАЛЬНУ роботу в РЕАЛЬНИХ КОСМІЧНИХ УМОВАХ!\n\nПримітка: судна з установками, встановленими пізніше 2237 року, не можуть претендувати на компенсацію за виробничу травму, пов'язану з експлуатацією / обслуговуванням / установкою / зняттям / використанням або візуальним / слуховим / смаковим / нюховим / фізичним / розумовим контактом з бункерами Conlido freightReady Hoppers. Ознайомтеся з належними експлуатаційними процедурами для себе та колег, перш ніж виконувати обов'язки, пов'язані з використанням бункерів Conlido freightReady Hoppers.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_6K_SPECS": {
-			"string": "Місткість переробленого вантажу: 6,000 кг / мінерал (36,000 кг total) \nСумісність: Розділений і Динамічний \nМаса: 5,560 кг \nВиробник: Conlido RVM",
+			"string": "Місткість переробленого вантажу: 6,000 кг / мінерал (36,000 кг total)\nСумісність: Розділений і Динамічний\nМаса: 5,560 кг\nВиробник: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOTH_MANUAL": {
-			"string": "Для правильного використання потрібна Установка Переробки Мінералів. \nПасивно збільшує об'єм переробленого вантажу на борту.",
+			"string": "Для правильного використання потрібна Установка Переробки Мінералів.\nПасивно збільшує об'єм переробленого вантажу на борту.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOLTS": {
@@ -3442,11 +3474,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_SPECS": {
-			"string": "Тип конвертації: Динамічний до Розділеного \nКоефіцієнт конвертації: 1:1 (без зменшення) \nЗменшення маси: 2,650 кг",
+			"string": "Тип конвертації: Динамічний до Розділеного\nКоефіцієнт конвертації: 1:1 (без зменшення)\nЗменшення маси: 2,650 кг",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_MANUAL": {
-			"string": "Перетворює об'єм зберігання мінералів на Розділений. \nРозділені ділянки діляться порівну на шості частини від загальної комбінованої ємності. \nНе потребує енергії або тепла реактора.",
+			"string": "Перетворює об'єм зберігання мінералів на Розділений.\nРозділені ділянки діляться порівну на шості частини від загальної комбінованої ємності.\nНе потребує енергії або тепла реактора.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4": {
@@ -3454,11 +3486,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_DESC": {
-			"string": "Хоча експериментальна геометрія трюму Cothon-217 мала обмежений успіх, компанія Conlido RVM все ще була зацікавлена в цій концепції. Були укладені угоди між виробниками кораблів для проведення випробувань, і незважаючи на невдалий старт і пропущені крайні терміни, набір для конверсії трюма aMorphIV від Conlido увійшов на ринок. \n\nЙого модульні частини можуть бути модернізовані для всіх суднових систем, які зараз доступні на ринку, і він використовує ті ж самі фундаментальні принципи, що і судно, на якому він був створений.",
+			"string": "Хоча експериментальна геометрія трюму Cothon-217 мала обмежений успіх, компанія Conlido RVM все ще була зацікавлена в цій концепції. Були укладені угоди між виробниками кораблів для проведення випробувань, і незважаючи на невдалий старт і пропущені крайні терміни, набір для конверсії трюма aMorphIV від Conlido увійшов на ринок.\n\nЙого модульні частини можуть бути модернізовані для всіх суднових систем, які зараз доступні на ринку, і він використовує ті ж самі фундаментальні принципи, що і судно, на якому він був створений.",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_SPECS": {
-			"string": "Тип конвертації: Розділений до Динамічного \nКоефіцієнт конвертації: 2:1 (50% зменшення) \nМаса: 1,500 кг \nМаса механізму: 20 кг на тонну втраченого простору \nВиробник: Conlido RVM",
+			"string": "Тип конвертації: Розділений до Динамічного\nКоефіцієнт конвертації: 2:1 (50% зменшення)\nМаса: 1,500 кг\nМаса механізму: 20 кг на тонну втраченого простору\nВиробник: Conlido RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH5": {
@@ -3470,7 +3502,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH5_SPECS": {
-			"string": "Тип конвертації: Розділений до Динамічного \nКоефіцієнт конвертації: 3:2 (33% зменшення) \nМаса: 2,500 кг \nМаса механізму: 75 кг на тонну втраченого простору \nВиробник: Titan Heavy Industries",
+			"string": "Тип конвертації: Розділений до Динамічного\nКоефіцієнт конвертації: 3:2 (33% зменшення)\nМаса: 2,500 кг\nМаса механізму: 75 кг на тонну втраченого простору\nВиробник: Titan Heavy Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH6": {
@@ -3482,11 +3514,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH6_SPECS": {
-			"string": "Тип конвертації: Розділений до Динамічного \nКоефіцієнт конвертації: 6:5 (17% зменшення) \nМаса: 3,750 кг \nМаса механізму: 165 кг на тонну втраченого простору \nВиробник: Nakamura Dynamics",
+			"string": "Тип конвертації: Розділений до Динамічного\nКоефіцієнт конвертації: 6:5 (17% зменшення)\nМаса: 3,750 кг\nМаса механізму: 165 кг на тонну втраченого простору\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_CARGO_MOD_AMORPH_MANUAL": {
-			"string": "Для правильного використання потрібна Установка Переробки Мінералів. \nПеретворює об'єм зберігання мінералів на Динамічний. \nЗбільшує або зменшує загальний об'єм зберігання відповідно до коефіцієнта перетворення. Відсоток вказаний у характеристиках. \nНе потребує енергії або тепла реактора.",
+			"string": "Для правильного використання потрібна Установка Переробки Мінералів.\nПеретворює об'єм зберігання мінералів на Динамічний.\nЗбільшує або зменшує загальний об'єм зберігання відповідно до коефіцієнта перетворення. Відсоток вказаний у характеристиках.\nНе потребує енергії або тепла реактора.",
 			"version_hash": 0
 		},
 		"HUD_HOLD_CAP": {
@@ -3550,11 +3582,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_1_SPECS": {
-			"string": "Місткість боєприпасів: 6,000 кг \nЗменшення місткості компонентів дронів: 25% \nСуха маса: 3,000 кг \nВиробник: Mineral Processing Inc.",
+			"string": "Місткість боєприпасів: 6,000 кг\nЗменшення місткості компонентів дронів: 25%\nСуха маса: 3,000 кг\nВиробник: Mineral Processing Inc.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_MANUAL": {
-			"string": "Додаткові боєприпаси для мас-драйверів. Сумісний з мас-драйверами та рейлганами. \nШвидкість подачі боєприпасів залежить від встановленого магазину. \nБоєприпаси продаються окремо на початку занурення. \nДисплеї сенсорів HUD можуть відображати нові значення коректно або ні.",
+			"string": "Додаткові боєприпаси для мас-драйверів. Сумісний з мас-драйверами та рейлганами.\nШвидкість подачі боєприпасів залежить від встановленого магазину.\nБоєприпаси продаються окремо на початку занурення.\nДисплеї сенсорів HUD можуть відображати нові значення коректно або ні.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_2": {
@@ -3566,7 +3598,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_2_SPECS": {
-			"string": "Місткість боєприпасів: 15,000 кг \nЗменшення місткості компонентів дронів: 50% \nСуха маса: 10,000 кг \nВиробник: Nakamura Dynamics",
+			"string": "Місткість боєприпасів: 15,000 кг\nЗменшення місткості компонентів дронів: 50%\nСуха маса: 10,000 кг\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_1": {
@@ -3578,7 +3610,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_1_SPECS": {
-			"string": "Модифікатор місткості боєприпасів: +33% \nМісткість боєприпасів: 1,000 кг \nЗменшення трюму перероблених мінералів: 10% \nСуха маса: 9,000 кг \nВиробник: Antonoff",
+			"string": "Модифікатор місткості боєприпасів: +33%\nМісткість боєприпасів: 1,000 кг\nЗменшення трюму перероблених мінералів: 10%\nСуха маса: 9,000 кг\nВиробник: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_2": {
@@ -3590,7 +3622,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_2_SPECS": {
-			"string": "Модифікатор місткості боєприпасів: +67% \nМісткість боєприпасів: 2,000 кг \nЗменшення трюму перероблених мінералів: 20% \nСуха маса: 20,000 кг \nВиробник: Antonoff",
+			"string": "Модифікатор місткості боєприпасів: +67%\nМісткість боєприпасів: 2,000 кг\nЗменшення трюму перероблених мінералів: 20%\nСуха маса: 20,000 кг\nВиробник: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_3": {
@@ -3602,7 +3634,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_AMMO_EXTEND_3_SPECS": {
-			"string": "Модифікатор місткості боєприпасів: +100% \nМісткість боєприпасів: 1,000 кг \nЗменшення бака робочої маси: 33% \nСуха маса: 35,000 кг \nВиробник: Obonto Microengineering",
+			"string": "Модифікатор місткості боєприпасів: +100%\nМісткість боєприпасів: 1,000 кг\nЗменшення бака робочої маси: 33%\nСуха маса: 35,000 кг\nВиробник: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_1": {
@@ -3614,11 +3646,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_1_SPECS": {
-			"string": "Місткість компонентів дронів: 6,000 кг \nЗменшення магазину боєприпасів: 25% \nСуха маса: 4,500 кг \nВиробник: Runasimi",
+			"string": "Місткість компонентів дронів: 6,000 кг\nЗменшення магазину боєприпасів: 25%\nСуха маса: 4,500 кг\nВиробник: Runasimi",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_MANUAL": {
-			"string": "Додаткові деталі дронів для установок збірки нанодронів. Сумісний з усіма пусковими установками дронів. \nШвидкість подачі деталей дронів залежить від встановленого магазину. \nДеталі продаються окремо на початку занурення. \nДисплеї сенсорів HUD можуть відображати нові значення коректно або ні.",
+			"string": "Додаткові деталі дронів для установок збірки нанодронів. Сумісний з усіма пусковими установками дронів.\nШвидкість подачі деталей дронів залежить від встановленого магазину.\nДеталі продаються окремо на початку занурення.\nДисплеї сенсорів HUD можуть відображати нові значення коректно або ні.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_2": {
@@ -3630,7 +3662,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_2_SPECS": {
-			"string": "Місткість компонентів дронів: 15,000 кг \nЗменшення магазину боєприпасів: 50% \nСуха маса: 12,000 кг \nВиробник: Runasimi",
+			"string": "Місткість компонентів дронів: 15,000 кг\nЗменшення магазину боєприпасів: 50%\nСуха маса: 12,000 кг\nВиробник: Runasimi",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_1": {
@@ -3642,7 +3674,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_1_SPECS": {
-			"string": "Модифікатор місткості компонентів дронів: +33% \nМісткість компонентів дронів: 1,000 кг \nЗменшення трюму перероблених мінералів: 10% \nСуха маса: 10,500 кг \nВиробник: Antonoff",
+			"string": "Модифікатор місткості компонентів дронів: +33%\nМісткість компонентів дронів: 1,000 кг\nЗменшення трюму перероблених мінералів: 10%\nСуха маса: 10,500 кг\nВиробник: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_2": {
@@ -3654,7 +3686,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_2_SPECS": {
-			"string": "Модифікатор місткості компонентів дронів: +67% \nМісткість компонентів дронів: 2,000 кг \nЗменшення трюму перероблених мінералів: 20% \nСуха маса: 25,000 кг \nВиробник: Antonoff",
+			"string": "Модифікатор місткості компонентів дронів: +67%\nМісткість компонентів дронів: 2,000 кг\nЗменшення трюму перероблених мінералів: 20%\nСуха маса: 25,000 кг\nВиробник: Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_3": {
@@ -3666,7 +3698,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_NANO_EXTEND_3_SPECS": {
-			"string": "Модифікатор місткості компонентів дронів: +100% \nМісткість компонентів дронів: 1,000 кг \nЗменшення бака робочої маси: 33% \nСуха маса: 40,000 кг \nВиробник: Obonto Microengineering",
+			"string": "Модифікатор місткості компонентів дронів: +100%\nМісткість компонентів дронів: 1,000 кг\nЗменшення бака робочої маси: 33%\nСуха маса: 40,000 кг\nВиробник: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_1": {
@@ -3678,11 +3710,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_1_SPECS": {
-			"string": "Місткість робочої маси: 10,000 кг \nЗменшення трюму перероблених мінералів: 10% \nСуха маса: 1,500 кг \nВиробник: Conlindo RVM",
+			"string": "Місткість робочої маси: 10,000 кг\nЗменшення трюму перероблених мінералів: 10%\nСуха маса: 1,500 кг\nВиробник: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_MANUAL": {
-			"string": "Додаткова робоча маса для маневрових двигунів або основного двигуна. \nРобоча маса продається окремо на початку занурення. \nДисплеї сенсорів HUD можуть відображати нові значення коректно або ні.",
+			"string": "Додаткова робоча маса для маневрових двигунів або основного двигуна.\nРобоча маса продається окремо на початку занурення.\nДисплеї сенсорів HUD можуть відображати нові значення коректно або ні.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_2": {
@@ -3694,7 +3726,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_2_SPECS": {
-			"string": "Місткість робочої маси: 25,000 кг \nЗменшення трюму перероблених мінералів: 22.5% \nСуха маса: 7,000 кг \nВиробник: Conlindo RVM",
+			"string": "Місткість робочої маси: 25,000 кг\nЗменшення трюму перероблених мінералів: 22.5%\nСуха маса: 7,000 кг\nВиробник: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_1": {
@@ -3706,7 +3738,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_1_SPECS": {
-			"string": "Модифікатор місткості робочої маси: +25% \nЗменшення магазину боєприпасів: 17% \nЗменшення місткості компонентів дронів: 17% \nСуха маса: 3,000 кг \nВиробник: Conlindo RVM",
+			"string": "Модифікатор місткості робочої маси: +25%\nЗменшення магазину боєприпасів: 17%\nЗменшення місткості компонентів дронів: 17%\nСуха маса: 3,000 кг\nВиробник: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2": {
@@ -3718,7 +3750,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2_SPECS": {
-			"string": "Модифікатор місткості робочої маси: +50% \nЗменшення магазину боєприпасів: 25% \nЗменшення місткості компонентів дронів: 25% \nСуха маса: 8,000 кг \nВиробник: Conlindo RVM",
+			"string": "Модифікатор місткості робочої маси: +50%\nЗменшення магазину боєприпасів: 25%\nЗменшення місткості компонентів дронів: 25%\nСуха маса: 8,000 кг\nВиробник: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3": {
@@ -3730,7 +3762,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3_SPECS": {
-			"string": "Модифікатор місткості робочої маси: +75% \nЗменшення магазину боєприпасів: 38% \nЗменшення місткості компонентів дронів: 38% \nСуха маса: 15,000 кг \nВиробник: Conlindo RVM",
+			"string": "Модифікатор місткості робочої маси: +75%\nЗменшення магазину боєприпасів: 38%\nЗменшення місткості компонентів дронів: 38%\nСуха маса: 15,000 кг\nВиробник: Conlindo RVM",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_1": {
@@ -3742,11 +3774,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_1_SPECS": {
-			"string": "Швидкість доставки зі сховища витратних матеріалів: +75% \nСуха маса: 3,800 кг \nВиробник: Tetsuo Engineering",
+			"string": "Швидкість доставки зі сховища витратних матеріалів: +75%\nСуха маса: 3,800 кг\nВиробник: Tetsuo Engineering",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_MANUAL": {
-			"string": "Пришвидшує подачу відповідних витратних матеріалів на певний відсоток. \nНайкраще працює в поєднанні з обладнанням промислового класу.",
+			"string": "Пришвидшує подачу відповідних витратних матеріалів на певний відсоток.\nНайкраще працює в поєднанні з обладнанням промислового класу.",
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_2": {
@@ -3758,7 +3790,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_2_SPECS": {
-			"string": "Швидкість доставки зі сховища витратних матеріалів: +150% \nСуха маса: 9,000 кг \nВиробник: Tetsuo Engineering",
+			"string": "Швидкість доставки зі сховища витратних матеріалів: +150%\nСуха маса: 9,000 кг\nВиробник: Tetsuo Engineering",
 			"version_hash": 0
 		},
 		"SHIP_YME": {
@@ -3766,11 +3798,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_YME_SPECS": {
-			"string": "Вироблено: Розлючені колишні співробітники Eon Interstellar \nВисокоміцні кріплення: 1 \nНизькоміцні кріплення: 2 \nЕкіпаж: 5 \nСуха маса: 34,500 кг \nВантажний відсік: 140 м^3 \nСклад обробленого вантажу (на мінерал): 11,000 кг",
+			"string": "Вироблено: Розлючені колишні співробітники Eon Interstellar\nВисокоміцні кріплення: 1\nНизькоміцні кріплення: 2\nЕкіпаж: 5\nСуха маса: 34,500 кг\nВантажний відсік: 140 м^3\nСклад обробленого вантажу (на мінерал): 11,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_YME_DESC": {
-			"string": "Цей корабель створили кілька роздратованих співробітників Eon Interstellar, які пішли з компанії через те, як вона керувала своїми працівниками та піаром. Вони об'єдналися, щоб створити економічно вигідніше судно, зробивши блискучий корпус EIME доступнішим для тих, хто не займає високих посад. \n\nЧерез особливості оригінального корпусу EIME він потребував встановлення спеціального рідинного реактора — те, чого багато кінцевих користувачів хотіли бачити в оригінальному судні. Для модернізації було використано старий реактор, що залишився від К37, списаних під час будівництва житлових модулів Енцелад Прайм, оскільки вони були у вільному доступі.",
+			"string": "Цей корабель створили кілька роздратованих співробітників Eon Interstellar, які пішли з компанії через те, як вона керувала своїми працівниками та піаром. Вони об'єдналися, щоб створити економічно вигідніше судно, зробивши блискучий корпус EIME доступнішим для тих, хто не займає високих посад.\n\nЧерез особливості оригінального корпусу EIME він потребував встановлення спеціального рідинного реактора — те, чого багато кінцевих користувачів хотіли бачити в оригінальному судні. Для модернізації було використано старий реактор, що залишився від К37, списаних під час будівництва житлових модулів Енцелад Прайм, оскільки вони були у вільному доступі.",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_EIME_REFIT": {
@@ -3782,7 +3814,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OCP-SALVAGE_SPECS": {
-			"string": "Вироблено: Obonto Microengineering \nМаніпулятори на місці вантажного відсіку: 1 \nВисокоміцні кріплення: 2 \nНизькоміцні кріплення: 2 \nЕкіпаж: 8 \nСуха маса: 184,500 кг \nВантажний відсік: так \nСклад обробленого вантажу (сукупний): 50,000 кг",
+			"string": "Вироблено: Obonto Microengineering\nМаніпулятори на місці вантажного відсіку: 1\nВисокоміцні кріплення: 2\nНизькоміцні кріплення: 2\nЕкіпаж: 8\nСуха маса: 184,500 кг\nВантажний відсік: так\nСклад обробленого вантажу (сукупний): 50,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_OCP-SALVAGE_DESC": {
@@ -3794,11 +3826,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_CK65_SPECS": {
-			"string": "Вироблено: Conlindo / Rusatom-Antonoff \nНизькоміцні кріплення: 2 \nКріплення дронів: 2 \nЕкіпаж: 12 \nСуха маса: 82,000 кг \nВантажний відсік: 40 м^3 \nСклад обробленого вантажу (на мінерал): 37,500 кг",
+			"string": "Вироблено: Conlindo / Rusatom-Antonoff\nНизькоміцні кріплення: 2\nКріплення дронів: 2\nЕкіпаж: 12\nСуха маса: 82,000 кг\nВантажний відсік: 40 м^3\nСклад обробленого вантажу (на мінерал): 37,500 кг",
 			"version_hash": 0
 		},
 		"SHIP_CK65_DESC": {
-			"string": "Зростання популярності переробників мінералів викликало потребу в кораблях, здатних перевозити значні їх кількості для міжпланетних подорожей. Столітня історія кораблів класу Cothon продемонстрировала життєздатність використання автоматизованих суден для подорожей, і саме Eagle були обрані для реалізації цього нового задуму. \n\nЗначну частину його вантажного відсіку випотрошили, щоб встановити 6 гігантських відсіків для зберігання переробленого вантажу, а також розкішні житлові приміщення для розміщення 12 пасажирів. Значну частину обладнання Eagle залишили для зручності капітанів, проте подрібнювач замінили на стандартний екскаватор для забезпечення більшої надійності.",
+			"string": "Зростання популярності переробників мінералів викликало потребу в кораблях, здатних перевозити значні їх кількості для міжпланетних подорожей. Столітня історія кораблів класу Cothon продемонстрировала життєздатність використання автоматизованих суден для подорожей, і саме Eagle були обрані для реалізації цього нового задуму.\n\nЗначну частину його вантажного відсіку випотрошили, щоб встановити 6 гігантських відсіків для зберігання переробленого вантажу, а також розкішні житлові приміщення для розміщення 12 пасажирів. Значну частину обладнання Eagle залишили для зручності капітанів, проте подрібнювач замінили на стандартний екскаватор для забезпечення більшої надійності.",
 			"version_hash": 0
 		},
 		"SHIP_CK69": {
@@ -3806,7 +3838,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_CK69_SPECS": {
-			"string": "Вироблено: Conlindo / Rusatom-Antonoff \nНизькоміцні кріплення: 2 \nКріплення дронів: 2 \nЕкіпаж: 12 \nСуха маса: 102,000 кг \nВантажний відсік: 40 м^3 \nСклад обробленого вантажу (сукупний): 200,000 кг",
+			"string": "Вироблено: Conlindo / Rusatom-Antonoff\nНизькоміцні кріплення: 2\nКріплення дронів: 2\nЕкіпаж: 12\nСуха маса: 102,000 кг\nВантажний відсік: 40 м^3\nСклад обробленого вантажу (сукупний): 200,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_CK69_DESC": {
@@ -3818,7 +3850,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OCP213_TWIN_SPECS": {
-			"string": "Вироблено: Obonto Microengineering \nВисокоміцні кріплення: 2 \nНизькоміцні кріплення: 2 \nЕкіпаж: 8 \nСуха маса: 187,500 кг \nВантажний відсік: 610 м^3 \nСклад обробленого вантажу (сукупний): 50,000 кг",
+			"string": "Вироблено: Obonto Microengineering\nВисокоміцні кріплення: 2\nНизькоміцні кріплення: 2\nЕкіпаж: 8\nСуха маса: 187,500 кг\nВантажний відсік: 610 м^3\nСклад обробленого вантажу (сукупний): 50,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_OCP213_TWIN_DESC": {
@@ -3830,11 +3862,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TRTL_PEEPER_DESC": {
-			"string": "Індивідуальна модифікація OK720 від Sin Space Engineering. Житловий модуль екіпажу переміщено за вантажний відсік для безпечнішої експлуатації, щоб удари, спричинені видобутком, відбувалися далі від місць, де вони можуть завдати травм. Нестандартна форма передньої частини судна значно зміщує точки кріплення від центру, проте додаткові структурні елементи на вантажному відсіку дозволяють розмістити високоміцне кріплення вздовж хребта. \n\nЧерез особливості переміщеного житлового модуля між ними встановлено великий свинцевий радіаційний щит, а екіпажам надається безкоштовний запас Ketron Isoboost (150 мг на день) під час польоту та протягом місяця після нього.",
+			"string": "Індивідуальна модифікація OK720 від Sin Space Engineering. Житловий модуль екіпажу переміщено за вантажний відсік для безпечнішої експлуатації, щоб удари, спричинені видобутком, відбувалися далі від місць, де вони можуть завдати травм. Нестандартна форма передньої частини судна значно зміщує точки кріплення від центру, проте додаткові структурні елементи на вантажному відсіку дозволяють розмістити високоміцне кріплення вздовж хребта.\n\nЧерез особливості переміщеного житлового модуля між ними встановлено великий свинцевий радіаційний щит, а екіпажам надається безкоштовний запас Ketron Isoboost (150 мг на день) під час польоту та протягом місяця після нього.",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_PEEPER_SPECS": {
-			"string": "Вироблено: Conlindo / Obonto Microengineering \nВисокоміцні кріплення: 1 \nНизькоміцні кріплення: 4 \nЕкіпаж: 4 \nСуха маса: 101,400 кг \nВантажний відсік: 600 м^3 \nСклад обробленого вантажу (сукупний): 25,000 кг",
+			"string": "Вироблено: Conlindo / Obonto Microengineering\nВисокоміцні кріплення: 1\nНизькоміцні кріплення: 4\nЕкіпаж: 4\nСуха маса: 101,400 кг\nВантажний відсік: 600 м^3\nСклад обробленого вантажу (сукупний): 25,000 кг",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_1400": {
@@ -3842,11 +3874,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_1400_DESC": {
-			"string": "Екстремальні вимоги до потужності, такі як промислові печі на переробних заводах, вимагають екстремальних рішень, і саме таким рішенням є StatPlasma від Obonto Microengineering. Ентузіасти та інженери-електрики (хоча різниця між ними невелика) називають її \"шишкою\" через її незвичайну гвинтову камеру перетворення, яка звужується до виходу рекуперації. \n\nПримітка: цей пристрій може потребувати невеликого періоду прогріву перед досягненням повної потужності.",
+			"string": "Екстремальні вимоги до потужності, такі як промислові печі на переробних заводах, вимагають екстремальних рішень, і саме таким рішенням є StatPlasma від Obonto Microengineering. Ентузіасти та інженери-електрики (хоча різниця між ними невелика) називають її \"шишкою\" через її незвичайну гвинтову камеру перетворення, яка звужується до виходу рекуперації.\n\nПримітка: цей пристрій може потребувати невеликого періоду прогріву перед досягненням повної потужності.",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_1400_SPECS": {
-			"string": "Енергоспоживання : 200 MW \nТеплоспоживання: 2.5 GW \nПотужність (номінальна): 1,400 MW \nЧас прогріву: 5 с \nМаса: 12,250 kg \nТип: MPDG \nВиробник: Obonto Microengineering",
+			"string": "Енергоспоживання : 200 MW\nТеплоспоживання: 2.5 GW\nПотужність (номінальна): 1,400 MW\nЧас прогріву: 5 с\nМаса: 12,250 kg\nТип: MPDG\nВиробник: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_2000": {
@@ -3858,7 +3890,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_MPD_2000_SPECS": {
-			"string": "Енергоспоживання : 300 MW \nТеплоспоживання: 4 GW \nПотужність (номінальна): 2,000 MW \nЧас прогріву: 15 с \nМаса: 16,660 kg \nТип: MPDG з рекуперативною турбінною установкою \nВиробник: Mars Power Industries",
+			"string": "Енергоспоживання : 300 MW\nТеплоспоживання: 4 GW\nПотужність (номінальна): 2,000 MW\nЧас прогріву: 15 с\nМаса: 16,660 kg\nТип: MPDG з рекуперативною турбінною установкою\nВиробник: Mars Power Industries",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_SMES_10K": {
@@ -3866,11 +3898,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_SMES_10K_DESC": {
-			"string": "Резервне джерело живлення від Obonto Microengineering є, хоч і неелегантним, але надзвичайно ефективним рішенням. Фактично це кілька надвеликих ультраконденсаторів у сталевому корпусі. OPS-10 може забезпечувати феноменальну вихідну потужність при пікових навантаженнях, залишаючись при цьому настільки ж доступним, як і їхній стандартний асортимент ультраконденсаторів. \n\nЧерез те, що він не підключений до внутрішніх систем охолодження, OPS-10 покладається на повільну швидкість зарядки та громіздкий радіаційний охолоджувач для управління температурою.",
+			"string": "Резервне джерело живлення від Obonto Microengineering є, хоч і неелегантним, але надзвичайно ефективним рішенням. Фактично це кілька надвеликих ультраконденсаторів у сталевому корпусі. OPS-10 може забезпечувати феноменальну вихідну потужність при пікових навантаженнях, залишаючись при цьому настільки ж доступним, як і їхній стандартний асортимент ультраконденсаторів.\n\nЧерез те, що він не підключений до внутрішніх систем охолодження, OPS-10 покладається на повільну швидкість зарядки та громіздкий радіаційний охолоджувач для управління температурою.",
 			"version_hash": 0
 		},
 		"SYSTEM_AUX_SMES_10K_SPECS": {
-			"string": "Ємність: 10,000 MJ \nЕнергоспоживання: 50 MW \nВихідна потужніть (пікова): 10,000 MW \nМаса: 6,500 kg \nТип: Масив високощільних графенових фрактальних ультраконденсаторів \nВиробник: Obonto Microengineering",
+			"string": "Ємність: 10,000 MJ\nЕнергоспоживання: 50 MW\nВихідна потужніть (пікова): 10,000 MW\nМаса: 6,500 kg\nТип: Масив високощільних графенових фрактальних ультраконденсаторів\nВиробник: Obonto Microengineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_100": {
@@ -3882,7 +3914,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_100_SPECS": {
-			"string": "Ємність: 100 MJ \nПікова віддача: 10 GW \nМаса: 400 кг  \nВиробник: Obonto Micro Engineering",
+			"string": "Ємність: 100 MJ\nПікова віддача: 10 GW\nМаса: 400 кг \nВиробник: Obonto Micro Engineering",
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_700": {
@@ -3894,7 +3926,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_700_SPECS": {
-			"string": "Ємність: 700 MJ \nПікова віддача: 10 GW \nМаса: 1,800 кг \nВиробник: Nakamura Dynamics",
+			"string": "Ємність: 700 MJ\nПікова віддача: 10 GW\nМаса: 1,800 кг\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_1400": {
@@ -3906,7 +3938,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_CAPACITOR_1400_SPECS": {
-			"string": "Ємність: 1,400 MJ \nПікова віддача: 10 GW \nМаса: 3,200 кг \nВиробник: Nakamura Dynamics",
+			"string": "Ємність: 1,400 MJ\nПікова віддача: 10 GW\nМаса: 3,200 кг\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_RODS_1": {
@@ -3914,11 +3946,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_RODS_1_DESC": {
-			"string": "Цей ядерний паливний стрижень Rusatom-Antonoff SO6, зазвичай званий \"сонячним променем\", є стандартним паливом для ранніх міжпланетних НТР-дизайнів. SO6 використовує рідкий торієвий сердечник, укладений у тверду оболонку. Напруження і склад забезпечують надзвичайно високі робочі температури. \n\nІдеальний подарунок для майбутнього капітана корабля. Свинцевий обгортковий матеріал у різноманітних дизайнах та кольорах доступний за запитом.",
+			"string": "Цей ядерний паливний стрижень Rusatom-Antonoff SO6, зазвичай званий \"сонячним променем\", є стандартним паливом для ранніх міжпланетних НТР-дизайнів. SO6 використовує рідкий торієвий сердечник, укладений у тверду оболонку. Напруження і склад забезпечують надзвичайно високі робочі температури.\n\nІдеальний подарунок для майбутнього капітана корабля. Свинцевий обгортковий матеріал у різноманітних дизайнах та кольорах доступний за запитом.",
 			"version_hash": 0
 		},
 		"SYSTEM_RODS_1_SPECS": {
-			"string": "Виробник: Rusatom-Antonoff \nРобоча температура: 3,500 K \nТочка відмови: 4,500 K \nМаса: 400 кг \nТепловіддача: 1 GW",
+			"string": "Виробник: Rusatom-Antonoff\nРобоча температура: 3,500 K\nТочка відмови: 4,500 K\nМаса: 400 кг\nТепловіддача: 1 GW",
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_20": {
@@ -3930,7 +3962,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_20_SPECS": {
-			"string": "Потужність (номінальна): 20 MW \nСпоживання робочої маси: 20 г/с \nМаса: 100 кг \nВиробник: Rusatom-Antonoff",
+			"string": "Потужність (номінальна): 20 MW\nСпоживання робочої маси: 20 г/с\nМаса: 100 кг\nВиробник: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_160": {
@@ -3942,7 +3974,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_160_SPECS": {
-			"string": "Потужність (номінальна): 160 MW \nСпоживання робочої маси: 160 г/с \nМаса: 600 кг \nВиробник: Boltzmann Waermerkraftmaschinen",
+			"string": "Потужність (номінальна): 160 MW\nСпоживання робочої маси: 160 г/с\nМаса: 600 кг\nВиробник: Boltzmann Waermerkraftmaschinen",
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_320": {
@@ -3954,7 +3986,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_TURBINE_320_SPECS": {
-			"string": "Потужність (номінальна): 320 MW \nСпоживання робочої маси: 320 г/с \nМаса: 1,200 кг \nВиробник: Boltzmann Waermerkraftmaschinen",
+			"string": "Потужність (номінальна): 320 MW\nСпоживання робочої маси: 320 г/с\nМаса: 1,200 кг\nВиробник: Boltzmann Waermerkraftmaschinen",
 			"version_hash": 0
 		},
 		"SHIP_TSUKUYOMI_IOT": {
@@ -3962,11 +3994,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TSUKUYOMI_IOT_DESC": {
-			"string": "Легкі фрегати класу \"Tsukuyomi\" були розроблені в 2190 році для військових операцій по всій Сонячній системі. Вони були першими у своєму роді і заклали основу для сучасних тактичних фрегатів, а їхні п'ять реакторів слугували величезними джерелами енергії для потужних рушіїв.  Після виходу з експлуатації сольо-водних ядерних ракет у військовому флоті, багато з них було знищено або продано приватним військовим підрядникам та корпораціям. \n\nЗавдяки верфям Sin Space Engineering, цей корабель повністю демілітаризований і реконструйований для операцій у зонах кілець. Його сольо-водні реактори були замінені трьома модульними контейнерами для встановлення сучасних систем NTR, а торпедні труби на носі були розділені для розширення трюму і додавання чотирьох кріплень для допоміжного обладнання.",
+			"string": "Легкі фрегати класу \"Tsukuyomi\" були розроблені в 2190 році для військових операцій по всій Сонячній системі. Вони були першими у своєму роді і заклали основу для сучасних тактичних фрегатів, а їхні п'ять реакторів слугували величезними джерелами енергії для потужних рушіїв.  Після виходу з експлуатації сольо-водних ядерних ракет у військовому флоті, багато з них було знищено або продано приватним військовим підрядникам та корпораціям.\n\nЗавдяки верфям Sin Space Engineering, цей корабель повністю демілітаризований і реконструйований для операцій у зонах кілець. Його сольо-водні реактори були замінені трьома модульними контейнерами для встановлення сучасних систем NTR, а торпедні труби на носі були розділені для розширення трюму і додавання чотирьох кріплень для допоміжного обладнання.",
 			"version_hash": 0
 		},
 		"SHIP_TSUKUYOMI_IOT_SPECS": {
-			"string": "Вироблено: Sin Space Engineering / Nakamura Dynamics \nВисокоміцні кріплення: 1 \nТорпедні апарати: 4 \nДок-відсіки: 4 \nТурельні кріплення: 2 \nЕкіпаж: 16 \nСуха маса: 1655,350 кг \nВантажний відсік: 1300 м^3 \nСклад обробленого вантажу: 37,500 кг",
+			"string": "Вироблено: Sin Space Engineering / Nakamura Dynamics\nВисокоміцні кріплення: 1\nТорпедні апарати: 4\nДок-відсіки: 4\nТурельні кріплення: 2\nЕкіпаж: 16\nСуха маса: 1655,350 кг\nВантажний відсік: 1300 м^3\nСклад обробленого вантажу: 37,500 кг",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_TSUYUKOMI_IOT-A": {
@@ -3986,11 +4018,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OCP209_DD_DESC": {
-			"string": "Модель 214-DD є версією ОБП-209, спеціально адаптованою для видобутку корисних копалин всередині кілець. Конструкція, що підтримує трюм, була опорожнена і покрита для збільшення об'єму необробленого вантажу, а додаткова силова інфраструктура дозволяє встановлювати стандартні аксесуари для вантажних відсіків. \nНезважаючи на очевидні переваги, ця конструкція ускладнює обробку руди, а зменшений об'єм складу для оброблених мінералів на борту змушує капітанів більше покладатися на допоміжне обладнання, ніж на більшості інших суден.",
+			"string": "Модель 214-DD є версією ОБП-209, спеціально адаптованою для видобутку корисних копалин всередині кілець. Конструкція, що підтримує трюм, була опорожнена і покрита для збільшення об'єму необробленого вантажу, а додаткова силова інфраструктура дозволяє встановлювати стандартні аксесуари для вантажних відсіків.\nНезважаючи на очевидні переваги, ця конструкція ускладнює обробку руди, а зменшений об'єм складу для оброблених мінералів на борту змушує капітанів більше покладатися на допоміжне обладнання, ніж на більшості інших суден.",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_DD_SPECS": {
-			"string": "Вироблено: Obonto Microengineering \nВисокоміцні кріплення: 2 \nНизькоміцні кріплення: 2 \nДок-відсіки: 4 \nЕкіпаж: 8 \nСуха маса: 190,500 кг\nВантажний відсік: 700 м^3\nСклад обробленого вантажу (сукупний): 36,000 кг",
+			"string": "Вироблено: Obonto Microengineering\nВисокоміцні кріплення: 2\nНизькоміцні кріплення: 2\nДок-відсіки: 4\nЕкіпаж: 8\nСуха маса: 190,500 кг\nВантажний відсік: 700 м^3\nСклад обробленого вантажу (сукупний): 36,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SNAP": {
@@ -3998,11 +4030,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SNAP_DESC": {
-			"string": "Модель 207-SNAP - це версія ОБП-209, в якій реалізована конструкція екскаватора, що розглядалася на етапі розробки прототипу. Її важкі подвійні двері краще підходять для дроблення кільцевих астероїдів, ніж у аналогічної моделі - і, на жаль, для тендітного обладнання, яке вона призначена обслуговувати. \n\nЧерез свою унікальну конфігурацію, допомога автопілота для суден зі змінною геометрією на цій моделі недоступна.",
+			"string": "Модель 207-SNAP - це версія ОБП-209, в якій реалізована конструкція екскаватора, що розглядалася на етапі розробки прототипу. Її важкі подвійні двері краще підходять для дроблення кільцевих астероїдів, ніж у аналогічної моделі - і, на жаль, для тендітного обладнання, яке вона призначена обслуговувати.\n\nЧерез свою унікальну конфігурацію, допомога автопілота для суден зі змінною геометрією на цій моделі недоступна.",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SNAP_SPECS": {
-			"string": "Вироблено: Obonto Microengineering \nВисокоміцні кріплення: 2 \nНизькоміцні кріплення: 2 \nДок-відсіки: 4 \nЕкіпаж: 8 \nСуха маса: 184,500 кг\nВантажний відсік: 610 м^3\nСклад обробленого вантажу (сукупний): 50,000 кг",
+			"string": "Вироблено: Obonto Microengineering\nВисокоміцні кріплення: 2\nНизькоміцні кріплення: 2\nДок-відсіки: 4\nЕкіпаж: 8\nСуха маса: 184,500 кг\nВантажний відсік: 610 м^3\nСклад обробленого вантажу (сукупний): 50,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_COTHON_LUX": {
@@ -4010,11 +4042,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_COTHON_LUX_DESC": {
-			"string": "Цей неофіційний \"модернізований\" варіант Cothon-213 Triplet має додатковий 'відсік для екіпажу' (рятувальну капсулу), додаткову пару маневрових двигунів і кілька \"преміум\" функцій, таких як комбіноване приміщення для відпочинку та їдальня, оббиті дихаючою тканиною сидіння та функціональну вбиральню. Дві капсули з'єднані разом на їхніх базових стикувальних портах і закріплені на рамі стандартним аварійним обладнанням швидкого звільнення. XL означає \"Додаткова Любов\". \n\nКомпанія Sin Space Engineering не надає жодних гарантій, явних чи неявних.",
+			"string": "Цей неофіційний \"модернізований\" варіант Cothon-213 Triplet має додатковий 'відсік для екіпажу' (рятувальну капсулу), додаткову пару маневрових двигунів і кілька \"преміум\" функцій, таких як комбіноване приміщення для відпочинку та їдальня, оббиті дихаючою тканиною сидіння та функціональну вбиральню. Дві капсули з'єднані разом на їхніх базових стикувальних портах і закріплені на рамі стандартним аварійним обладнанням швидкого звільнення. XL означає \"Додаткова Любов\".\n\nКомпанія Sin Space Engineering не надає жодних гарантій, явних чи неявних.",
 			"version_hash": 0
 		},
 		"SHIP_COTHON_LUX_SPECS": {
-			"string": "Вироблено: Sin Space Engineering / Conlido RVM \nНизькоміцні кріплення: 4 \nЕкіпаж: 6 \nСуха маса: 77,250 кг \nВантажний відсік: 260 м^3 \nСклад обробленого вантажу: 25,000 кг",
+			"string": "Вироблено: Sin Space Engineering / Conlido RVM\nНизькоміцні кріплення: 4\nЕкіпаж: 6\nСуха маса: 77,250 кг\nВантажний відсік: 260 м^3\nСклад обробленого вантажу: 25,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_MADCERF_CIV": {
@@ -4026,7 +4058,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_MADCERF_CIV_SPECS": {
-			"string": "Вироблено: Machines Astro-Dynamiques / Obonto Microengineering \nВисокоміцні кріплення: 1 \nНизькоміцні кріплення: 2 \nТурельні кріплення: 2 \nКріплення дронів: 2 \nЕкіпаж: 6 \nСуха маса: 195,000 кг \nВантажний відсік: 1,300 м^3 \nСклад обробленого вантажу: 45,000 кг",
+			"string": "Вироблено: Machines Astro-Dynamiques / Obonto Microengineering\nВисокоміцні кріплення: 1\nНизькоміцні кріплення: 2\nТурельні кріплення: 2\nКріплення дронів: 2\nЕкіпаж: 6\nСуха маса: 195,000 кг\nВантажний відсік: 1,300 м^3\nСклад обробленого вантажу: 45,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_MADCERF_DESC": {
@@ -4038,11 +4070,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_OBERON_DESC": {
-			"string": "Oberon MLP-60 - цікавий корабель, виготовлений компанією United Machine Cults. Спочатку це був автономний транспортний засіб, що запускався електромагнітними рейкотронами для орбітальних гоночних подій. Він був витіснений пізнішими одиницями з термоядерними двигунами, але ентузіасти швидко розкупили залишки, і зрештою він потрапив до кілець. Шість стрічкових радіаторів, по три з кожного боку, охолоджують його високопродуктивний реактор і частково захищають відкриті паливні баки, хоча навряд чи це потрібно через комічну кількість маневрових двигунів судна. \n\nДля того, щоб зробити судно придатним для роботи в кільцях, було здійснено декілька модифікацій: його магнітні контакти були розумно переобладнані в два кріплення високої місноцсті, інфраструктура інтерфейсу була вбудована в невеликий вантажний відсік в носовій частині судна для підтримки Установок з Переробки Мінералів (ледь, і з незначним виділеним внутрішнім простором для їх підтримки), а розкішна рятувальна капсула HAL-9001 слугує комфортною кабіною і відсіком для екіпажу.",
+			"string": "Oberon MLP-60 - цікавий корабель, виготовлений компанією United Machine Cults. Спочатку це був автономний транспортний засіб, що запускався електромагнітними рейкотронами для орбітальних гоночних подій. Він був витіснений пізнішими одиницями з термоядерними двигунами, але ентузіасти швидко розкупили залишки, і зрештою він потрапив до кілець. Шість стрічкових радіаторів, по три з кожного боку, охолоджують його високопродуктивний реактор і частково захищають відкриті паливні баки, хоча навряд чи це потрібно через комічну кількість маневрових двигунів судна.\n\nДля того, щоб зробити судно придатним для роботи в кільцях, було здійснено декілька модифікацій: його магнітні контакти були розумно переобладнані в два кріплення високої місноцсті, інфраструктура інтерфейсу була вбудована в невеликий вантажний відсік в носовій частині судна для підтримки Установок з Переробки Мінералів (ледь, і з незначним виділеним внутрішнім простором для їх підтримки), а розкішна рятувальна капсула HAL-9001 слугує комфортною кабіною і відсіком для екіпажу.",
 			"version_hash": 0
 		},
 		"SHIP_OBERON_SPECS": {
-			"string": "Вироблено: United Machine Cults / Custom-built \nВисокоміцні кріплення: 2 \nКріплення дронів: 1 \nЕкіпаж: 4 \nСуха маса: 26,400 кг \nВантажний відсік: 50 м^3 \nСклад обробленого вантажу: 12,000 кг (сукупний)",
+			"string": "Вироблено: United Machine Cults / Custom-built\nВисокоміцні кріплення: 2\nКріплення дронів: 1\nЕкіпаж: 4\nСуха маса: 26,400 кг\nВантажний відсік: 50 м^3\nСклад обробленого вантажу: 12,000 кг (сукупний)",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_OBERON": {
@@ -4054,11 +4086,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TRTL_RAM_DESC": {
-			"string": "Варіант \"Ringa Aftermarket Modification\" (RAM) моделі KX37, зазвичай просто називають \"Ram\", це модифікаційна схема, яка набула популярності у 2269 році після поширення користувачем RingChan з ніком 'BLKCandy'. Ця схема жертвує помірною кількістю місткості для мінералів, щоб додати живлення і напрямні рейки для двох точок кріплення дронів на хвостовій частині хребтів судна, замінює стаціонарні кріплення двигунів на варіанти з карданним підвісом і переробляє RCS блістери для покращеної мобільності. \n\nНайбільш примітною особливістю є подрібнювач породи типу Prospector, придбаний безпосередньо на ринку утилізації. Його установка робить лише незначні поступки комфорту екіпажу, будучи надзвичайно шумною під час роботи і трохи зменшуючи площу підлоги в зоні відпочинку.",
+			"string": "Варіант \"Ringa Aftermarket Modification\" (RAM) моделі KX37, зазвичай просто називають \"Ram\", це модифікаційна схема, яка набула популярності у 2269 році після поширення користувачем RingChan з ніком 'BLKCandy'. Ця схема жертвує помірною кількістю місткості для мінералів, щоб додати живлення і напрямні рейки для двох точок кріплення дронів на хвостовій частині хребтів судна, замінює стаціонарні кріплення двигунів на варіанти з карданним підвісом і переробляє RCS блістери для покращеної мобільності.\n\nНайбільш примітною особливістю є подрібнювач породи типу Prospector, придбаний безпосередньо на ринку утилізації. Його установка робить лише незначні поступки комфорту екіпажу, будучи надзвичайно шумною під час роботи і трохи зменшуючи площу підлоги в зоні відпочинку.",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_RAM_SPECS": {
-			"string": "Вироблено: Rusatom-Antonoff / Індивідуальне виготовлення \nВисокоміцні кріплення: 1 \nНизькоміцні кріплення: 2 \nКріплення дронів: 2 \nЕкіпаж: 4 \nСуха маса: 42,920 кг \nВантажний відсік: 110 м^3 \nСклад обробленого вантажу: 40,000 кг (сукупний) \nЗахист від ЕМІ: 100 MW",
+			"string": "Вироблено: Rusatom-Antonoff / Індивідуальне виготовлення\nВисокоміцні кріплення: 1\nНизькоміцні кріплення: 2\nКріплення дронів: 2\nЕкіпаж: 4\nСуха маса: 42,920 кг\nВантажний відсік: 110 м^3\nСклад обробленого вантажу: 40,000 кг (сукупний)\nЗахист від ЕМІ: 100 MW",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_TNTRL_FORT": {
@@ -4070,11 +4102,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_ATLAS_WASP_DESC": {
-			"string": "Вироблені в середині 2200-х років, автоматизовані тактичні розвідники Nakamura Dynamics Wasp класу [ВИДАЛЕНО] використовують [ВИДАЛЕНО] як джерело живлення і [ВИДАЛЕНО], забезпечуючи постійну [ВИДАЛЕНО] мегават електричної енергії, доки [ВИДАЛЕНО] транспортного засобу [ВИДАЛЕНО]. Клітка Фарадея ізолює більшу частину транспортного засобу, захищаючи його від статичних розрядів у щільному космічному середовищі та забезпечуючи зручний вектор розсіювання заряду для [ВИДАЛЕНО]. \n\nОтож, це все було весело? Ця версія, ексклюзивно для вас з верфей Sin Space Engineering, тепер абсолютно розкрита, списана та, мабуть, легалізована, з численними корисними особливостями,  таких як ефективний рідинний маховик, \"Корпус реактора\", з якого було вирвано [ВИДАЛЕНО] (він був таким, коли ми його отримали), і, ймовірно, функціональний вантажний відсік, і все це увінчано переобладнаною для її задоволення рятувальною капсулою Conlido Classic™. \n\nГарантія? Чорт забирай, ні. Керуй клятим кораблем, Рінга. І якщо хтось запитає, де ви взяли цю штуку, зателефонуйте нам і надішліть свої журнали, щоб отримати 25% знижку на наступну покупку.",
+			"string": "Вироблені в середині 2200-х років, автоматизовані тактичні розвідники Nakamura Dynamics Wasp класу [ВИДАЛЕНО] використовують [ВИДАЛЕНО] як джерело живлення і [ВИДАЛЕНО], забезпечуючи постійну [ВИДАЛЕНО] мегават електричної енергії, доки [ВИДАЛЕНО] транспортного засобу [ВИДАЛЕНО]. Клітка Фарадея ізолює більшу частину транспортного засобу, захищаючи його від статичних розрядів у щільному космічному середовищі та забезпечуючи зручний вектор розсіювання заряду для [ВИДАЛЕНО].\n\nОтож, це все було весело? Ця версія, ексклюзивно для вас з верфей Sin Space Engineering, тепер абсолютно розкрита, списана та, мабуть, легалізована, з численними корисними особливостями,  таких як ефективний рідинний маховик, \"Корпус реактора\", з якого було вирвано [ВИДАЛЕНО] (він був таким, коли ми його отримали), і, ймовірно, функціональний вантажний відсік, і все це увінчано переобладнаною для її задоволення рятувальною капсулою Conlido Classic™.\n\nГарантія? Чорт забирай, ні. Керуй клятим кораблем, Рінга. І якщо хтось запитає, де ви взяли цю штуку, зателефонуйте нам і надішліть свої журнали, щоб отримати 25% знижку на наступну покупку.",
 			"version_hash": 0
 		},
 		"SHIP_ATLAS_WASP_SPECS": {
-			"string": "Вироблено: Sin Space Engineering / Nakamura Dynamics \nНизькоміцні кріплення: 2 \nКут видхилення рушііїв: 36 град \nЕкіпаж: 3 \nСуха маса: 8,250 кг \nВантажний відсік: 40 м^3 \nСклад обробленого вантажу: 500 кг \nЗахист від ЕМІ: 320 MW",
+			"string": "Вироблено: Sin Space Engineering / Nakamura Dynamics\nНизькоміцні кріплення: 2\nКут видхилення рушііїв: 36 град\nЕкіпаж: 3\nСуха маса: 8,250 кг\nВантажний відсік: 40 м^3\nСклад обробленого вантажу: 500 кг\nЗахист від ЕМІ: 320 MW",
 			"version_hash": 0
 		},
 		"SYSTEM_REACTOR_JURYRIG": {
@@ -4094,7 +4126,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_PROSPECTOR_PIGEON_SPECS": {
-			"string": "Вироблено: Mitsudaya-Starbus / Conlido RVM \nВисокоміцні кріплення: 1 \nНизькоміцні кріплення: 2 \nЕкіпаж: 6 \nСуха маса: 42,300 кг \nВантажний відсік: 70 м^3 \nСклад обробленого вантажу: 14,000 кг",
+			"string": "Вироблено: Mitsudaya-Starbus / Conlido RVM\nВисокоміцні кріплення: 1\nНизькоміцні кріплення: 2\nЕкіпаж: 6\nСуха маса: 42,300 кг\nВантажний відсік: 70 м^3\nСклад обробленого вантажу: 14,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_AT225_STUB": {
@@ -4106,7 +4138,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_AT225_STUB_SPECS": {
-			"string": " Вироблено: Antonoff-Titan Heavy Industries \nНизькоміцні кріплення: 2 \nКріплення дронів: 2 \nДок-відсіки: 4 \nЕкіпаж: 12 \nСуха маса: 160,000 кг\nВантажний відсік: 280 м^3 \nСховище обробленого вантажу: 5,000 кг",
+			"string": " Вироблено: Antonoff-Titan Heavy Industries\nНизькоміцні кріплення: 2\nКріплення дронів: 2\nДок-відсіки: 4\nЕкіпаж: 12\nСуха маса: 160,000 кг\nВантажний відсік: 280 м^3\nСховище обробленого вантажу: 5,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_OCP": {
@@ -4114,11 +4146,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SHIP_TRTL_OCP_DESC": {
-			"string": "\"О, Боже мій, що це таке?\", - сказали вони. \"Це не полетить\", - сказали вони. \"Припиніть нам дзвонити, або ми подамо на вас до суду\", - сказали в унісон і Antonoff, і Obonto. Саме в цьому хорі відмов та скиглення ми створили диво, яким є OK720 TNTRL. \n\nДві запасні половинки відсіків від надлишків Obonto та розрізаний труп K37 об'єдналися, щоб створити цей шедевр, спочатку \"жарт\", опублікований на дошці RingChan /dreamship/ користувачем snownukitro. З по-справжньому величезним вантажним відсіком та підтримкою стандартних для ОБП установок переробки мінералів  та аксесуарів, чотирма кріпленнями низької міцнность для обладнання та неймовірно малою масою для об'єму свого вантажного відсіку, цей монстр ідеально підходить для роботи в кільцях - якщо тільки він ні во що не вріжеться. \n\nНа нього поширюється обмежена гарантія. Ми не замінимо його, якщо ви застрягнете в обмеженому просторі, але продамо вам запасні панелі.",
+			"string": "\"О, Боже мій, що це таке?\", - сказали вони. \"Це не полетить\", - сказали вони. \"Припиніть нам дзвонити, або ми подамо на вас до суду\", - сказали в унісон і Antonoff, і Obonto. Саме в цьому хорі відмов та скиглення ми створили диво, яким є OK720 TNTRL.\n\nДві запасні половинки відсіків від надлишків Obonto та розрізаний труп K37 об'єдналися, щоб створити цей шедевр, спочатку \"жарт\", опублікований на дошці RingChan /dreamship/ користувачем snownukitro. З по-справжньому величезним вантажним відсіком та підтримкою стандартних для ОБП установок переробки мінералів  та аксесуарів, чотирма кріпленнями низької міцнность для обладнання та неймовірно малою масою для об'єму свого вантажного відсіку, цей монстр ідеально підходить для роботи в кільцях - якщо тільки він ні во що не вріжеться.\n\nНа нього поширюється обмежена гарантія. Ми не замінимо його, якщо ви застрягнете в обмеженому просторі, але продамо вам запасні панелі.",
 			"version_hash": 0
 		},
 		"SHIP_TRTL_OCP_SPECS": {
-			"string": "Вироблено: Rusatom-Antonoff / Obonto Microengineering / Sin Space Engineering \nНизькоміцні кріплення: 1 \nДок-відсіки: 4 \nЕкіпаж: 4 \nСуха маса: 86,600 кг \nВантажний відсік: 720 м^3 \nСховище обробленого вантажу: 5,000 кг",
+			"string": "Вироблено: Rusatom-Antonoff / Obonto Microengineering / Sin Space Engineering\nНизькоміцні кріплення: 1\nДок-відсіки: 4\nЕкіпаж: 4\nСуха маса: 86,600 кг\nВантажний відсік: 720 м^3\nСховище обробленого вантажу: 5,000 кг",
 			"version_hash": 0
 		},
 		"SHIP_OCP209_SPECS": {
@@ -4142,7 +4174,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"IOE_MOD_DESCRIPTION": {
-			"string": "Цей порт мода Industries of Enceladus має на меті забезпечити повну сумісність контенту IoE з іншими модами обладнання. \n\nСумісність зі збереженнями, що використовують оригінальний IoE, поки що не підтримується.",
+			"string": "Цей порт мода Industries of Enceladus має на меті забезпечити повну сумісність контенту IoE з іншими модами обладнання.\n\nСумісність зі збереженнями, що використовують оригінальний IoE, поки що не підтримується.",
 			"version_hash": 0
 		},
 		"IOE_MOD_BRIEF": {
@@ -4162,7 +4194,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_FUEL_1000000_SPECS": {
-			"string": "Місткість: 1 000 000 kg \nТип робочої маси: Для теплових ракет",
+			"string": "Місткість: 1 000 000 kg\nТип робочої маси: Для теплових ракет",
 			"version_hash": 0
 		},
 		"SYSTEM_FUEL_2000000": {
@@ -4174,7 +4206,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_FUEL_2000000_SPECS": {
-			"string": "Місткість: 2 000 000 kg \nТип робочої маси: Для теплових ракет",
+			"string": "Місткість: 2 000 000 kg\nТип робочої маси: Для теплових ракет",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PIN150": {
@@ -4182,11 +4214,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PIN150_DESC": {
-			"string": "Rasamama Material Solutions Pin-C50 - це унікальна твердотільна рушійна система, яка використовує імпульсну індукцію для прискорення і векторизації водневої плазми без використання будь-яких механічних компонентів, що значно мінімізує проблеми, пов'язані з пошкодженнями, які виникають при використанні звичайних рушіїв. Однак вони зазнають додаткового навантаження під час прискорення і виходять з ладу при значно нижчих прискореннях, ніж звичайні рушії. \n\nНезважаючи на неймовірну зносостійкість, встановлення важких плазмопроводів і допоміжної енергетичної інфраструктури, а також безпосереднє вбудовування рушіїв у корпус судна вимагає допомоги спеціалістів, яку може бути важко собі дозволити.",
+			"string": "Rasamama Material Solutions Pin-C50 - це унікальна твердотільна рушійна система, яка використовує імпульсну індукцію для прискорення і векторизації водневої плазми без використання будь-яких механічних компонентів, що значно мінімізує проблеми, пов'язані з пошкодженнями, які виникають при використанні звичайних рушіїв. Однак вони зазнають додаткового навантаження під час прискорення і виходять з ладу при значно нижчих прискореннях, ніж звичайні рушії.\n\nНезважаючи на неймовірну зносостійкість, встановлення важких плазмопроводів і допоміжної енергетичної інфраструктури, а також безпосереднє вбудовування рушіїв у корпус судна вимагає допомоги спеціалістів, яку може бути важко собі дозволити.",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PIN150_SPECS": {
-			"string": "Тяга: 150 kN \nШвидкість вихлопу: 90 км/c \nВитрата робочої маси: 1.6 кг/c \nЕнергоспоживання: 90 MW \nТеплоспоживання: 6.8 GW \nРежим роботи: Віртуално змінна тяга \nМаксимальне відхилення вектору тяги: 36 град \nРобоча маса: Воднева плазма \nМаса: 185 кг (на двигун) \nВиробник: Rasamama Material Solutions",
+			"string": "Тяга: 150 kN\nШвидкість вихлопу: 90 км/c\nВитрата робочої маси: 1.6 кг/c\nЕнергоспоживання: 90 MW\nТеплоспоживання: 6.8 GW\nРежим роботи: Віртуално змінна тяга\nМаксимальне відхилення вектору тяги: 36 град\nРобоча маса: Воднева плазма\nМаса: 185 кг (на двигун)\nВиробник: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_BLAST": {
@@ -4198,7 +4230,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_BLAST_SPECS": {
-			"string": "Тяга: 450 kN \nШвидкість вихлопу: 22 км/c \nВитрата робочої маси: 20.5 кг/c \nЕнергоспоживання: 72 MW \nТеплоспоживання: 5.0 GW \nРежим роботи: Змінна тяга \nРобоча маса: Киснево-воднева плазма \nМаса: 145 кг (на двигун) \nВиробник: Electro Ride Systems",
+			"string": "Тяга: 450 kN\nШвидкість вихлопу: 22 км/c\nВитрата робочої маси: 20.5 кг/c\nЕнергоспоживання: 72 MW\nТеплоспоживання: 5.0 GW\nРежим роботи: Змінна тяга\nРобоча маса: Киснево-воднева плазма\nМаса: 145 кг (на двигун)\nВиробник: Electro Ride Systems",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PNTRM": {
@@ -4206,11 +4238,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PNTRM_DESC": {
-			"string": "Видатний успіх PNTR показав Nakamura Dynamics, що віковічну проблему делікатних шарнірних кріплень можна повністю обійти за допомогою твердотільної технології векторизації тяги, і компанія швидко приступила до роботи над ефективним зменшенням масштабу системи для використання в якості маневрових двигунів. \n\nНезважаючи на низьку швидкість вихлопу чистому вигляді, Імпульсний Ядерний Тепловий Двигун (мікро) компенсує це найбільшим ефективним діапазоном векторної тяги на сучасному ринку. Його низька експлуатаційна вартість і швидкий прогрів роблять його ідеальним для важчих кораблів з обмеженою конфігурацією маневрових двигунів",
+			"string": "Видатний успіх PNTR показав Nakamura Dynamics, що віковічну проблему делікатних шарнірних кріплень можна повністю обійти за допомогою твердотільної технології векторизації тяги, і компанія швидко приступила до роботи над ефективним зменшенням масштабу системи для використання в якості маневрових двигунів.\n\nНезважаючи на низьку швидкість вихлопу чистому вигляді, Імпульсний Ядерний Тепловий Двигун (мікро) компенсує це найбільшим ефективним діапазоном векторної тяги на сучасному ринку. Його низька експлуатаційна вартість і швидкий прогрів роблять його ідеальним для важчих кораблів з обмеженою конфігурацією маневрових двигунів",
 			"version_hash": 0
 		},
 		"SYSTEM_THRUSTER_PNTRM_SPECS": {
-			"string": "Тяга: 450 kN \nШвидкість вихлопу: 5 км/с \nВитрата робочої маси: 90.0 кг/с \nЕнергоспоживання: 40 MW \nТеплоспоживання: 1.8 GW \nРежим роботи: Імпульсна тяга \nМаксимальне відхилення вектору тяги: 60 град \nРобоча маса: Киснево-воднева плазма \nМаса: 25 кг (на двигун) \nВиробник: Nakamura Dynamics",
+			"string": "Тяга: 450 kN\nШвидкість вихлопу: 5 км/с\nВитрата робочої маси: 90.0 кг/с\nЕнергоспоживання: 40 MW\nТеплоспоживання: 1.8 GW\nРежим роботи: Імпульсна тяга\nМаксимальне відхилення вектору тяги: 60 град\nРобоча маса: Киснево-воднева плазма\nМаса: 25 кг (на двигун)\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY": {
@@ -4218,11 +4250,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_DESC": {
-			"string": "Протягом співпраці над KTA24 компанія Rusatom-Antonoff швидко визнала недоліки Triskellion-Armstrong AR-1500. Повільний і делікатний пристрій, який використовується як інструмент для видобутку руди, швидко зношує його точні сервоприводи і ретельно сконструйований докінг-адаптер. ORD - це їхня відповідь на ці недоліки. \n\nХоча він є особливо важким і енергоємним через свою громіздку опорну конструкцію, його зносостійкі двигуни і підшипники є життєздатною і довговічною альтернативою аналогам.",
+			"string": "Протягом співпраці над KTA24 компанія Rusatom-Antonoff швидко визнала недоліки Triskellion-Armstrong AR-1500. Повільний і делікатний пристрій, який використовується як інструмент для видобутку руди, швидко зношує його точні сервоприводи і ретельно сконструйований докінг-адаптер. ORD - це їхня відповідь на ці недоліки.\n\nХоча він є особливо важким і енергоємним через свою громіздку опорну конструкцію, його зносостійкі двигуни і підшипники є життєздатною і довговічною альтернативою аналогам.",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_SPECS": {
-			"string": "Сила руки: 3,200 kN \nДосяжність: 40 м \nЕнергоспоживання (пікове): 220 MW \nТочка кріплення: лише високоміцний підвіс \nМаса: 14,000 кг \nВиробник: Rusatom-Antonoff",
+			"string": "Сила руки: 3,200 kN\nДосяжність: 40 м\nЕнергоспоживання (пікове): 220 MW\nТочка кріплення: лише високоміцний підвіс\nМаса: 14,000 кг\nВиробник: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT": {
@@ -4230,11 +4262,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_DESC": {
-			"string": "Маніпулятор проб Runasimi KRB-500 спочатку був розроблений для суден недостатньо фінансованих дослідницьких організацій, але нещодавно знайшов нову нішу в гірничій промисловості як зручна альтернатива системам нанодронів. \n\nПриводи маніпулятора використовують рідинні з'єднання з гальмівними дисками для імітації точності крокових або серво двигунів, що є новаторським рішенням, яке мінімізує витрати на обслуговування і загальну масу.  Крім того, його лапу можна намагнітити, щоб закріплювати на зовнішньому корпусі невеликі феромагнітні об'єкти, такі як корпуси дронів, але її міцність утримання може бути недостатньою для більших суден \n\nПримітка: набори для аналізу та експериментів купуються окремо.",
+			"string": "Маніпулятор проб Runasimi KRB-500 спочатку був розроблений для суден недостатньо фінансованих дослідницьких організацій, але нещодавно знайшов нову нішу в гірничій промисловості як зручна альтернатива системам нанодронів.\n\nПриводи маніпулятора використовують рідинні з'єднання з гальмівними дисками для імітації точності крокових або серво двигунів, що є новаторським рішенням, яке мінімізує витрати на обслуговування і загальну масу.  Крім того, його лапу можна намагнітити, щоб закріплювати на зовнішньому корпусі невеликі феромагнітні об'єкти, такі як корпуси дронів, але її міцність утримання може бути недостатньою для більших суден\n\nПримітка: набори для аналізу та експериментів купуються окремо.",
 			"version_hash": 0
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_SPECS": {
-			"string": "Сила руки: 500 kN \nДосяжність: 35 м \nЕнергоспоживання (пікове): 60 MW \nМаса: 2,050 кг \nВиробник: Runasimi Inc.",
+			"string": "Сила руки: 500 kN\nДосяжність: 35 м\nЕнергоспоживання (пікове): 60 MW\nМаса: 2,050 кг\nВиробник: Runasimi Inc.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_NANI": {
@@ -4242,39 +4274,39 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_NANI_DESC": {
-			"string": "Цей комічно непрактичний і абсолютно огидний головний рушій є логічним завершенням багатьох ночей, проведених за випивкою та роздумами про мету життя. Прийшовши до висновку, що її немає, команда Sin Space Engineering зібралася з думками і створила цю річ. \n\nЗастереження: Omaewamou-Shindeiru вважає, що це дуже смішно і повністю схвалює використання NANI в якості рушія. Може анулювати гарантію на судно. Використання як головного двигуна в деяких судинах може пошкодити ваш реактор.",
+			"string": "Цей комічно непрактичний і абсолютно огидний головний рушій є логічним завершенням багатьох ночей, проведених за випивкою та роздумами про мету життя. Прийшовши до висновку, що її немає, команда Sin Space Engineering зібралася з думками і створила цю річ.\n\nЗастереження: Omaewamou-Shindeiru вважає, що це дуже смішно і повністю схвалює використання NANI в якості рушія. Може анулювати гарантію на судно. Використання як головного двигуна в деяких судинах може пошкодити ваш реактор.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_NANI_SPECS": {
-			"string": "Тяга: 3,450 kN \nШвидкість вихлопу: 132 км/c \nВитрата робочої маси: 0.5 кг/c \nЕнергоспоживання: 200 MW \nТеплоспоживання: 2 GW \nРобоча маса: Надкритична рідка уранова сіль \nЧас роботи: 1 хвилина (прибл.) \nМаса: 10,000 кг \nВиробник: Sin Space Engineering / Omaewamou-Shindeiru",
+			"string": "Тяга: 3,450 kN\nШвидкість вихлопу: 132 км/c\nВитрата робочої маси: 0.5 кг/c\nЕнергоспоживання: 200 MW\nТеплоспоживання: 2 GW\nРобоча маса: Надкритична рідка уранова сіль\nЧас роботи: 1 хвилина (прибл.)\nМаса: 10,000 кг\nВиробник: Sin Space Engineering / Omaewamou-Shindeiru",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI": {
-			"string": "Подвійний двигун MA-NTR600-II ",
+			"string": "Подвійний двигун MA-NTR600-II",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI_DESC": {
-			"string": "NTR600-II, також відомий як \"Gemini\", - це подвійний магнітоплазмодинамічний рушій, здатний забезпечити пристойну тягу з відмінною ефективністю і надійністю.  \n\nЗастереження:  технічне обслуговування цієї конструкції повинно виконуватися тільки інженерами Mitsudaya-Starbus або ліцензованими субпідрядниками. Страхові плани поки що недоступні у зовнішній сонячній системі.",
+			"string": "NTR600-II, також відомий як \"Gemini\", - це подвійний магнітоплазмодинамічний рушій, здатний забезпечити пристойну тягу з відмінною ефективністю і надійністю. \n\nЗастереження:  технічне обслуговування цієї конструкції повинно виконуватися тільки інженерами Mitsudaya-Starbus або ліцензованими субпідрядниками. Страхові плани поки що недоступні у зовнішній сонячній системі.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI_SPECS": {
-			"string": "Тяга: 1,200 kN \nШвидкість вихлопу: 28 км/c \nВитрата робочої маси: 52 кг/c \nЕнергоспоживання: 250 MW \nТеплоспоживання: 16.8 GW \nМаксимальне відхилення вектору тяги: 60 град \nШвидкість зміни вектору тяги: 20 град/с \nРежим роботи: Змінна тяга \nРобоча маса: Воднева плазма \nМаса: 4,350 кг \nВиробник: Mitsudaya-Starbus",
+			"string": "Тяга: 1,200 kN\nШвидкість вихлопу: 28 км/c\nВитрата робочої маси: 52 кг/c\nЕнергоспоживання: 250 MW\nТеплоспоживання: 16.8 GW\nМаксимальне відхилення вектору тяги: 60 град\nШвидкість зміни вектору тяги: 20 град/с\nРежим роботи: Змінна тяга\nРобоча маса: Воднева плазма\nМаса: 4,350 кг\nВиробник: Mitsudaya-Starbus",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ": {
-			"string": "Четверний двигун RA-TNTRL-R44 ",
+			"string": "Четверний двигун RA-TNTRL-R44",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ_DESC": {
-			"string": "Це вже не фантазія, що цей \"рушій\" існує. Rusatom-Antonoff мав на меті конкурувати з іншими багато-двигунними збірками, представивши свою власну, але розробка йшла повільно, і до кінця 22-го століття було випробувано багато прототипів, які зазнали невдачі, не знайшовши жодного життєздатного рішення. \n\nМіфи про процес його винайдення різняться, але загалом припускають, що провідного конструктора проекту відвідав уві сні привид легендарного радянського інженера-ракетобудівника Валентина Глушка. Він промовив одне слово \"Союз\", а потім пішов, залишивши маневровий двиген К44 біля ніг конструктора. \n\nВиробництво цих комбінованих двигунів триває і донині, і це одна з причин, чому рушій К44 все ще такий поширений.",
+			"string": "Це вже не фантазія, що цей \"рушій\" існує. Rusatom-Antonoff мав на меті конкурувати з іншими багато-двигунними збірками, представивши свою власну, але розробка йшла повільно, і до кінця 22-го століття було випробувано багато прототипів, які зазнали невдачі, не знайшовши жодного життєздатного рішення.\n\nМіфи про процес його винайдення різняться, але загалом припускають, що провідного конструктора проекту відвідав уві сні привид легендарного радянського інженера-ракетобудівника Валентина Глушка. Він промовив одне слово \"Союз\", а потім пішов, залишивши маневровий двиген К44 біля ніг конструктора.\n\nВиробництво цих комбінованих двигунів триває і донині, і це одна з причин, чому рушій К44 все ще такий поширений.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ_SPECS": {
-			"string": "Тяга: 1,600 kN \nШвидкість вихлопу: 15 км/c \nВитрата робочої маси: 106.4 кг/c \nЕнергоспоживання: 60 MW \nТеплоспоживання: 12.0 GW \nРежим роботи: Імпульсна тяга \nРобоча маса: Киснево-воднева плазма \nМаса: 650 кг \nВиробник: Rusatom-Antonoff",
+			"string": "Тяга: 1,600 kN\nШвидкість вихлопу: 15 км/c\nВитрата робочої маси: 106.4 кг/c\nЕнергоспоживання: 60 MW\nТеплоспоживання: 12.0 GW\nРежим роботи: Імпульсна тяга\nРобоча маса: Киснево-воднева плазма\nМаса: 650 кг\nВиробник: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER": {
-			"string": "Четверний двигун RA-K69V ",
+			"string": "Четверний двигун RA-K69V",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER_DESC": {
@@ -4282,19 +4314,19 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER_SPECS": {
-			"string": "Тяга: 1,600 kN \nШвидкість вихлопу: 12 км/c \nВитрата робочої маси: 133.2 кг/c \nЕнергоспоживання: 100 MW \nТеплоспоживання: 14.4 GW \nРежим роботи: Імпульсна тяга, Змінний вектор тяги \nМаксимальне відхилення двигуна: 25 град \nШвидкість зміни вектору тяги: 360 град/c \nРобоча маса: Киснево-воднева плазма \nМаса: 950 кг \nВиробник: Custom-built / Rusatom-Antonoff",
+			"string": "Тяга: 1,600 kN\nШвидкість вихлопу: 12 км/c\nВитрата робочої маси: 133.2 кг/c\nЕнергоспоживання: 100 MW\nТеплоспоживання: 14.4 GW\nРежим роботи: Імпульсна тяга, Змінний вектор тяги\nМаксимальне відхилення двигуна: 25 град\nШвидкість зміни вектору тяги: 360 град/c\nРобоча маса: Киснево-воднева плазма\nМаса: 950 кг\nВиробник: Custom-built / Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200": {
-			"string": "Двигун RMS Pin-M200 ",
+			"string": "Двигун RMS Pin-M200",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200_DESC": {
-			"string": "У двигуну Pin-M200 компанії Rasamama Material Solutions реалізована та сама технологія імпульсної індукції, що й у серії твердотільних маневрових двигунів Pin-150, але у більшому масштабі. Масштабування технології робить рушій більш крихким, проте його надійність все ще знаходиться в межах даних конкурентів. \n\nМасштабована технологія має теплоспоживання понад 60 ГВт безпосередньо від реактора. Враховуючи, що це випереджає навіть гоночні реактори, було вирішено включити мікротермоядерний реактор для живлення. На відміну від аналогічних термоядерних рушіїв, цей реактор використовується виключно для забезпечення тепла, а не є необхідним для створення тяги. Обмежений бак термоядерного палива обмежує час горіння приблизно до півтори години.",
+			"string": "У двигуну Pin-M200 компанії Rasamama Material Solutions реалізована та сама технологія імпульсної індукції, що й у серії твердотільних маневрових двигунів Pin-150, але у більшому масштабі. Масштабування технології робить рушій більш крихким, проте його надійність все ще знаходиться в межах даних конкурентів.\n\nМасштабована технологія має теплоспоживання понад 60 ГВт безпосередньо від реактора. Враховуючи, що це випереджає навіть гоночні реактори, було вирішено включити мікротермоядерний реактор для живлення. На відміну від аналогічних термоядерних рушіїв, цей реактор використовується виключно для забезпечення тепла, а не є необхідним для створення тяги. Обмежений бак термоядерного палива обмежує час горіння приблизно до півтори години.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PIN1200_SPECS": {
-			"string": "Тяга: 1,200 kN \nШвидкість вихлопу: 105 км/c \nВитрата робочої маси: 11.4 кг/c \nЕнергоспоживання: 550 MW \nМаксимальне відхилення вектору тяги: 40 град \nРежим роботи: Змінна тяга \nРобоча маса: Воднева плазма / уранова сіль \nЧас горіння: 90 хвилин (прибл.) \nМаса: 11,350 кг \nВиробник: Rasamama Material Solutions",
+			"string": "Тяга: 1,200 kN\nШвидкість вихлопу: 105 км/c\nВитрата робочої маси: 11.4 кг/c\nЕнергоспоживання: 550 MW\nМаксимальне відхилення вектору тяги: 40 град\nРежим роботи: Змінна тяга\nРобоча маса: Воднева плазма / уранова сіль\nЧас горіння: 90 хвилин (прибл.)\nМаса: 11,350 кг\nВиробник: Rasamama Material Solutions",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK": {
@@ -4302,11 +4334,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK_DESC": {
-			"string": "Двигун спрямованої термоядерної детонації від Nakamura Dynamics є одним з найпотужніших - і найперших! - термоядерних рушіїв, що досі існують на ринку. Популяризований тепер сумнозвісною рекламою 2214, що супроводжувалася піснею Vengaboys \"Boom, Boom, Boom, Boom\", NDDFD використовує потужні електромагніти для подрібнення перегрітих феромагнітних оболонок, що містять дейтерій і тритій під тиском, а потім спрямовує детонацію, що утворюється в результаті, назовні через сопло у вигляді клітки. \n\nНа відміну від свого конкурента, NDDFD потребує величезного і безперервного постачання енергії для підтримання тяги, а його відносно великі паливні таблетки і спеціалізоване обладнання подачі різко обмежують запас палива на малих суднах.",
+			"string": "Двигун спрямованої термоядерної детонації від Nakamura Dynamics є одним з найпотужніших - і найперших! - термоядерних рушіїв, що досі існують на ринку. Популяризований тепер сумнозвісною рекламою 2214, що супроводжувалася піснею Vengaboys \"Boom, Boom, Boom, Boom\", NDDFD використовує потужні електромагніти для подрібнення перегрітих феромагнітних оболонок, що містять дейтерій і тритій під тиском, а потім спрямовує детонацію, що утворюється в результаті, назовні через сопло у вигляді клітки.\n\nНа відміну від свого конкурента, NDDFD потребує величезного і безперервного постачання енергії для підтримання тяги, а його відносно великі паливні таблетки і спеціалізоване обладнання подачі різко обмежують запас палива на малих суднах.",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK_SPECS": {
-			"string": "Тяга: 1,800 kN \nШвидкість вихлопу: 1,850 км/c \nВитрата робочої маси: 1 кг/c \nЕнергоспоживання: 445 MW \nРежим роботи: Імпульсна тяга \n Робоча маса: Воднева плазма \nТермоядерне паливо: D-T \nЧас роботи: 30 хвилин (прибл.) \nМаса: 4,650 кг \nВиробник: Nakamura Dynamics",
+			"string": "Тяга: 1,800 kN\nШвидкість вихлопу: 1,850 км/c\nВитрата робочої маси: 1 кг/c\nЕнергоспоживання: 445 MW\nРежим роботи: Імпульсна тяга\n Робоча маса: Воднева плазма\nТермоядерне паливо: D-T\nЧас роботи: 30 хвилин (прибл.)\nМаса: 4,650 кг\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN": {
@@ -4318,7 +4350,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN_SPECS": {
-			"string": "Тяга: 6,900 kN \nШвидкість вихлопу: 66 км/с \nВитрата робочої маси: 104.5 кг/с \nЕнергоспоживання: 50 MW \nРежим роботи: Змінна тяга \nРобоча маса: Киснево-воднева плазма \nМаса: 10,000 кг \nВиробник: Nakamura Dynamics",
+			"string": "Тяга: 6,900 kN\nШвидкість вихлопу: 66 км/с\nВитрата робочої маси: 104.5 кг/с\nЕнергоспоживання: 50 MW\nРежим роботи: Змінна тяга\nРобоча маса: Киснево-воднева плазма\nМаса: 10,000 кг\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PMS": {
@@ -4330,7 +4362,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MAIN_ENGINE_PMS_SPECS": {
-			"string": "Тяга: 3,000 kN \nШвидкість вихлопу: 3 км/с \nВитрата робочої маси: 1,000 кг/с \nЕнергоспоживання: 20 MW \nТеплоспоживання: 4.5 GW \nРежим роботи: Змінна тяга \nРобоча маса: Киснево-воднева плазма \nМаса: 250 кг \nВиробник: Nakamura Dynamics",
+			"string": "Тяга: 3,000 kN\nШвидкість вихлопу: 3 км/с\nВитрата робочої маси: 1,000 кг/с\nЕнергоспоживання: 20 MW\nТеплоспоживання: 4.5 GW\nРежим роботи: Змінна тяга\nРобоча маса: Киснево-воднева плазма\nМаса: 250 кг\nВиробник: Nakamura Dynamics",
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM": {
@@ -4342,7 +4374,7 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_SPECS": {
-			"string": "Ефективна дальність: 800 м \nЕнергоспоживання: 120 MW \nВихідна потужність: 90 MW \nДовжина хвилі: 1 см \nМаса: 400 кг \nВиробник: Rusatom-Antonoff",
+			"string": "Ефективна дальність: 800 м\nЕнергоспоживання: 120 MW\nВихідна потужність: 90 MW\nДовжина хвилі: 1 см\nМаса: 400 кг\nВиробник: Rusatom-Antonoff",
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT": {
@@ -4350,11 +4382,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT_DESC": {
-			"string": "Ця версія Направленої Мікрохвильової Гармати від Rusatom-Antonoff встановлена на корпус турелі Nakamura Dynamics NDPT. Вона має схожі характеристики керування і можливості налаштування параметрів конфігурації з їхньою лінійкою точкових оборонних турелей 42xx, хоча її гімбальний привід зменшено для належного керування важкими кабелями змінного струму. \n\nНМГ-турель може автоматично захоплювати і відстежувати цілі, але, на відміну від свого колеги рейкотрона, не потребує ручного керування для ведення вогню.",
+			"string": "Ця версія Направленої Мікрохвильової Гармати від Rusatom-Antonoff встановлена на корпус турелі Nakamura Dynamics NDPT. Вона має схожі характеристики керування і можливості налаштування параметрів конфігурації з їхньою лінійкою точкових оборонних турелей 42xx, хоча її гімбальний привід зменшено для належного керування важкими кабелями змінного струму.\n\nНМГ-турель може автоматично захоплювати і відстежувати цілі, але, на відміну від свого колеги рейкотрона, не потребує ручного керування для ведення вогню.",
 			"version_hash": 0
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT_SPECS": {
-			"string": "Ефективна дальність: 800 м \nШІ наведення: Клас 1 \nЕнергоспоживання: 120 MW \nВихідна потужність: 90 MW \nДовжина хвилі: 1 см \nМаса: 3,000 кг \nВиробник: Rusatom",
+			"string": "Ефективна дальність: 800 м\nШІ наведення: Клас 1\nЕнергоспоживання: 120 MW\nВихідна потужність: 90 MW\nДовжина хвилі: 1 см\nМаса: 3,000 кг\nВиробник: Rusatom",
 			"version_hash": 0
 		},
 		"SYSTEM_PDTL": {
@@ -4366,11 +4398,11 @@ const TRANSLATIONS = {
 			"version_hash": 0
 		},
 		"SYSTEM_PDTL_DESC": {
-			"string": "Невеликий лазер, прикріплений до основи турелі, забезпечує широкий кут огляду з місця встановлення. Нижча потужність потребує трохи більше часу на руйнування каменів, проте це зменшує пошкодження по цілях. Він стріляє автоматично, тому користувачам рекомендується мати належний контроль над своїми системами IFF, щоб запобігти небажаним конфліктам. \n\nОБЛАДНАННЯ НАДАЄТЬСЯ «ЯК Є», БЕЗ БУДЬ-ЯКИХ ГАРАНТІЙ, ЯВНИХ ЧИ НЕЯВНИХ. КОРИСТУВАЧ БЕРЕ НА СЕБЕ ВСЮ ВІДПОВІДАЛЬНІСТЬ ЗА ВИКОРИСТАННЯ ЦЬОГО ОБЛАДНАННЯ.",
+			"string": "Невеликий лазер, прикріплений до основи турелі, забезпечує широкий кут огляду з місця встановлення. Нижча потужність потребує трохи більше часу на руйнування каменів, проте це зменшує пошкодження по цілях. Він стріляє автоматично, тому користувачам рекомендується мати належний контроль над своїми системами IFF, щоб запобігти небажаним конфліктам.\n\nОБЛАДНАННЯ НАДАЄТЬСЯ «ЯК Є», БЕЗ БУДЬ-ЯКИХ ГАРАНТІЙ, ЯВНИХ ЧИ НЕЯВНИХ. КОРИСТУВАЧ БЕРЕ НА СЕБЕ ВСЮ ВІДПОВІДАЛЬНІСТЬ ЗА ВИКОРИСТАННЯ ЦЬОГО ОБЛАДНАННЯ.",
 			"version_hash": 0
 		},
 		"SYSTEM_PDTL_SPECS": {
-			"string": "Ефективна дальність: 1,000 м \nШІ наведення: Клас 1 \nЕнергоспоживання (пікове): 80 MW \nМаса: 1,500 кг \nВиробник: Nakamura Dynamics, Coherent Light",
+			"string": "Ефективна дальність: 1,000 м\nШІ наведення: Клас 1\nЕнергоспоживання (пікове): 80 MW\nМаса: 1,500 кг\nВиробник: Nakamura Dynamics, Coherent Light",
 			"version_hash": 0
 		}
 	},
@@ -4380,7 +4412,7 @@ const TRANSLATIONS = {
 			"version_hash": 3275038314
 		},
 		"SYSTEM_CARGO_AUX_FAB_DESC": {
-			"string": "一台由辛空间工程定制的、完全未经授权的怪物装置，在 2260 年代于环带矿工中深受喜爱。旅行者 RSLS MPU 的制造单元被拆除，并重新安置到货舱更靠前的位置，同时配备了一个小型矿物储存空间，以取代其专用的进料斗。 \n\n由于其电源总线被替换为低级分配器，预计与标准单元相比，会有中等程度的功率效率损失。 \n\n免责声明：中村动力公司对本设备不提供任何保修服务，也不明示或暗示其属于公司产品系列。使用改装设备可能会造成损害并带来意外危险。",
+			"string": "一台由辛空间工程定制的、完全未经授权的怪物装置，在 2260 年代于环带矿工中深受喜爱。旅行者 RSLS MPU 的制造单元被拆除，并重新安置到货舱更靠前的位置，同时配备了一个小型矿物储存空间，以取代其专用的进料斗。\n\n由于其电源总线被替换为低级分配器，预计与标准单元相比，会有中等程度的功率效率损失。\n\n免责声明：中村动力公司对本设备不提供任何保修服务，也不明示或暗示其属于公司产品系列。使用改装设备可能会造成损害并带来意外危险。",
 			"version_hash": 2811765356
 		},
 		"SYSTEM_CARGO_AUX_FAB_SPECS": {
@@ -4388,7 +4420,7 @@ const TRANSLATIONS = {
 			"version_hash": 571134218
 		},
 		"SYSTEM_CARGO_AUX_FAB_MANUAL": {
-			"string": "需要 MPU 才能正常使用。 \n被动增加舰载成品矿物和推进剂的储量。 \n成品矿物被储存在单独的容器中，每种矿物的容量有限。 \n以一定倍率提高 MPU 速度。 \n改变了 MPU 对每个矿块的处理速度和功耗。\n以铁（Fe）与钒（V）9:1 的比例生产动能弹药。 \n以铁（Fe）与铂（Pt）4:1 的比例生产纳米无人机组件。 \n占用部分货舱空间。",
+			"string": "需要 MPU 才能正常使用。\n被动增加舰载成品矿物和推进剂的储量。\n成品矿物被储存在单独的容器中，每种矿物的容量有限。\n以一定倍率提高 MPU 速度。\n改变了 MPU 对每个矿块的处理速度和功耗。\n以铁（Fe）与钒（V）9:1 的比例生产动能弹药。\n以铁（Fe）与铂（Pt）4:1 的比例生产纳米无人机组件。\n占用部分货舱空间。",
 			"version_hash": 783944584
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB": {
@@ -4396,7 +4428,7 @@ const TRANSLATIONS = {
 			"version_hash": 1206647390
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_DESC": {
-			"string": "拉萨玛玛材料解决方案的便携式装配线堪称自动化的奇迹，它融合了两个 1 级人工智能（阿尔忒弥斯和阿波罗）以对抗关系监督彼此的工作。其卓越的生产速度完全得益于两者不断的情境优化，且其大型出料斗可与船舶内部弹药库相连，作为额外的弹药存储单元。\n\n免责声明：人工智能规格符合 2184 年《洛杉矶公约》的 1 级分类标准。阿尔忒弥斯和阿波罗均不具备感知或沟通能力。如发现任何异常行为，请立即向 ATLAS 报告。 ",
+			"string": "拉萨玛玛材料解决方案的便携式装配线堪称自动化的奇迹，它融合了两个 1 级人工智能（阿尔忒弥斯和阿波罗）以对抗关系监督彼此的工作。其卓越的生产速度完全得益于两者不断的情境优化，且其大型出料斗可与船舶内部弹药库相连，作为额外的弹药存储单元。\n\n免责声明：人工智能规格符合 2184 年《洛杉矶公约》的 1 级分类标准。阿尔忒弥斯和阿波罗均不具备感知或沟通能力。如发现任何异常行为，请立即向 ATLAS 报告。",
 			"version_hash": 3039338460
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_SPECS": {
@@ -4404,7 +4436,7 @@ const TRANSLATIONS = {
 			"version_hash": 441347358
 		},
 		"SYSTEM_CARGO_AUX_BIGFAB_MANUAL": {
-			"string": "需要 MPU 才能正常使用。 \n被动增加舰载弹药和纳米无人机的储量。 \n以铁（Fe）与钒（V）9:1 的比例生产动能弹药。 \n以铁（Fe）与铂（Pt）4:1 的比例生产纳米无人机组件。 \n占用部分货舱空间。",
+			"string": "需要 MPU 才能正常使用。\n被动增加舰载弹药和纳米无人机的储量。\n以铁（Fe）与钒（V）9:1 的比例生产动能弹药。\n以铁（Fe）与铂（Pt）4:1 的比例生产纳米无人机组件。\n占用部分货舱空间。",
 			"version_hash": 1621372241
 		},
 		"SYSTEM_CARGO_MPU_FURN": {
@@ -4436,7 +4468,7 @@ const TRANSLATIONS = {
 			"version_hash": 2391507102
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30_DESC": {
-			"string": "拉萨玛玛材料解决方案 RP-25 是一款不起眼的矿石预处理器，专为在船舶货舱内熔化矿物块中的冰而设计，几乎不涉及其他功能。该装置利用反应堆涡轮机排放管线的热能，且运行所需电能极少。 \n\n反作用工质通过安装在船体上的冷凝器-散热器面板进行回收。拉萨玛玛材料解决方案建议每月进行流量测试，然后使用热气吹扫，以防止结垢。",
+			"string": "拉萨玛玛材料解决方案 RP-25 是一款不起眼的矿石预处理器，专为在船舶货舱内熔化矿物块中的冰而设计，几乎不涉及其他功能。该装置利用反应堆涡轮机排放管线的热能，且运行所需电能极少。\n\n反作用工质通过安装在船体上的冷凝器-散热器面板进行回收。拉萨玛玛材料解决方案建议每月进行流量测试，然后使用热气吹扫，以防止结垢。",
 			"version_hash": 2781581084
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_0x30_SPECS": {
@@ -4448,7 +4480,7 @@ const TRANSLATIONS = {
 			"version_hash": 229172282
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_DESC": {
-			"string": "中村动力的大型矿石预处理器在处理矿石块时，充分利用其基本工作原理。货舱内的自由蒸汽被该设备的大型环形散热器过热，从而快速升华水冰，并预热由此产生的金属颗粒，以实现更高效的加工。 \n\n虽然部分工艺蒸汽可以作为推进剂回收，但该装置的紧凑型冷凝器往往因体积庞大和温度过高而超负荷。 \n\n免责声明：没有任何脑叶切除者在本装置的研发过程中受到伤害。",
+			"string": "中村动力的大型矿石预处理器在处理矿石块时，充分利用其基本工作原理。货舱内的自由蒸汽被该设备的大型环形散热器过热，从而快速升华水冰，并预热由此产生的金属颗粒，以实现更高效的加工。\n\n虽然部分工艺蒸汽可以作为推进剂回收，但该装置的紧凑型冷凝器往往因体积庞大和温度过高而超负荷。\n\n免责声明：没有任何脑叶切除者在本装置的研发过程中受到伤害。",
 			"version_hash": 1452141553
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_20x10_SPECS": {
@@ -4460,7 +4492,7 @@ const TRANSLATIONS = {
 			"version_hash": 2547585297
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_DESC": {
-			"string": "MPP-N1 是市场上最优秀的矿物预处理设备之一，凭借其磁流体动力学系统，在效率提升和推进剂回收率方面表现出色。\n\n该装置将反应堆动力装置的废气作为其热源，通过其中心的加热泡将其排放到货仓中。加热泡周围的电磁线圈通过感应加热来控制温度。 \n\n加工蒸汽和微量矿物通过带挡板的冷凝器进行回收。为确保最高效率，建议在飞行 320 小时后更换冷凝器组件。",
+			"string": "MPP-N1 是市场上最优秀的矿物预处理设备之一，凭借其磁流体动力学系统，在效率提升和推进剂回收率方面表现出色。\n\n该装置将反应堆动力装置的废气作为其热源，通过其中心的加热泡将其排放到货仓中。加热泡周围的电磁线圈通过感应加热来控制温度。\n\n加工蒸汽和微量矿物通过带挡板的冷凝器进行回收。为确保最高效率，建议在飞行 320 小时后更换冷凝器组件。",
 			"version_hash": 663972734
 		},
 		"SYSTEM_CARGO_AUX_PREPROC_40x20_SPECS": {
@@ -4472,7 +4504,7 @@ const TRANSLATIONS = {
 			"version_hash": 3627447616
 		},
 		"SYSTEM_CARGO_PREPROC_P15_DESC": {
-			"string": "RCC 是在货仓改造技术的早期阶段制造出来的，与当时的大多数公司不同，它专注于将矿石送入处理器的能力，而非矿石从处理器中输出的效率。通过处理器中的点火激光器点燃一层均匀但精细的镁涂层，人为地使水熔化，从而缩短了矿块通过处理器的耗时。点火产生的额外热量会进一步地轻微熔化矿块，但过程中产生的大量杂质使其不适合用于推进剂回收。 \n\n镁粉可在土卫二主站免费补充。",
+			"string": "RCC 是在货仓改造技术的早期阶段制造出来的，与当时的大多数公司不同，它专注于将矿石送入处理器的能力，而非矿石从处理器中输出的效率。通过处理器中的点火激光器点燃一层均匀但精细的镁涂层，人为地使水熔化，从而缩短了矿块通过处理器的耗时。点火产生的额外热量会进一步地轻微熔化矿块，但过程中产生的大量杂质使其不适合用于推进剂回收。\n\n镁粉可在土卫二主站免费补充。",
 			"version_hash": 3900349306
 		},
 		"SYSTEM_CARGO_PREPROC_P15_SPECS": {
@@ -4488,7 +4520,7 @@ const TRANSLATIONS = {
 			"version_hash": 378451025
 		},
 		"SYSTEM_CARGO_PREPROC_M35_DESC": {
-			"string": "这个专用处理单元利用进入槽内的矿石块进行解构性熔化，从而形成更易碎的冰结构。该单元还配备了一个辅助效率单元，可直接捆绑在 MPU 单元上，以提高处理速度和矿物回收率。 \n\n该设备确实收到了来自长期使用它的公司的大量批评，因为其专有组件在使用几个月后就会迅速分解失效。",
+			"string": "这个专用处理单元利用进入槽内的矿石块进行解构性熔化，从而形成更易碎的冰结构。该单元还配备了一个辅助效率单元，可直接捆绑在 MPU 单元上，以提高处理速度和矿物回收率。\n\n该设备确实收到了来自长期使用它的公司的大量批评，因为其专有组件在使用几个月后就会迅速分解失效。",
 			"version_hash": 2940725549
 		},
 		"SYSTEM_CARGO_PREPROC_M35_SPECS": {
@@ -4504,7 +4536,7 @@ const TRANSLATIONS = {
 			"version_hash": 3604956203
 		},
 		"SYSTEM_CARGO_PREPROC_M85_DESC": {
-			"string": "光田-星际客车的外套层结合了高性能线圈与模式识别芯片，以优化冰层的融化与穿透。模式识别 AI 芯片的使用源自 21 世纪初大语言模型算法盛行时期的一种地质勘探方法；该技术通过观察来确定一种在矿物损失不超过基础单元的情况下，最优地破碎矿石的方法。使用此装置会带来巨大的电力成本，因为每个矿石块在扫描区域内的全程跟踪都会产生额外的电力消耗。 \n\n后续的设备采用了专用的熔化激光器，以进一步提高加工效率，这与预处理器设备上所使用的激光器类似。虽然每个矿块产生的功耗远高于其他设备，但其处理能力无与伦比，并且相较于其他商用设备，能进一步降低矿石中的水分含量。",
+			"string": "光田-星际客车的外套层结合了高性能线圈与模式识别芯片，以优化冰层的融化与穿透。模式识别 AI 芯片的使用源自 21 世纪初大语言模型算法盛行时期的一种地质勘探方法；该技术通过观察来确定一种在矿物损失不超过基础单元的情况下，最优地破碎矿石的方法。使用此装置会带来巨大的电力成本，因为每个矿石块在扫描区域内的全程跟踪都会产生额外的电力消耗。\n\n后续的设备采用了专用的熔化激光器，以进一步提高加工效率，这与预处理器设备上所使用的激光器类似。虽然每个矿块产生的功耗远高于其他设备，但其处理能力无与伦比，并且相较于其他商用设备，能进一步降低矿石中的水分含量。",
 			"version_hash": 3954154303
 		},
 		"SYSTEM_CARGO_PREPROC_M85_SPECS": {
@@ -4528,7 +4560,7 @@ const TRANSLATIONS = {
 			"version_hash": 3133945664
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K_DESC": {
-			"string": "康列多 RVM 内部存储架在 22 世纪初经过小行星带矿工的反复试验和测试，其设计理念相对简单，但执行过程却颇为复杂。这款模块化改装套件可将现有装置连接到市场上大多数大型船只的加工物料线上 \n\n额外的微型货舱最初是第三方加装的，但由于其极高的受欢迎程度，康列多毫不掩饰地将其融入了基础型号。",
+			"string": "康列多 RVM 内部存储架在 22 世纪初经过小行星带矿工的反复试验和测试，其设计理念相对简单，但执行过程却颇为复杂。这款模块化改装套件可将现有装置连接到市场上大多数大型船只的加工物料线上\n\n额外的微型货舱最初是第三方加装的，但由于其极高的受欢迎程度，康列多毫不掩饰地将其融入了基础型号。",
 			"version_hash": 3406312981
 		},
 		"SYSTEM_CARGO_AUX_STORAGE_4K_SPECS": {
@@ -4544,7 +4576,7 @@ const TRANSLATIONS = {
 			"version_hash": 3193540710
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K_DESC": {
-			"string": "泰坦重工的内部存储解决方案既新颖又颇具实验性。通过利用来自飞船散热器的反应堆热量，处理后的材料可以无限期地保持液态，从而使存储效率提高多达 20%。 \n\n一些矿工已开始将该装置用作初级矿石预处理器，因为相对较薄的隔热层会向储罐之间的空间散热。泰坦重工并不认可也不建议这种使用方式。",
+			"string": "泰坦重工的内部存储解决方案既新颖又颇具实验性。通过利用来自飞船散热器的反应堆热量，处理后的材料可以无限期地保持液态，从而使存储效率提高多达 20%。\n\n一些矿工已开始将该装置用作初级矿石预处理器，因为相对较薄的隔热层会向储罐之间的空间散热。泰坦重工并不认可也不建议这种使用方式。",
 			"version_hash": 3863630450
 		},
 		"SYSTEM_CARGO_AUX_STORPROC_8K_SPECS": {
@@ -4624,7 +4656,7 @@ const TRANSLATIONS = {
 			"version_hash": 1778006663
 		},
 		"SYSTEM_CREW_ADD_BUNK2_DESC": {
-			"string": "一模一样，再来一个！双层床 X2 本质上就是两个双层床 X1，以更高效的配置安装，但它的好处就到此为止了。 \n\n大多数潜在雇员在船上看到一个，就会望而却步，更不用说两个了。尽管如此，它们无疑是增加船员容量的一个选择，并且经常被小型月间运输船大量使用，因为这些船更看重容量和便利性，而非乘客的舒适度。",
+			"string": "一模一样，再来一个！双层床 X2 本质上就是两个双层床 X1，以更高效的配置安装，但它的好处就到此为止了。\n\n大多数潜在雇员在船上看到一个，就会望而却步，更不用说两个了。尽管如此，它们无疑是增加船员容量的一个选择，并且经常被小型月间运输船大量使用，因为这些船更看重容量和便利性，而非乘客的舒适度。",
 			"version_hash": 913173296
 		},
 		"SYSTEM_CREW_ADD_BUNK2_SPECS": {
@@ -4636,7 +4668,7 @@ const TRANSLATIONS = {
 			"version_hash": 659907056
 		},
 		"SYSTEM_CREW_ADD_CAPSULE_DESC": {
-			"string": "鲁纳斯米在船员居住市场上一直是低端酒店市场中的主流产品，由一个轻便、耐压的模块组成，内部设有两张胶囊床、一个基本的套间式卫生间，以及用于存放船员物品和给养的储物空间。内部氧气储罐和压力服架确保在非工作时间的船体破裂不会立即导致船员失去行动能力。 \n\n压力服需单独购买。请定期检查储气罐压力，并至少每周按照手册中的说明进行一次密封性检查。鲁纳斯米公司对因设备维护不当而造成的损坏不承担责任。",
+			"string": "鲁纳斯米在船员居住市场上一直是低端酒店市场中的主流产品，由一个轻便、耐压的模块组成，内部设有两张胶囊床、一个基本的套间式卫生间，以及用于存放船员物品和给养的储物空间。内部氧气储罐和压力服架确保在非工作时间的船体破裂不会立即导致船员失去行动能力。\n\n压力服需单独购买。请定期检查储气罐压力，并至少每周按照手册中的说明进行一次密封性检查。鲁纳斯米公司对因设备维护不当而造成的损坏不承担责任。",
 			"version_hash": 4278800497
 		},
 		"SYSTEM_CREW_ADD_CAPSULE_SPECS": {
@@ -4644,7 +4676,7 @@ const TRANSLATIONS = {
 			"version_hash": 746481602
 		},
 		"SYSTEM_CREW_ADD_MANUAL": {
-			"string": "增加或减少总乘员容量。  \n增加或减少运行时的每日乘员士气下降。  \n不快乐的乘员可能导致更差的操作结果。  \n不需要功率或反应堆热量。",
+			"string": "增加或减少总乘员容量。 \n增加或减少运行时的每日乘员士气下降。 \n不快乐的乘员可能导致更差的操作结果。 \n不需要功率或反应堆热量。",
 			"version_hash": 1498043543
 		},
 		"SYSTEM_CREW_MOD_HOME": {
@@ -4652,7 +4684,7 @@ const TRANSLATIONS = {
 			"version_hash": 512073234
 		},
 		"SYSTEM_CREW_MOD_HOME_DESC": {
-			"string": "康列多的 “微重力之家” 套件是一款面向家庭船只和轻型运输船的简易模块化套件。它包括一个供船员宿舍使用的共享多通道娱乐系统、厨房中的冰箱和改进型食品加工单元，以及对洗手间的几处调整，如多模式淋浴头和记忆海绵马桶坐垫。 \n\n注意：淋浴喷头的喷雾模式不适合在零重力环境下使用。为达到最佳效果，请勿使用含次氯酸的清洁剂清洗表面或坐垫。",
+			"string": "康列多的 “微重力之家” 套件是一款面向家庭船只和轻型运输船的简易模块化套件。它包括一个供船员宿舍使用的共享多通道娱乐系统、厨房中的冰箱和改进型食品加工单元，以及对洗手间的几处调整，如多模式淋浴头和记忆海绵马桶坐垫。\n\n注意：淋浴喷头的喷雾模式不适合在零重力环境下使用。为达到最佳效果，请勿使用含次氯酸的清洁剂清洗表面或坐垫。",
 			"version_hash": 1541538016
 		},
 		"SYSTEM_CREW_MOD_HOME_SPECS": {
@@ -4664,7 +4696,7 @@ const TRANSLATIONS = {
 			"version_hash": 1009235224
 		},
 		"SYSTEM_CREW_MOD_KMX_DESC": {
-			"string": "安东诺夫 KMX 被宣传为一种长期飞行舒适系统，专为月间货运机组和客运飞船设计。 \n\n它配备一套完整的水回收系统，对厨房、盥洗室和休闲甲板进行了一系列改进（并且适用于在大多数常见船体构型上安装，若其构型尚未具备这些设施），以及为大多数标准座椅提供座椅通风，机组人员通常认为，与没有这些设施的飞行相比，装备 KMX 升级版的飞行体验更佳。",
+			"string": "安东诺夫 KMX 被宣传为一种长期飞行舒适系统，专为月间货运机组和客运飞船设计。\n\n它配备一套完整的水回收系统，对厨房、盥洗室和休闲甲板进行了一系列改进（并且适用于在大多数常见船体构型上安装，若其构型尚未具备这些设施），以及为大多数标准座椅提供座椅通风，机组人员通常认为，与没有这些设施的飞行相比，装备 KMX 升级版的飞行体验更佳。",
 			"version_hash": 634832562
 		},
 		"SYSTEM_CREW_MOD_KMX_SPECS": {
@@ -4676,7 +4708,7 @@ const TRANSLATIONS = {
 			"version_hash": 2866422882
 		},
 		"SYSTEM_CREW_MOD_OCM_DESC": {
-			"string": "友邦拓微型工程的 OCM-36 彻底改造了船上居住环境，引入了现代化的豪华配置，让那些曾参观或居住在其空间站中的人倍感亲切。此次购买涵盖了友邦拓（或其他获得许可的）翻新商的全部劳动力成本，其中包括使用中村动力的 2 级 AI 系统来优化不同的内部几何结构。 \n\n如果配备可调节寝具、独立娱乐系统和独立浴室的独立船员舱还无法满足需求，那么厨房里配备的全套大和品牌料理台、丰富多样且宽敞的娱乐区，以及经过全面翻新的现代时尚驾驶舱——更不用说令人愉悦的墙面覆层和用于零重力行动的低矮扶手了——定能满足您的需求。",
+			"string": "友邦拓微型工程的 OCM-36 彻底改造了船上居住环境，引入了现代化的豪华配置，让那些曾参观或居住在其空间站中的人倍感亲切。此次购买涵盖了友邦拓（或其他获得许可的）翻新商的全部劳动力成本，其中包括使用中村动力的 2 级 AI 系统来优化不同的内部几何结构。\n\n如果配备可调节寝具、独立娱乐系统和独立浴室的独立船员舱还无法满足需求，那么厨房里配备的全套大和品牌料理台、丰富多样且宽敞的娱乐区，以及经过全面翻新的现代时尚驾驶舱——更不用说令人愉悦的墙面覆层和用于零重力行动的低矮扶手了——定能满足您的需求。",
 			"version_hash": 3448327638
 		},
 		"SYSTEM_CREW_MOD_OCM_SPECS": {
@@ -4716,7 +4748,7 @@ const TRANSLATIONS = {
 			"version_hash": 4041067218
 		},
 		"SYSTEM_EXODYN_DESC": {
-			"string": "THI 货运集装箱的实验性动态变体，于 2200 年代中期向公众发布。需要现场矿物处理单元才能使用。购买货运吊篮设备时，会附带一份租赁协议，只要所有者持有许可证，就会持续提供新的吊舱。 \n\nDyna-Cargo 商标为泰坦重工版权所有。土卫二空间站控制中心警告称，使用某些 RCS 配置进行改装可能会使集装箱的微型反应堆过热，船长需承担所有相关责任。",
+			"string": "THI 货运集装箱的实验性动态变体，于 2200 年代中期向公众发布。需要现场矿物处理单元才能使用。购买货运吊篮设备时，会附带一份租赁协议，只要所有者持有许可证，就会持续提供新的吊舱。\n\nDyna-Cargo 商标为泰坦重工版权所有。土卫二空间站控制中心警告称，使用某些 RCS 配置进行改装可能会使集装箱的微型反应堆过热，船长需承担所有相关责任。",
 			"version_hash": 2045859745
 		},
 		"SYSTEM_EXODYN_SPECS": {
@@ -4824,7 +4856,7 @@ const TRANSLATIONS = {
 			"version_hash": 1561821356
 		},
 		"SYSTEM_CARGO_MOD_6K_DESC": {
-			"string": "一套采用专利 Never-Void 技术的船体嵌入式矿物容器，确保所有可用空间得到最大程度的利用。附带保修附录。该产品经过真实矿工在真实空间环境中的真实工作测试！ \n\n通知：安装日期晚于 2237 年的船舶，将无法就涉及康列多 “货运就绪” 料斗的操作/维护/安装/拆除/使用，或与之进行视觉/听觉/味觉/嗅觉/身体/心理接触而申请工伤赔偿。在从事涉及康列多 “货运就绪” 料斗的工作之前，请确保您和同事熟悉正确的操作程序。",
+			"string": "一套采用专利 Never-Void 技术的船体嵌入式矿物容器，确保所有可用空间得到最大程度的利用。附带保修附录。该产品经过真实矿工在真实空间环境中的真实工作测试！\n\n通知：安装日期晚于 2237 年的船舶，将无法就涉及康列多 “货运就绪” 料斗的操作/维护/安装/拆除/使用，或与之进行视觉/听觉/味觉/嗅觉/身体/心理接触而申请工伤赔偿。在从事涉及康列多 “货运就绪” 料斗的工作之前，请确保您和同事熟悉正确的操作程序。",
 			"version_hash": 4226783348
 		},
 		"SYSTEM_CARGO_MOD_6K_SPECS": {
@@ -4844,7 +4876,7 @@ const TRANSLATIONS = {
 			"version_hash": 2550121865
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_SPECS": {
-			"string": "转换模式：动态式至分离式 \n转换比例：1:1（无缩减） \n质量缩减：2,650 千克",
+			"string": "转换模式：动态式至分离式\n转换比例：1:1（无缩减）\n质量缩减：2,650 千克",
 			"version_hash": 2493003163
 		},
 		"SYSTEM_CARGO_MOD_BOLTS_MANUAL": {
@@ -4856,7 +4888,7 @@ const TRANSLATIONS = {
 			"version_hash": 3774452211
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_DESC": {
-			"string": "尽管科松-217 “弯曲器” 的实验性变形货仓收效甚微，但康列多 RVM 仍然对这个概念情有独钟。在各造船厂达成试行协议后，尽管经历了多次失败，并多次错过最后期限，“无定型” IV 货舱转换套件最终还是进入了市场。 \n\n其模块化部件可适配目前市场上所有船舶系统，并采用与其原始船舶相同的基本原理。",
+			"string": "尽管科松-217 “弯曲器” 的实验性变形货仓收效甚微，但康列多 RVM 仍然对这个概念情有独钟。在各造船厂达成试行协议后，尽管经历了多次失败，并多次错过最后期限，“无定型” IV 货舱转换套件最终还是进入了市场。\n\n其模块化部件可适配目前市场上所有船舶系统，并采用与其原始船舶相同的基本原理。",
 			"version_hash": 579976662
 		},
 		"SYSTEM_CARGO_MOD_AMORPH4_SPECS": {
@@ -5016,7 +5048,7 @@ const TRANSLATIONS = {
 			"version_hash": 2972814653
 		},
 		"SYSTEM_HULLVAT_NANO_1_SPECS": {
-			"string": "无人机部件储量：6,000 kg \n弹药库缩减：25%  \n干重：4,500 kg  \n制造商：鲁纳斯米公司",
+			"string": "无人机部件储量：6,000 kg\n弹药库缩减：25% \n干重：4,500 kg \n制造商：鲁纳斯米公司",
 			"version_hash": 3272993773
 		},
 		"SYSTEM_HULLVAT_NANO_MANUAL": {
@@ -5084,7 +5116,7 @@ const TRANSLATIONS = {
 			"version_hash": 4086044900
 		},
 		"SYSTEM_HULLVAT_PROP_MANUAL": {
-			"string": "用于推进器和涡轮机的额外反作用工质。\n反作用工质在潜环开始时单独出售 \n任何消耗品缩减效果都不适用于存储的前三分之一。\nHUD 传感器显示屏可能无法正确显示新的数值。\n由于严格的操作限制，Minding 虚拟飞行服务可能无法兼容此设备，仅提供与舰载储存标称相符的反作用工质量。",
+			"string": "用于推进器和涡轮机的额外反作用工质。\n反作用工质在潜环开始时单独出售\n任何消耗品缩减效果都不适用于存储的前三分之一。\nHUD 传感器显示屏可能无法正确显示新的数值。\n由于严格的操作限制，Minding 虚拟飞行服务可能无法兼容此设备，仅提供与舰载储存标称相符的反作用工质量。",
 			"version_hash": 4229656179
 		},
 		"SYSTEM_HULLVAT_PROP_2": {
@@ -5108,7 +5140,7 @@ const TRANSLATIONS = {
 			"version_hash": 3807540147
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_1_SPECS": {
-			"string": "推进剂储量修改：+25% \n弹药库缩减：17% \n无人机部件储量缩减：17% \n干重：3,000 kg\n制造商：康列多 RVM",
+			"string": "推进剂储量修改：+25%\n弹药库缩减：17%\n无人机部件储量缩减：17%\n干重：3,000 kg\n制造商：康列多 RVM",
 			"version_hash": 2398896048
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_2": {
@@ -5132,7 +5164,7 @@ const TRANSLATIONS = {
 			"version_hash": 3734981527
 		},
 		"SYSTEM_HULLVAT_PROP_EXTEND_3_SPECS": {
-			"string": "推进剂储量修改：+75% \n弹药库缩减：38% \n无人机部件储量缩减：38% \n干重：15,000 kg \n制造商：康列多 RVM",
+			"string": "推进剂储量修改：+75%\n弹药库缩减：38%\n无人机部件储量缩减：38%\n干重：15,000 kg\n制造商：康列多 RVM",
 			"version_hash": 2866517550
 		},
 		"SYSTEM_HULLVAT_CONSUMABLESPEED_1": {
@@ -5168,11 +5200,11 @@ const TRANSLATIONS = {
 			"version_hash": 318184807
 		},
 		"SHIP_YME_SPECS": {
-			"string": "制造商：愤怒的前埃隆星际员工\n高强度挂载点：1\n低强度挂载点：2\n乘员上限：5\n干重：29,300 kg\n货舱容量：140 m^3 \n成品矿物容量（每种）：11,000 kg",
+			"string": "制造商：愤怒的前埃隆星际员工\n高强度挂载点：1\n低强度挂载点：2\n乘员上限：5\n干重：29,300 kg\n货舱容量：140 m^3\n成品矿物容量（每种）：11,000 kg",
 			"version_hash": 2674179350
 		},
 		"SHIP_YME_DESC": {
-			"string": "这艘船是由埃隆星际公司的几名恼怒的员工创建的，他们因公司对员工和公关管理不善而离职。这些人联合起来打造了一艘经济性更强的船只，使得那些并非身处显赫职位的人也能更容易地接触到 EIME 这艘耀眼的船只。 \n\n由于 EIME 原始船体的特性，必须安装一个定制的离心液核反应堆，这是许多用户对原始船只的期望。在翻新过程中，使用了 K37 退役后为土卫二主站栖息地建设而留下的老旧型号，供应十分普遍。",
+			"string": "这艘船是由埃隆星际公司的几名恼怒的员工创建的，他们因公司对员工和公关管理不善而离职。这些人联合起来打造了一艘经济性更强的船只，使得那些并非身处显赫职位的人也能更容易地接触到 EIME 这艘耀眼的船只。\n\n由于 EIME 原始船体的特性，必须安装一个定制的离心液核反应堆，这是许多用户对原始船只的期望。在翻新过程中，使用了 K37 退役后为土卫二主站栖息地建设而留下的老旧型号，供应十分普遍。",
 			"version_hash": 2278782411
 		},
 		"SYSTEM_REACTOR_EIME_REFIT": {
@@ -5232,7 +5264,7 @@ const TRANSLATIONS = {
 			"version_hash": 3422338455
 		},
 		"SHIP_TRTL_PEEPER_DESC": {
-			"string": "这是辛太空工程公司 OK720 的定制改装版。船员居住区被移至货舱后方，以确保操作更加安全，使采矿活动产生的影响远离可能造成潜在伤害的区域。船首的非传统形状使挂载点大大偏离中心，但货舱上额外的结构配件使得高应力挂载点能够安装在船脊上。 \n\n由于重新安置的船员居住舱的位置特殊性，在居住舱和反应堆间安装了一个大型铅辐射防护罩，同时，在每次飞行期间及飞行后一个月内，船员每天可免费获得 150 毫克的 Ketron Isoboost 抗辐射药物。",
+			"string": "这是辛太空工程公司 OK720 的定制改装版。船员居住区被移至货舱后方，以确保操作更加安全，使采矿活动产生的影响远离可能造成潜在伤害的区域。船首的非传统形状使挂载点大大偏离中心，但货舱上额外的结构配件使得高应力挂载点能够安装在船脊上。\n\n由于重新安置的船员居住舱的位置特殊性，在居住舱和反应堆间安装了一个大型铅辐射防护罩，同时，在每次飞行期间及飞行后一个月内，船员每天可免费获得 150 毫克的 Ketron Isoboost 抗辐射药物。",
 			"version_hash": 1103260156
 		},
 		"SHIP_TRTL_PEEPER_SPECS": {
@@ -5252,7 +5284,7 @@ const TRANSLATIONS = {
 			"version_hash": 1526700951
 		},
 		"SYSTEM_AUX_MPD_1400_DESC": {
-			"string": "极端功率需求，例如精炼站工业炉所需，需要极端功率解决方案，而友邦拓微型工程的 “炽热离子” 正是为此而生。由于其不同寻常的螺旋形转换室向回收出口逐渐变窄，爱好者与电气工程师（尽管两者之间几乎没有区别）都习惯称之为 “松果”。 \n\n注意：本设备在达到其最大功率输出之前，可能需要短暂的预热。",
+			"string": "极端功率需求，例如精炼站工业炉所需，需要极端功率解决方案，而友邦拓微型工程的 “炽热离子” 正是为此而生。由于其不同寻常的螺旋形转换室向回收出口逐渐变窄，爱好者与电气工程师（尽管两者之间几乎没有区别）都习惯称之为 “松果”。\n\n注意：本设备在达到其最大功率输出之前，可能需要短暂的预热。",
 			"version_hash": 2076272883
 		},
 		"SYSTEM_AUX_MPD_1400_SPECS": {
@@ -5264,7 +5296,7 @@ const TRANSLATIONS = {
 			"version_hash": 2751514767
 		},
 		"SYSTEM_AUX_MPD_2000_DESC": {
-			"string": "这个该死的怪物级 MPDG 根本塞不进大多数飞船的船体，只能安装在外部，并通过多条馈线连接。它是火星及更远处大型定居点的终极动力源。 \n\n注意：该装置需要相当长的预热时间才能达到最大功率输出。MPI 强烈建议您不要移除装置上的任何符印、雕刻或其他标记。",
+			"string": "这个该死的怪物级 MPDG 根本塞不进大多数飞船的船体，只能安装在外部，并通过多条馈线连接。它是火星及更远处大型定居点的终极动力源。\n\n注意：该装置需要相当长的预热时间才能达到最大功率输出。MPI 强烈建议您不要移除装置上的任何符印、雕刻或其他标记。",
 			"version_hash": 3322090922
 		},
 		"SYSTEM_AUX_MPD_2000_SPECS": {
@@ -5276,11 +5308,11 @@ const TRANSLATIONS = {
 			"version_hash": 2269000599
 		},
 		"SYSTEM_AUX_SMES_10K_DESC": {
-			"string": "友邦拓微型工程的备用电源解决方案虽然不够优雅，但效果却令人难以置信。OPS-10 基本只是在钢制外套中增加了一些超大容量的超级电容器，但它却能在峰值负载时提供惊人的功率输出，同时价格却与标准超级电容器系列相当。 \n\n由于未与内部冷却系统相连，OPS-10 依靠缓慢的充电速率和笨重的辐射冷却器来控制其温度。",
+			"string": "友邦拓微型工程的备用电源解决方案虽然不够优雅，但效果却令人难以置信。OPS-10 基本只是在钢制外套中增加了一些超大容量的超级电容器，但它却能在峰值负载时提供惊人的功率输出，同时价格却与标准超级电容器系列相当。\n\n由于未与内部冷却系统相连，OPS-10 依靠缓慢的充电速率和笨重的辐射冷却器来控制其温度。",
 			"version_hash": 912523547
 		},
 		"SYSTEM_AUX_SMES_10K_SPECS": {
-			"string": "容量：10,000 MJ\n充电功率：50 MW\n放电功率（峰值）：10,000 MW \n质量：6,500 kg \n类型：高密度分形石墨烯超级电容器阵列\n制造商：友邦拓微工程",
+			"string": "容量：10,000 MJ\n充电功率：50 MW\n放电功率（峰值）：10,000 MW\n质量：6,500 kg\n类型：高密度分形石墨烯超级电容器阵列\n制造商：友邦拓微工程",
 			"version_hash": 4056781120
 		},
 		"SYSTEM_CAPACITOR_100": {
@@ -5304,7 +5336,7 @@ const TRANSLATIONS = {
 			"version_hash": 3284585865
 		},
 		"SYSTEM_CAPACITOR_700_SPECS": {
-			"string": "容量：700 MJ \n峰值功率：10 GW\n质量：1,800 kg\n制造商：中村动力",
+			"string": "容量：700 MJ\n峰值功率：10 GW\n质量：1,800 kg\n制造商：中村动力",
 			"version_hash": 1657466468
 		},
 		"SYSTEM_CAPACITOR_1400": {
@@ -5324,7 +5356,7 @@ const TRANSLATIONS = {
 			"version_hash": 1073794583
 		},
 		"SYSTEM_RODS_1_DESC": {
-			"string": "这种俄原-安东诺夫 SO6 核燃料棒，通常被称为 “太阳碎片”，是早期星际核热火箭设计的标准燃料。SO6 采用液体钍基核心，被包裹在固体外壳中。其应力结构与材料成分使其能在极高运行温度下工作。 \n\n送给有志舰长的理想礼物。可根据需求提供多种设计和颜色的内衬铅包装材料。",
+			"string": "这种俄原-安东诺夫 SO6 核燃料棒，通常被称为 “太阳碎片”，是早期星际核热火箭设计的标准燃料。SO6 采用液体钍基核心，被包裹在固体外壳中。其应力结构与材料成分使其能在极高运行温度下工作。\n\n送给有志舰长的理想礼物。可根据需求提供多种设计和颜色的内衬铅包装材料。",
 			"version_hash": 524843267
 		},
 		"SYSTEM_RODS_1_SPECS": {
@@ -5340,7 +5372,7 @@ const TRANSLATIONS = {
 			"version_hash": 2395727699
 		},
 		"SYSTEM_TURBINE_20_SPECS": {
-			"string": "功率（标称）：20 MW \n推进剂消耗量：20 g/s\n质量：100 kg \n制造商：俄原-安东诺夫",
+			"string": "功率（标称）：20 MW\n推进剂消耗量：20 g/s\n质量：100 kg\n制造商：俄原-安东诺夫",
 			"version_hash": 3551155359
 		},
 		"SYSTEM_TURBINE_160": {
@@ -5396,7 +5428,7 @@ const TRANSLATIONS = {
 			"version_hash": 2008633162
 		},
 		"SHIP_OCP209_DD_DESC": {
-			"string": "214-DD 是 OCP-209 的一个版本，专门为环区内的采矿作业而设计。其消耗品舱的支撑结构被挖空并加装护板，以扩展未加工货物容积，额外的电力基础设施则允许安装标准货舱配件。 \n\n尽管有显而易见的好处，但该船舱在处理矿石时显得笨拙，且缩减的船载矿物存储空间意味着船长们往往比驾驶其他大多数船型的同行更依赖辅助设备。",
+			"string": "214-DD 是 OCP-209 的一个版本，专门为环区内的采矿作业而设计。其消耗品舱的支撑结构被挖空并加装护板，以扩展未加工货物容积，额外的电力基础设施则允许安装标准货舱配件。\n\n尽管有显而易见的好处，但该船舱在处理矿石时显得笨拙，且缩减的船载矿物存储空间意味着船长们往往比驾驶其他大多数船型的同行更依赖辅助设备。",
 			"version_hash": 2746927220
 		},
 		"SHIP_OCP209_DD_SPECS": {
@@ -5420,7 +5452,7 @@ const TRANSLATIONS = {
 			"version_hash": 4266600797
 		},
 		"SHIP_COTHON_LUX_DESC": {
-			"string": "这款科松-213 三胞胎的非官方 “现代化” 变体配备了额外的 “乘员舱”（救生舱）、一对额外的平移推进器，以及一系列 “高级” 功能，如组合式休息室和餐厅、带软垫的透气织物座椅以及功能齐全的卫生间。两个舱体在底部对接端口处连接在一起，并通过标准的紧急快速释放硬件固定在框架上。XL 代表 “额外的爱”。 \n\n辛空间工程不提供任何形式的明示或暗示担保。",
+			"string": "这款科松-213 三胞胎的非官方 “现代化” 变体配备了额外的 “乘员舱”（救生舱）、一对额外的平移推进器，以及一系列 “高级” 功能，如组合式休息室和餐厅、带软垫的透气织物座椅以及功能齐全的卫生间。两个舱体在底部对接端口处连接在一起，并通过标准的紧急快速释放硬件固定在框架上。XL 代表 “额外的爱”。\n\n辛空间工程不提供任何形式的明示或暗示担保。",
 			"version_hash": 343966100
 		},
 		"SHIP_COTHON_LUX_SPECS": {
@@ -5524,7 +5556,7 @@ const TRANSLATIONS = {
 			"version_hash": 2216868439
 		},
 		"SHIP_TRTL_OCP_DESC": {
-			"string": "“哦，我的老天爷，那是什么？”，他们说。“那不会飞吧？”，他们说。“别再给我们打电话了，否则我们会起诉的。”，安东诺夫和友邦拓异口同声地说。正是在这一片质疑与抱怨声中，我们创造了 OK720 TNTRL 这一奇迹。\n\n这款杰作，由友邦拓剩余的两半备用货舱和一艘 K37 的残骸组合而成，最初只是用户 snownukitro 在 RingChan 的/dreamship/版块发布的一个 “笑话”。这个怪物拥有真正巨大的货舱以及 OCP 标准 MPU 和配件的支撑硬件、四个低强度设备挂载点，并且在拥有如此大容积的同时保持了极低的自重，非常适合环区采矿——只要它不撞到任何东西。 \n\n有限保修适用。如果您在狭窄空间内遇到问题，我们不会进行更换，但会向您出售替换面板。",
+			"string": "“哦，我的老天爷，那是什么？”，他们说。“那不会飞吧？”，他们说。“别再给我们打电话了，否则我们会起诉的。”，安东诺夫和友邦拓异口同声地说。正是在这一片质疑与抱怨声中，我们创造了 OK720 TNTRL 这一奇迹。\n\n这款杰作，由友邦拓剩余的两半备用货舱和一艘 K37 的残骸组合而成，最初只是用户 snownukitro 在 RingChan 的/dreamship/版块发布的一个 “笑话”。这个怪物拥有真正巨大的货舱以及 OCP 标准 MPU 和配件的支撑硬件、四个低强度设备挂载点，并且在拥有如此大容积的同时保持了极低的自重，非常适合环区采矿——只要它不撞到任何东西。\n\n有限保修适用。如果您在狭窄空间内遇到问题，我们不会进行更换，但会向您出售替换面板。",
 			"version_hash": 774365902
 		},
 		"SHIP_TRTL_OCP_SPECS": {
@@ -5572,7 +5604,7 @@ const TRANSLATIONS = {
 			"version_hash": 130411686
 		},
 		"SYSTEM_FUEL_1000000_SPECS": {
-			"string": "容量：1,000,000 kg \n推进剂类型：核热火箭",
+			"string": "容量：1,000,000 kg\n推进剂类型：核热火箭",
 			"version_hash": 2783018436
 		},
 		"SYSTEM_FUEL_2000000": {
@@ -5592,7 +5624,7 @@ const TRANSLATIONS = {
 			"version_hash": 503674612
 		},
 		"SYSTEM_THRUSTER_PIN150_DESC": {
-			"string": "拉萨玛玛材料解决方案的 Pin-C50 是一种独特的固态推进器，它利用脉冲感应技术对氢等离子体进行加速和矢量控制，无需任何机械组件，从而极大地减少了传统推进器常见的因机械磨损或故障引发的问题。然而，在加速过程中，它们确实会承受额外的应力，并且在比传统推进器低得多的加速度下就会失效。 \n\n尽管该系统极其耐用，但安装沉重的等离子体导管和配套电力基础设施，以及将推进器直接嵌入飞船船体，都需要专业人员协助，而这带来的成本可能难以负担。",
+			"string": "拉萨玛玛材料解决方案的 Pin-C50 是一种独特的固态推进器，它利用脉冲感应技术对氢等离子体进行加速和矢量控制，无需任何机械组件，从而极大地减少了传统推进器常见的因机械磨损或故障引发的问题。然而，在加速过程中，它们确实会承受额外的应力，并且在比传统推进器低得多的加速度下就会失效。\n\n尽管该系统极其耐用，但安装沉重的等离子体导管和配套电力基础设施，以及将推进器直接嵌入飞船船体，都需要专业人员协助，而这带来的成本可能难以负担。",
 			"version_hash": 1271884051
 		},
 		"SYSTEM_THRUSTER_PIN150_SPECS": {
@@ -5608,7 +5640,7 @@ const TRANSLATIONS = {
 			"version_hash": 1965070975
 		},
 		"SYSTEM_THRUSTER_BLAST_SPECS": {
-			"string": "推力：450 kN\n排气速度：22 km/s\n推进剂消耗量：20.5 kg/s \n电力消耗：72 MW\n热量消耗：5.0 GW\n运行模式：可变推力\n推进剂：氧氢等离子体\n质量：145 kg（每个推进器）\n制造商：电子驾驶系统",
+			"string": "推力：450 kN\n排气速度：22 km/s\n推进剂消耗量：20.5 kg/s\n电力消耗：72 MW\n热量消耗：5.0 GW\n运行模式：可变推力\n推进剂：氧氢等离子体\n质量：145 kg（每个推进器）\n制造商：电子驾驶系统",
 			"version_hash": 187101429
 		},
 		"SYSTEM_THRUSTER_PNTRM": {
@@ -5616,11 +5648,11 @@ const TRANSLATIONS = {
 			"version_hash": 4253495241
 		},
 		"SYSTEM_THRUSTER_PNTRM_DESC": {
-			"string": "PNTR 的显著成功向中村动力公司表明，古老的精密万向节支架问题可以通过固态推力矢量技术完全规避，该公司迅速着手将该系统有效缩小规模，以用作 RCS 推进器。 \n\n尽管作为纯核热火箭的排气速度较差，但微型脉冲核热火箭凭借当今市场上最大的有效推力矢量范围弥补了这一不足。其低运营成本和快速预热使其成为 RCS 推进器布局受限的重型船只的理想选择。",
+			"string": "PNTR 的显著成功向中村动力公司表明，古老的精密万向节支架问题可以通过固态推力矢量技术完全规避，该公司迅速着手将该系统有效缩小规模，以用作 RCS 推进器。\n\n尽管作为纯核热火箭的排气速度较差，但微型脉冲核热火箭凭借当今市场上最大的有效推力矢量范围弥补了这一不足。其低运营成本和快速预热使其成为 RCS 推进器布局受限的重型船只的理想选择。",
 			"version_hash": 3905767052
 		},
 		"SYSTEM_THRUSTER_PNTRM_SPECS": {
-			"string": "推力：450 kN \n排气速度：5 km/s \n推进剂消耗量：90.0 kg/s\n电力消耗：40 MW\n热量消耗：1.8 GW\n操作模式：脉冲推力\n矢量推力角度：60 度\n推进剂：氧氢等离子体\n质量：25 公斤（每个推进器）\n制造商：中村动力",
+			"string": "推力：450 kN\n排气速度：5 km/s\n推进剂消耗量：90.0 kg/s\n电力消耗：40 MW\n热量消耗：1.8 GW\n操作模式：脉冲推力\n矢量推力角度：60 度\n推进剂：氧氢等离子体\n质量：25 公斤（每个推进器）\n制造商：中村动力",
 			"version_hash": 1889676704
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY": {
@@ -5628,11 +5660,11 @@ const TRANSLATIONS = {
 			"version_hash": 3844473405
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_DESC": {
-			"string": "在合作开发 KTA24 的过程中，俄原-安东诺夫公司迅速发现了三曲枝图-阿姆斯特朗 AR-1500 的缺陷。这款设备操作缓慢且精密，但作为矿石回收工具使用时，其精密的伺服系统和精心设计的对接适配器很快就会磨损。ORD 正是他们针对这些缺陷所推出的解决方案。 \n\n尽管其笨重的支撑结构使其格外沉重且耗能，但耐磨的电机和轴承让它成为了同类产品中可行且耐用的替代品。",
+			"string": "在合作开发 KTA24 的过程中，俄原-安东诺夫公司迅速发现了三曲枝图-阿姆斯特朗 AR-1500 的缺陷。这款设备操作缓慢且精密，但作为矿石回收工具使用时，其精密的伺服系统和精心设计的对接适配器很快就会磨损。ORD 正是他们针对这些缺陷所推出的解决方案。\n\n尽管其笨重的支撑结构使其格外沉重且耗能，但耐磨的电机和轴承让它成为了同类产品中可行且耐用的替代品。",
 			"version_hash": 2319603105
 		},
 		"SYSTEM_SALVAGE_ARM_HEAVY_SPECS": {
-			"string": "出力：3,200 kN \n臂程：40 m\n功耗（峰值）：220 MW\n安装位置：仅限高强度挂载点\n质量：14,000 kg\n制造商：俄原-安东诺夫",
+			"string": "出力：3,200 kN\n臂程：40 m\n功耗（峰值）：220 MW\n安装位置：仅限高强度挂载点\n质量：14,000 kg\n制造商：俄原-安东诺夫",
 			"version_hash": 890191113
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT": {
@@ -5640,11 +5672,11 @@ const TRANSLATIONS = {
 			"version_hash": 3632982126
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_DESC": {
-			"string": "鲁纳斯米 KRB-500 样品操作臂最初是为资金较少的研究机构的船只开发的，但最近在采矿业找到了新的细分市场，成为纳米无人机系统的便捷替代品。 \n\n该机械手的执行器采用带制动盘的液力耦合器来模拟步进电机或伺服电机的精度，这是一种新颖的实现方式，可最大限度地降低维护费用和整体质量。此外，其抓爪可磁化，用于夹持小型铁磁性物体，如无人机外壳，但其夹持力可能不足以应对较大的船只。 \n\n注：分析和实验套餐需单独购买。",
+			"string": "鲁纳斯米 KRB-500 样品操作臂最初是为资金较少的研究机构的船只开发的，但最近在采矿业找到了新的细分市场，成为纳米无人机系统的便捷替代品。\n\n该机械手的执行器采用带制动盘的液力耦合器来模拟步进电机或伺服电机的精度，这是一种新颖的实现方式，可最大限度地降低维护费用和整体质量。此外，其抓爪可磁化，用于夹持小型铁磁性物体，如无人机外壳，但其夹持力可能不足以应对较大的船只。\n\n注：分析和实验套餐需单独购买。",
 			"version_hash": 3810894454
 		},
 		"SYSTEM_SALVAGE_ARM_LIGHT_SPECS": {
-			"string": "出力：500 kN \n臂程：35 m\n功耗（峰值）：60 MW \n质量：2,050 kg\n制造商：鲁纳斯米公司",
+			"string": "出力：500 kN\n臂程：35 m\n功耗（峰值）：60 MW\n质量：2,050 kg\n制造商：鲁纳斯米公司",
 			"version_hash": 431506001
 		},
 		"SYSTEM_SALVAGE_ARM_LONG": {
@@ -5664,11 +5696,11 @@ const TRANSLATIONS = {
 			"version_hash": 102908080
 		},
 		"SYSTEM_MAIN_ENGINE_NANI_DESC": {
-			"string": "这个滑稽得不切实际，且完全令人厌恶的主火炬，是无数个把酒言欢、苦思人生意义的夜晚的终极逻辑产物。在断定人生毫无意义后，辛空间工程公司的团队集思广益，搞出了这么个玩意儿。 \n\n免责声明：Omaewamou-Shindeiru 认为这非常有趣，并完全赞同将 NANI 用作推进解决方案。可能会使船舶保修失效。在某些船舶上将其用作主火炬可能会损坏您的反应堆。祝您使用愉快！",
+			"string": "这个滑稽得不切实际，且完全令人厌恶的主火炬，是无数个把酒言欢、苦思人生意义的夜晚的终极逻辑产物。在断定人生毫无意义后，辛空间工程公司的团队集思广益，搞出了这么个玩意儿。\n\n免责声明：Omaewamou-Shindeiru 认为这非常有趣，并完全赞同将 NANI 用作推进解决方案。可能会使船舶保修失效。在某些船舶上将其用作主火炬可能会损坏您的反应堆。祝您使用愉快！",
 			"version_hash": 29273335
 		},
 		"SYSTEM_MAIN_ENGINE_NANI_SPECS": {
-			"string": "推力：3,450 kN\n排气速度：132 km/s \n推进剂消耗量：0.5 kg/s \n电力消耗：200 MW\n热量消耗：2 GW\n推进剂：超临界液态铀盐\n燃烧时间：1 分钟（预估）\n质量：10,000 kg\n制造商：辛空间工程 / Omaewamou-Shindeiru",
+			"string": "推力：3,450 kN\n排气速度：132 km/s\n推进剂消耗量：0.5 kg/s\n电力消耗：200 MW\n热量消耗：2 GW\n推进剂：超临界液态铀盐\n燃烧时间：1 分钟（预估）\n质量：10,000 kg\n制造商：辛空间工程 / Omaewamou-Shindeiru",
 			"version_hash": 846653473
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI": {
@@ -5680,7 +5712,7 @@ const TRANSLATIONS = {
 			"version_hash": 4245011721
 		},
 		"SYSTEM_MAIN_ENGINE_GEMINI_SPECS": {
-			"string": "推力：1,200 kN \n排气速度：28 km/s \n推进剂消耗量：52 kg/s\n电力消耗：250 MW\n热量消耗：16.8 GW\n矢量推力角度：60 deg\n矢量推力速度：20 deg/s\n运行模式：可变推力\n推进剂：氢等离子体\n质量：4,350 kg\n制造商：光田-星际客车",
+			"string": "推力：1,200 kN\n排气速度：28 km/s\n推进剂消耗量：52 kg/s\n电力消耗：250 MW\n热量消耗：16.8 GW\n矢量推力角度：60 deg\n矢量推力速度：20 deg/s\n运行模式：可变推力\n推进剂：氢等离子体\n质量：4,350 kg\n制造商：光田-星际客车",
 			"version_hash": 359774482
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ": {
@@ -5692,7 +5724,7 @@ const TRANSLATIONS = {
 			"version_hash": 2622262715
 		},
 		"SYSTEM_MAIN_ENGINE_SOYUZ_SPECS": {
-			"string": "推力：1,600 kN \n排气速度：15 km/s\n推进剂消耗量：106.4 kg/s\n电力消耗：60 MW\n热量消耗：12.0 GW\n操作模式：脉冲推力\n推进剂：氧氢等离子体\n质量：650 kg\n制造商：俄原-安东诺夫",
+			"string": "推力：1,600 kN\n排气速度：15 km/s\n推进剂消耗量：106.4 kg/s\n电力消耗：60 MW\n热量消耗：12.0 GW\n操作模式：脉冲推力\n推进剂：氧氢等离子体\n质量：650 kg\n制造商：俄原-安东诺夫",
 			"version_hash": 1658291400
 		},
 		"SYSTEM_MAIN_ENGINE_THUNDER": {
@@ -5728,7 +5760,7 @@ const TRANSLATIONS = {
 			"version_hash": 1795382237
 		},
 		"SYSTEM_MAIN_ENGINE_CRACK_SPECS": {
-			"string": "推力：1,800 kN \n排气速度：1,850 km/s\n推进剂消耗：1 kg/s \n电力消耗：445 MW\n操作模式：脉冲推力\n推进剂：氢等离子体\n聚变燃料：氘-氚\n燃烧时间：30 分钟（预计）\n质量：4,650 kg\n制造商：中村动力",
+			"string": "推力：1,800 kN\n排气速度：1,850 km/s\n推进剂消耗：1 kg/s\n电力消耗：445 MW\n操作模式：脉冲推力\n推进剂：氢等离子体\n聚变燃料：氘-氚\n燃烧时间：30 分钟（预计）\n质量：4,650 kg\n制造商：中村动力",
 			"version_hash": 919709828
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN": {
@@ -5740,7 +5772,7 @@ const TRANSLATIONS = {
 			"version_hash": 601565468
 		},
 		"SYSTEM_MAIN_ENGINE_ZURBIN_SPECS": {
-			"string": "推力：6,900 kN \n排气速度：66 km/s\n推进剂消耗量：104.5 kg/s\n电力消耗：50 MW\n运行模式：可变推力\n推进剂：氧氢等离子体\n质量：10,000 kg\n制造商：中村动力",
+			"string": "推力：6,900 kN\n排气速度：66 km/s\n推进剂消耗量：104.5 kg/s\n电力消耗：50 MW\n运行模式：可变推力\n推进剂：氧氢等离子体\n质量：10,000 kg\n制造商：中村动力",
 			"version_hash": 1441569589
 		},
 		"SYSTEM_MAIN_ENGINE_PMS": {
@@ -5752,7 +5784,7 @@ const TRANSLATIONS = {
 			"version_hash": 2154944331
 		},
 		"SYSTEM_MAIN_ENGINE_PMS_SPECS": {
-			"string": "推力：3,000 kN\n排气速度：3 km/s \n推进剂消耗量：1,000 kg/s\n电力消耗：20 兆瓦\n热量消耗：4.5 GW\n运行模式：可变推力\n推进剂：氧氢等离子体\n质量：250 kg\n制造商：中村动力",
+			"string": "推力：3,000 kN\n排气速度：3 km/s\n推进剂消耗量：1,000 kg/s\n电力消耗：20 兆瓦\n热量消耗：4.5 GW\n运行模式：可变推力\n推进剂：氧氢等离子体\n质量：250 kg\n制造商：中村动力",
 			"version_hash": 2901639713
 		},
 		"IOER_TRANSIT_TIP_1": {
@@ -5828,7 +5860,7 @@ const TRANSLATIONS = {
 			"version_hash": 3416819864
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT_DESC": {
-			"string": "这款俄原-安东诺夫联合生产的 DMW 加农炮被安装在中村动力的 NDPT 炮塔上。它具有与 42xx 系列点防御轨道炮塔相似的操控特性和可调节的配置参数，不过其万向节驱动器必须降速，以妥善管理该装置沉重的交流电缆。 \n\nDMW-CT 能够自动锁定并跟踪目标，但与同类轨道炮不同，它无需人工指令即可开火。",
+			"string": "这款俄原-安东诺夫联合生产的 DMW 加农炮被安装在中村动力的 NDPT 炮塔上。它具有与 42xx 系列点防御轨道炮塔相似的操控特性和可调节的配置参数，不过其万向节驱动器必须降速，以妥善管理该装置沉重的交流电缆。\n\nDMW-CT 能够自动锁定并跟踪目标，但与同类轨道炮不同，它无需人工指令即可开火。",
 			"version_hash": 3292718291
 		},
 		"SYSTEM_MWTIGHTBEAM_PDT_SPECS": {
@@ -5844,7 +5876,7 @@ const TRANSLATIONS = {
 			"version_hash": 2892698806
 		},
 		"SYSTEM_PDTL_DESC": {
-			"string": "安装在炮塔基座上的小型激光器可以从挂载点的视角覆盖广阔的范围。虽然较低的功率意味着激光器在破碎岩石时需要花费更多时间，但它能防止过度损伤目标。该激光器会自动发射，因此用户需注意对其所控制的敌我识别系统进行适当控制，以避免不必要的冲突。 \n\n本硬件按 “原样” 提供，不附带任何形式的明示或暗示担保。用户须自行承担因使用本设备而产生的一切责任。",
+			"string": "安装在炮塔基座上的小型激光器可以从挂载点的视角覆盖广阔的范围。虽然较低的功率意味着激光器在破碎岩石时需要花费更多时间，但它能防止过度损伤目标。该激光器会自动发射，因此用户需注意对其所控制的敌我识别系统进行适当控制，以避免不必要的冲突。\n\n本硬件按 “原样” 提供，不附带任何形式的明示或暗示担保。用户须自行承担因使用本设备而产生的一切责任。",
 			"version_hash": 3049125296
 		},
 		"SYSTEM_PDTL_SPECS": {

@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const _000 = {
 	"system":"SYSTEM_SALVAGE_ARM_LIGHT",
 	"price":87500,
@@ -970,5 +972,27 @@ const _090 = {
 	"warn_if_electric_below":100,
 	"equipment_type":"EQUIPMENT_EIME_M",
 	"slot_type":"PROPULSION_EIME_M",
+}
+
+const _091 = {
+	"system":"IOE_SYSTEM_HULL_SHIELD_EMP",
+	"price":450000,
+	"manual":"IOE_SYSTEM_HULL_SHIELD_MANUAL",
+	"test_protocol":"bootup",
+	"story_flag":"ioe.achievement_unlocks.emp_shield",
+	"story_flag_min":1,
+	"equipment_type":"IOE_HULL_SHIELD",
+	"slot_type":"IOE_HULL_SHIELDING",
+}
+
+const _092 = {
+	"system":"IOE_SYSTEM_HULL_SHIELD_KINETIC",
+	"price":800000,
+	"manual":"IOE_SYSTEM_HULL_SHIELD_MANUAL",
+	"test_protocol":"bootup",
+	"story_flag":"ioe.achievement_unlocks.kinetic_shield",
+	"story_flag_min":1,
+	"equipment_type":"EQUIPMENT_MASS_DRIVERS",
+	"slot_type":"HARDPOINT",
 }
 

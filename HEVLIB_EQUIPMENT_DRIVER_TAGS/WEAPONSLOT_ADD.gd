@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const SYSTEM_DND_HARVTUG = {
 	"name":"SYSTEM_DND_HARVTUG",
 	"path":"res://IndustriesOfEnceladusRewrite/weapons/HarvTug.tscn"

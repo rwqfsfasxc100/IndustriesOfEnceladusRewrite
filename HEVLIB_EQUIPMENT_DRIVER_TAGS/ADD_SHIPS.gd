@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const Tsukuyomi_Decom = {
 	"name":"Tsukuyomi-Decom",
 	"alias":"TSUKUYOMI",

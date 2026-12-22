@@ -29,6 +29,8 @@
 # EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 # [/license]
 
+extends Reference
+
 const LOAD_RESOURCES = {
 	"ships/modules/MineralProcessingUnit.patch.gd":{"original_path":"res://ships/modules/MineralProcessingUnit.gd"},
 	"hud/trtl/ShipParams.tscn":{"original_path":"res://hud/trtl/ShipParams.tscn"},
