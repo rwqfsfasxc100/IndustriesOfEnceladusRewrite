@@ -48,7 +48,7 @@ const SingularityUnlockEMPShield = {
 	"value" : 1,
 	"only_rise_story_flag" : true,
 	"can_use_current_achievements" : false,
-	"unlock_message_delay" : 2.0,
+	"unlock_message_delay" : 1.0,
 	"unlock_message" : {
 		"title" : {"text" : "IOE_NOTIFICATION_NEW_EQUIPMENT"},
 		"body" : {"text" : ""},
@@ -67,7 +67,7 @@ const InsuranceUnlockShieldSlot = {
 	"unlock_message" : Dictionary()
 }
 
-const InsuranceUnlockEMPShield = {
+const InsuranceUnlockKEShield = {
 	"achievement" : "stat:max_insurance",
 	"story_flag" : "ioe.achievement_unlocks.kinetic_shield",
 	"mode" : "set",
@@ -75,7 +75,7 @@ const InsuranceUnlockEMPShield = {
 	"min_stat_value" : 500000,
 	"only_rise_story_flag" : true,
 	"can_use_current_achievements" : false,
-	"unlock_message_delay" : 2.0,
+	"unlock_message_delay" : 1.0,
 	"unlock_message" : {
 		"title" : {"text" : "IOE_NOTIFICATION_NEW_EQUIPMENT"},
 		"body" : {"text" : ""},
@@ -83,3 +83,29 @@ const InsuranceUnlockEMPShield = {
 	}
 }
 
+const FireflyUnlockEnergySlot = {
+	"achievement" : "PLAYSTYLE_FIREFLY",
+	"story_flag" : "ioe.achievement_unlocks.shield_tab",
+	"mode" : "set",
+	"value" : 1,
+	"min_stat_value" : 500000,
+	"only_rise_story_flag" : true,
+	"can_use_current_achievements" : false,
+	"unlock_message" : Dictionary()
+}
+
+const FireflyUnlockEnergyShield = {
+	"achievement" : "PLAYSTYLE_FIREFLY",
+	"story_flag" : "ioe.achievement_unlocks.thermal_shield",
+	"mode" : "set",
+	"value" : 1,
+	"min_stat_value" : 500000,
+	"only_rise_story_flag" : true,
+	"can_use_current_achievements" : false,
+	"unlock_message_delay" : 1.0,
+	"unlock_message" : {
+		"title" : {"text" : "IOE_NOTIFICATION_NEW_EQUIPMENT"},
+		"body" : {"text" : ""},
+		"description" : {"text" : "IOE_NOTIFICATION_NEW_EQUIPMENT_DESC", "format" : ["IOE_SYSTEM_HULL_SHIELD_THERMAL"]},
+	}
+}

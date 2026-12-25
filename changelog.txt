@@ -1,3 +1,24 @@
+[2.12.0]
+
+1=* Added a new equipment type: Hull Shielding
+1.1=* These provide minor protections against various damage types
+1.2=* Unlike most other equipment, these require specific triggers to obtain as partial means of balance.
+2=* Ceramic Thermal Coating:
+2.1=* Provides 50 MJ of protection against external heat sources.
+2.2=* Obtained by having a reactor almost undergo meltdown.
+3=* Steel-plated impact distributors
+3.1=* Provides 30 MJ of shock protection for smaller collisions
+3.2=* Will also some very minor thermal issues.
+3.3=* Obtained by having at least 500,000 E$ in insurance.
+3.3.1=* Note: is currently partially bugged due to an issue with how Vanilla handles stats.
+4=* Faraday Cage Insulation:
+4.1=* Provides 25 MW of EMP protection.
+4.2=* Slightly lowers the maximum consumable delivery speed by 20%
+4.3=* Hull mass also increases by 5% to fit the hardware.
+5=* Fixed issue with various stats and descriptons having spaces before newlines, causing consistency issues against Vanilla.
+6=* Preprocessors now work with the Asteroid Opera DLC's No Cargo Simulation option.
+7=* Increased minimum HevLib version to 1.18.28.
+
 [2.11.7]
 
 1=* Fixed cargo bay issues with the OCP-214-DD

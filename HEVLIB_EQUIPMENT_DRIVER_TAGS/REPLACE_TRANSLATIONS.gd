@@ -1598,24 +1598,44 @@ const TRANSLATIONS = {
 			"version_hash": 1981543935
 		},
 		"IOE_SYSTEM_HULL_SHIELD_EMP": {
-			"string": "Electrical Protective Covering",
-			"version_hash": 813165855
+			"string": "Faraday Cage Insulation",
+			"version_hash": 2995393523
 		},
 		"IOE_SYSTEM_HULL_SHIELD_MANUAL": {
 			"string": "Listed damage resilience will be a passive resistance.\nAll downsides are listed below upsides.",
 			"version_hash": 3604941722
 		},
 		"IOE_SYSTEM_HULL_SHIELD_EMP_DESC": {
-			"string": "Rudimentary Faraday shields fitted to any volatile electrical hardware, exposed or internal.\n\nTo prevent issues with the ship's main electrical power loop, this system draws from the ambient power of the consumable delivery system, and as a result it may not be able to perform at full capacity.",
-			"version_hash": 245300189
+			"string": "A set of layered low-power Faraday shields fitted to any volatile electrical hardware, exposed or internal.\n\nTo prevent issues with the ship's main electrical power loop, this system draws from the ambient power of the consumable delivery system, and as a result it may not be able to perform at full capacity with high demands.",
+			"version_hash": 4126300117
 		},
 		"IOE_SYSTEM_HULL_SHIELD_EMP_SPECS": {
-			"string": "EMP shielding: 50 MW\nConsumable storage delivery speed: -20%\nMass: 13,650 kg\nManufacturer: Conlido RVM",
-			"version_hash": 2871863151
+			"string": "EMP shielding: 25 MW\nConsumable storage delivery speed: -20%\nHull mass increase: 5%\nMass: 13,650 kg\nManufacturer: Conlido RVM",
+			"version_hash": 2047241474
 		},
 		"IOE_SYSTEM_HULL_SHIELD_KINETIC": {
-			"string": "Steel-plated impact absorbers",
-			"version_hash": 1486533290
+			"string": "Steel-plated impact distributors",
+			"version_hash": 3207911669
+		},
+		"IOE_SYSTEM_HULL_SHIELD_KINETIC_DESC": {
+			"string": "Fifteen tonnes of steel plating distributed across the hull to provide ample redistribution of energy from minor impacts away from critical components.\n\nThe additional plating can cause issues with radiating heat, especially from external sources. Please be careful when coming into contact with hot plasma.",
+			"version_hash": 2698741386
+		},
+		"IOE_SYSTEM_HULL_SHIELD_KINETIC_SPECS": {
+			"string": "Impact shielding: 30 MJ\nThermal emission retention: 10%\nMass: 15,000 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 4058660500
+		},
+		"IOE_SYSTEM_HULL_SHIELD_THERMAL": {
+			"string": "Ceramic Thermal Coating",
+			"version_hash": 2081160267
+		},
+		"IOE_SYSTEM_HULL_SHIELD_THERMAL_DESC": {
+			"string": "A ceramic-based coating that helps redistribute heat from external sources away from operational equipment.",
+			"version_hash": 2965755605
+		},
+		"IOE_SYSTEM_HULL_SHIELD_THERMAL_SPECS": {
+			"string": "Thermal reditribution: 50 MJ\nMass: 11,800 kg\nManufacturer: Rusatom-Antonoff",
+			"version_hash": 556229504
 		}
 	},
 	"ru_RU": {
