@@ -362,14 +362,14 @@ const MODIFY_INTERNALS = [
 		"kinetic_damage_shield" : 30,
 		"energy_damage_multi_upper":11,
 		"energy_damage_multi_lower":10,
-		"mass" : 10000,
+		"mass" : 15000,
 		"display_system" : {"name" : "IOE_SYSTEM_HULL_SHIELD_KINETIC"},
 	},
 	{
 		"system" : "IOE_SYSTEM_HULL_SHIELD_THERMAL",
 		"energy_damage_shield" : 50,
 		"kinetic_damage_shield" : -2.5,
-		"mass" : 7800,
+		"mass" : 11800,
 		"display_system" : {"name" : "IOE_SYSTEM_HULL_SHIELD_THERMAL"},
 	},
 ]
